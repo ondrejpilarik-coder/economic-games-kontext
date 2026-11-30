@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 30. 11. 2026 22:49 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `7ab1e830`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 30. 11. 2026 23:48 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `7ab1e830`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -20,7 +20,7 @@ Aktualizováno 30. 11. 2026 22:49 automaticky ze soukromého repozitáře projek
 
 # Poslední scénář – Západní Evropa
 
-*Faktická verze se zámkem faktů a seznamem NEŘÍKEJ, kterou napsal Claude podle skillu mapy příběhu a nechal nezávisle zkontrolovat; čtivou verzi z ní píše Gemini na webu podle skillu gemini-web-ctiva-verze a fakta nemění. Uloženo 30. 11. 2026 22:47.*
+*Faktická verze se zámkem faktů a seznamem NEŘÍKEJ, kterou napsal Claude podle skillu mapy příběhu a nechal nezávisle zkontrolovat; čtivou verzi z ní píše Gemini na webu podle skillu gemini-web-ctiva-verze a fakta nemění. Uloženo 30. 11. 2026 23:38.*
 
 
 ## Kolo 1 – Startovní čára 1996
@@ -71,11 +71,11 @@ Z posledního místa po startu vyhrává druhé kolo Irsko, které v regionu ros
 
 [VIZUÁL: Německo 3. v regionu, hodnota kola x0,97, štítek "x0.97 (122.9 % -> 119.5 % OF LEAGUE MEDIAN)", odstup za 2. Švýcarskem 9,47 %; u slov o zpomalení po roce 2008 reálný výkon 1996–2024 na pracujícího +17 % (průměr ligy +29,3 %) a za hodinu +32 % (Švýcarsko +38 %), v letech 2008–2024 na pracujícího +3 % (Unie +9 %), za hodinu +11 % (Unie +14 %), HDP +15 %; u slov o úřadech a MMF povolení k podnikání 120 dní, větrné elektrárny 26 měsíců (2023) -> 17 měsíců (2025), optické sítě 29,8 % domácností v r. 2023 proti 64 % v Unii; u slov o plynu a BASF v Ludwigshafenu (oznámení z února 2023 o zavření provozů a asi 700 míst; zpomalení výkonu začalo dávno před r. 2022) štítek "GAS PRICE FOR INDUSTRY, CT/KWH: 2020 2.9, 2023 7.75, 2024 7.0; EU 2024 6.3", v r. 2020 55 % dovozu plynu z Ruska (Nord Stream 1 od r. 2011), energeticky náročná odvětví 4 % ekonomiky (21 % průmyslové přidané hodnoty, asi 935 000 míst, pokles výroby v prosinci 2022 o 19,6 % meziročně); u srovnání se Švýcarskem změna výkonu na pracujícího 2019–2024: Německo -0,9 % (Švýcarsko +4,8 %, Unie +1,4 %, HDP Německa -1,0 % v r. 2023 a 0,0 % v r. 2024); u slov o mzdách a udržení míst nezaměstnanost 11,1 % (2005), pracující 45,96 mil. v r. 2024 (skoro 46 mil., nejvíc od sjednocení r. 1990), minijoby od dubna 2003 (5,9 mil. v září 2003), zkrácené úvazky 16,2 % (1996) -> 29,0 % (2024), týden všech pracujících 37,8 -> 34,3 h (plný úvazek 40,0 -> 39,8 h), skoro 80 % přírůstku míst ve službách za 5 let do r. 2023 ve veřejných službách, školství, zdravotnictví a ostatních službách.]
 
-Jako bohatá země rostla **čtvrtá** Francie pomalu a po roce **2019** její výkon klesl oproti dřívějšímu tempu. Mezi lety **2019 a 2024** přibyly do práce skoro **dva miliony** lidí, **polovina** nad pětapadesát let, a příspěvek státu na nového **učně** od **léta 2020** přidal statisíce mladých. Právě **učni** a nováčci s menší praxí podle centrální banky **zčásti** stáhli průměr dolů. Za třetím Německem skončila o kousek, s týdnem kratším než roku **1996** i než v čtyřicetihodinovém Německu po zákonech z let **1998 a 2000** o přesčasech nad **35 hodin**. A přišla Francie o průmysl proto, že továrny odešly do ciziny? Podle centrální banky ubyl od sedmdesátých let **hlavně** kvůli technice a přesunu útrat ke službám, kdežto obchod s cizinou udělal menší díl.
+Jako bohatá země rostla **čtvrtá** Francie pomalu a po roce **2019** její výkon klesl oproti dřívějšímu tempu. Mezi lety **2019 a 2024** přibyly do práce skoro **dva miliony** lidí, **polovina** nad pětapadesát let, a příspěvek státu na nového **učně** od **léta 2020** přidal statisíce mladých. Právě **učni** a nováčci s menší praxí podle centrální banky **zčásti** stáhli průměr dolů. Za třetím Německem skončila o kousek: po zákonech z let **1998 a 2000** o přesčasech nad **35 hodin** měla týden kratší než roku **1996** i než čtyřicetihodinové Německo. A přišla Francie o průmysl proto, že továrny odešly do ciziny? Podle centrální banky ubyl od sedmdesátých let **hlavně** kvůli technice a přesunu útrat ke službám, kdežto obchod s cizinou udělal menší díl.
 
 [VIZUÁL: Francie 4. v regionu, hodnota kola x0,92, štítek "x0.92 (124.0 % -> 114.0 % OF LEAGUE MEDIAN)", odstup za 3. Německem 5,39 %; u slov o příchodu lidí do práce a učních štítek "OUTPUT PER HOUR 2019-2024: FRANCE -2.3 %, EU +2.1 %; APPRENTICES 2022 VS 2018: +543,000" (koncem r. 2022 o víc než půl milionu učňů víc než v r. 2018: reforma 2018 asi +80 000 a příspěvek od léta 2020 asi +460 000 podle OFCE), pracující celkem 28,7 -> 30,6 mil. (+1,9 mil. v letech 2019–2024: do 25 let +470 tis., 25–54 let +467 tis., 55–64 let +772 tis., 65–74 let +164 tis.), rozklad ztráty výkonu na hlavu proti trendu do poloviny r. 2023 (-8,5 %, Banque de France 2024): učni 1,2 b., méně kvalifikovaní nováčci 1,4 b., držení lidí ve firmách 1,7 b., nevysvětleno 3,6 b.; reálný výkon 1996–2024 na pracujícího +17,7 % (průměr ligy +29,3 %), za hodinu +26 % (Německo +32 %, v letech 2014–2023 +0,1 % ročně proti +0,8 % Unie), 2019–2024 na pracujícího -1,8 % (Německo -0,9 %, Unie +1,4 %); u slov o 35hodinovém týdnu obvyklý plný týden 1996 -> 2024: Francie 39,8 -> 38,8 h proti Německu 40,0 -> 39,8 h (všichni pracující v r. 2024 Francie 36,9 h, Německo 34,3 h; výkon za hodinu v PPS při EU = 100: r. 1996 Francie 133 vs. Německo 136, r. 2019 obě 125, r. 2024 Francie 114 vs. Německo 124; stávky 2010–2019 ubíraly 1/8 dne na zaměstnance ročně); u slov o průmyslu zpracovatelský průmysl 15,1 % pracujících (1996) -> 9,2 % (2024, asi -800 000 míst), podíl průmyslu na HDP 19 % (1975) -> 10 % (2015), z toho zahraniční obchod asi 13 % (Banque de France 2017).]
 
-Poslední, **pátá** v regionu dojela **těsně** za čtvrtou Francií Británie. Závod jí rozťala finanční krize roku **2008**, když při těžbě ropy klesající od roku **1999** skončil růst financí na dluh s frontami u banky **Northern Rock**. Mezi lety **1996 a 2008** vyrostl britský výkon po odečtení zdražování o **víc než pětinu**, za dalších **patnáct let** do roku **2023** ale přidal **jen** asi **třetinu** toho co za **dvanáct let** před krizí. Ekonomové se shodují, že ke zpomalení **přispěly** dlouhodobě **nejnižší investice** firem a vlád v **G7**. Běžně se má za to, že **brexit** tvrdě srazil britské mzdy a ekonomiku: hlasování voličů roku **2016** a vládní odchod z Unie roku **2020** sice **uškodily investicím**, výkon se ale zadrhl už roku **2008**, **osm let** před referendem, a mzdy po odečtení zdražování zůstaly zhruba na úrovni roku **2008**.
+Poslední, **pátá** v regionu dojela **těsně** za čtvrtou Francií Británie. Její dřívější tempo rozťala finanční krize roku **2008**, když při těžbě ropy klesající od roku **1999** skončil růst financí na dluh s frontami u banky **Northern Rock**. Mezi lety **1996 a 2008** vyrostl britský výkon po odečtení zdražování o **víc než pětinu**, za dalších **patnáct let** do roku **2023** ale přidal **jen** asi **třetinu** toho co za **dvanáct let** před krizí. Ekonomové se shodují, že ke zpomalení **přispěly** dlouhodobě **nejnižší investice** firem a vlád v **G7**. Běžně se má za to, že **brexit** tvrdě srazil britské mzdy a ekonomiku: hlasování voličů roku **2016** a vládní odchod z Unie roku **2020** sice **uškodily investicím**, výkon se ale zadrhl už roku **2008**, **osm let** před referendem, a mzdy po odečtení zdražování zůstaly zhruba na úrovni roku **2008**.
 
 [VIZUÁL: Británie 5. v regionu, hodnota kola x0,89, štítek "x0.89 (126.5 % -> 112.9 % OF LEAGUE MEDIAN)", odstup za 4. Francií 3,02 %; u slov o financích, ropě a Northern Rock (fronty vkladatelů v září 2007, převzetí státem v únoru 2008) před r. 2008 vedle obchodu a služeb příspěvek financí asi pětina ročního růstu výkonu (0,4 b. ze 2 %, Bank of England 2018), po r. 2008 finance a průmysl růst stáhly, těžba ropy ze Severního moře: vrchol 137 mil. tun (1999) a pokles na 38 % vrcholu do r. 2011; u slov o zpomalení po roce 2008 a investicích štítek "REAL OUTPUT PER WORKER: +22 % (1996-2008), +7 % (2008-2023)" (přesně +6,6 % v letech 2008–2023; celkem 1996–2023 ve stálých cenách +26,5 % na pracujícího proti +29,3 % průměru ligy, +23,9 % Švýcarska, +17,7 % Francie a +17 % Německa), nejnižší celkové investice v G7 ve 24 ze 30 let (hodinový výkon o 24 % pod předkrizovým trendem, z toho asi polovina chybějící investice podle LSE 2023); u slov o brexitu a mzdách dopad za 3 roky po r. 2016: pokles firemních investic asi o desetinu (-11 %) a produktivity o 2 až 5 % oproti Británii bez brexitu (NBER 2019), průměrná pravidelná reálná mzda 613 GBP týdně v létě 2023 proti 612 GBP na vrcholu r. 2008, reálný růst na pracujícího 2013–2023 +6,6 % (průměr ligy +6,5 %), obvyklý plný týden 43,9 h (1996) -> 42,0 h (2024).]
 
@@ -155,6 +155,8 @@ Faktická verze podle skillu `voiceover-scenar-regionu-SKILL-v3.0.md` ve znění
 - `k2_ie`: Nezávislá kontrola faktů: karta váží krizi slovy „z velké části domácí“.
 - `k3_ie`: Nezávislá kontrola faktů: poplatek z roku 2011 je jen část důvodu (irská daň z příjmu brala víc než britská už předtím).
 - `cil_fr`: Nezávislá kontrola faktů: těsně nad minimem leží hodně výplat, ne všechny; omezující slovo při zkracování vypadlo.
+- `k2_fr`: Druhá kontrola faktů: zákony o 35 hodinách jsou francouzské; ve větě stály za slovem Německo a zněly jako německé.
+- `k2_gb`: Kontrola faktů: krize vysvětluje zpomalení proti vlastní minulosti, ne páté místo v kole; věta stála hned za umístěním a sváděla k tomu.
 - `cil_zaver`: Z věty nešlo poznat, kdo koho sesazuje (obě jména mají stejný tvar v prvním i čtvrtém pádě).
 - `cil_zaver`: Divácký filtr ohlásil STOP a kontrola faktů totéž: „o kousek rychleji“ nevysvětlí „znatelně víc“. Růst dělá asi tři pětiny rakouského náskoku; Rakousko proti průměrné zemi ligy přidalo tři procenta, Německo tři ztratilo.
 
@@ -11620,8 +11622,16 @@ Pouští se dvakrát, stejným postupem:
 1. **nad kartami zemí, než se začne psát** (oprava je tu nejlevnější);
 2. **nad faktickou verzí po kontrole faktů,** tedy až po škrtech, které kontrola faktů udělala.
 
-Po čtivé verzi a po diváckém filtru už se rešerše neopakuje. Jen se strojově ověří, že v hlase zůstalo to, o čem se
-rozhodlo, že zaznít má (oddíl 6).
+Po čtivé verzi a po diváckém filtru už se rešerše neopakuje. Od 30. 11. 2026 ale čtivá verze krátí (faktická verze
+je plná, čtivá z ní vybírá na cílovou délku), a proto přibyl **třetí, krátký průchod po krácení, před diváckým
+filtrem**: koordinující sezení přečte výpis „co odešlo při krácení“ z protokolu čtivé verze a výsledek strojové
+kontroly hlídaných výrazů a vrátí, co karta chrání (hlavní věc celou, její jména, údaj o velikosti, věci hlídané
+polem `must_say`, rozdíl proti sousedovi ve váze z karty). Vrací se zněním faktické verze; soubor
+`opravy_ctive_verze.json` ve složce běhu, nástroj `tri_kroky.py`. Když divácký filtr potom ohlásí, že odstavci chybí
+podstatná příčina, doplní se z karty; když ji karta nemá, je to otázka pro analýzu a pro Ondřeje, text ji nevymýšlí.
+
+Hlídaný výraz (`must_say`) má pokrýt i údaj o velikosti a každou část hlavní věci, kterou by krácení mohlo vypustit
+potichu, a má být psaný kmenem slova (pozor na výraz, který se schová v jiném slově: „byt“ ve slově „zbytku“).
 
 Rešerše země se dělá jednou za epizodu a slouží oběma průchodům.
 
@@ -11724,6 +11734,14 @@ nejzajímavější, chce ve videu slyšet).
 - Pořadí vysvětlení je úsudek rešeršéra a stavy jsou úsudek porovnávače. Počty jsou proto přibližné; důležitý je seznam.
 - Rešerše v projektu byla už v listopadu a nepomohla, protože ji s kartami a se scénářem nikdo neporovnal. Hodnotu má
   až porovnání.
+- **Celý řetěz na Západní Evropě (30. 11. 2026 v noci):** hlavní věc zazněla ve všech dvaceti odstavcích faktické
+  verze. Při krácení čtivé verze o třetinu ale vypadlo jedenáct chráněných věcí, i když skill krácení zakazuje je
+  škrtat; třetí průchod je vrátil. Každý přepis (revize, čtivá verze) navíc někde zesílil spojku („protože“,
+  „jelikož“) nebo vypustil omezující slovo; chytá to kontrola faktů jiným modelem, ne tahle kontrola.
+- **Jedna mezera zůstala v analýze:** proč je Británie v kole růstu v regionu poslední, karta lidsky říct neumí
+  (dělá to přepočet do kupní síly, ne výroba). Divácký filtr na to upozornil sám. Kontrola podstatnosti má takové
+  místo najít už v prvním průchodu: u každého kroku se zeptat, jestli odstavec odpovídá na otázku, kterou divákovi
+  položí samo umístění země.
 
 ### 10. Otevřené body
 
@@ -11944,7 +11962,8 @@ Osm typů:
      Představa lidí, která zůstane, zůstane celá (podezřelý, důkaz, závěr *„No a co?“*); půlka představy je horší než žádná. Každé zemi nech v regionu aspoň jednu představu lidí, nejlépe tam, kde má hlavní scénu. Nezhušťuj: kratší text vzniká tím, že věc odejde celá, ne tím, že se tři věci vmáčknou do jedné věty.
   3. **Co se NIKDY neškrtá:** Hlavní věc odstavce, její jména a údaj o velikosti (poznámka `podklad`), obě částky v cíli, posuny ve shrnutí kola, čím se země liší od země před sebou (ve váze z poznámky `podklad`), jediný přepočet *„Kdyby…“* regionu, souboj přes hranice regionů v závěru a logický most, bez kterého by věta, která zůstala, nedávala smysl.
   4. **Opakování Skeneru (Vlajky 1–12 + Test jedné nitě)** nad finálním zkráceným textem.
-  5. **Co odešlo, vypiš:** v protokolu pod `CO ODEŠLO PŘI KRÁCENÍ` klíč odstavce a jednou větou, co z hlasu vypadlo a nešlo do obrazu. Podle toho kontrola podstatnosti posoudí, jestli neodešlo něco nosného.
+  5. **Co odešlo, vypiš:** v protokolu pod `CO ODEŠLO PŘI KRÁCENÍ` klíč odstavce a jednou větou, co z hlasu vypadlo a nešlo do obrazu. Podle toho kontrola podstatnosti posoudí, jestli neodešlo něco nosného, a co karta chrání, před diváckým filtrem vrátí (nástroj `tri_kroky.py`, soubor `opravy_ctive_verze.json`).
+  6. **Zkušenost z první zkoušky (Západní Evropa, 30. 11. 2026):** při cíli 1 750 slov vypadlo i jedenáct chráněných věcí (část hlavní věci, údaje o velikosti, věci hlídané kartou) a po jejich vrácení měl text asi 2 040 slov. Když se cílová délka a chráněné věci do odstavce nevejdou zároveň, mají přednost chráněné věci a délka se překročí; v protokolu to u odstavce řekni.
 
 ---
 

@@ -10521,8 +10521,16 @@ Pouští se dvakrát, stejným postupem:
 1. **nad kartami zemí, než se začne psát** (oprava je tu nejlevnější);
 2. **nad faktickou verzí po kontrole faktů,** tedy až po škrtech, které kontrola faktů udělala.
 
-Po čtivé verzi a po diváckém filtru už se rešerše neopakuje. Jen se strojově ověří, že v hlase zůstalo to, o čem se
-rozhodlo, že zaznít má (oddíl 6).
+Po čtivé verzi a po diváckém filtru už se rešerše neopakuje. Od 30. 11. 2026 ale čtivá verze krátí (faktická verze
+je plná, čtivá z ní vybírá na cílovou délku), a proto přibyl **třetí, krátký průchod po krácení, před diváckým
+filtrem**: koordinující sezení přečte výpis „co odešlo při krácení“ z protokolu čtivé verze a výsledek strojové
+kontroly hlídaných výrazů a vrátí, co karta chrání (hlavní věc celou, její jména, údaj o velikosti, věci hlídané
+polem `must_say`, rozdíl proti sousedovi ve váze z karty). Vrací se zněním faktické verze; soubor
+`opravy_ctive_verze.json` ve složce běhu, nástroj `tri_kroky.py`. Když divácký filtr potom ohlásí, že odstavci chybí
+podstatná příčina, doplní se z karty; když ji karta nemá, je to otázka pro analýzu a pro Ondřeje, text ji nevymýšlí.
+
+Hlídaný výraz (`must_say`) má pokrýt i údaj o velikosti a každou část hlavní věci, kterou by krácení mohlo vypustit
+potichu, a má být psaný kmenem slova (pozor na výraz, který se schová v jiném slově: „byt“ ve slově „zbytku“).
 
 Rešerše země se dělá jednou za epizodu a slouží oběma průchodům.
 
@@ -10625,6 +10633,14 @@ nejzajímavější, chce ve videu slyšet).
 - Pořadí vysvětlení je úsudek rešeršéra a stavy jsou úsudek porovnávače. Počty jsou proto přibližné; důležitý je seznam.
 - Rešerše v projektu byla už v listopadu a nepomohla, protože ji s kartami a se scénářem nikdo neporovnal. Hodnotu má
   až porovnání.
+- **Celý řetěz na Západní Evropě (30. 11. 2026 v noci):** hlavní věc zazněla ve všech dvaceti odstavcích faktické
+  verze. Při krácení čtivé verze o třetinu ale vypadlo jedenáct chráněných věcí, i když skill krácení zakazuje je
+  škrtat; třetí průchod je vrátil. Každý přepis (revize, čtivá verze) navíc někde zesílil spojku („protože“,
+  „jelikož“) nebo vypustil omezující slovo; chytá to kontrola faktů jiným modelem, ne tahle kontrola.
+- **Jedna mezera zůstala v analýze:** proč je Británie v kole růstu v regionu poslední, karta lidsky říct neumí
+  (dělá to přepočet do kupní síly, ne výroba). Divácký filtr na to upozornil sám. Kontrola podstatnosti má takové
+  místo najít už v prvním průchodu: u každého kroku se zeptat, jestli odstavec odpovídá na otázku, kterou divákovi
+  položí samo umístění země.
 
 ### 10. Otevřené body
 
@@ -10845,7 +10861,8 @@ Osm typů:
      Představa lidí, která zůstane, zůstane celá (podezřelý, důkaz, závěr *„No a co?“*); půlka představy je horší než žádná. Každé zemi nech v regionu aspoň jednu představu lidí, nejlépe tam, kde má hlavní scénu. Nezhušťuj: kratší text vzniká tím, že věc odejde celá, ne tím, že se tři věci vmáčknou do jedné věty.
   3. **Co se NIKDY neškrtá:** Hlavní věc odstavce, její jména a údaj o velikosti (poznámka `podklad`), obě částky v cíli, posuny ve shrnutí kola, čím se země liší od země před sebou (ve váze z poznámky `podklad`), jediný přepočet *„Kdyby…“* regionu, souboj přes hranice regionů v závěru a logický most, bez kterého by věta, která zůstala, nedávala smysl.
   4. **Opakování Skeneru (Vlajky 1–12 + Test jedné nitě)** nad finálním zkráceným textem.
-  5. **Co odešlo, vypiš:** v protokolu pod `CO ODEŠLO PŘI KRÁCENÍ` klíč odstavce a jednou větou, co z hlasu vypadlo a nešlo do obrazu. Podle toho kontrola podstatnosti posoudí, jestli neodešlo něco nosného.
+  5. **Co odešlo, vypiš:** v protokolu pod `CO ODEŠLO PŘI KRÁCENÍ` klíč odstavce a jednou větou, co z hlasu vypadlo a nešlo do obrazu. Podle toho kontrola podstatnosti posoudí, jestli neodešlo něco nosného, a co karta chrání, před diváckým filtrem vrátí (nástroj `tri_kroky.py`, soubor `opravy_ctive_verze.json`).
+  6. **Zkušenost z první zkoušky (Západní Evropa, 30. 11. 2026):** při cíli 1 750 slov vypadlo i jedenáct chráněných věcí (část hlavní věci, údaje o velikosti, věci hlídané kartou) a po jejich vrácení měl text asi 2 040 slov. Když se cílová délka a chráněné věci do odstavce nevejdou zároveň, mají přednost chráněné věci a délka se překročí; v protokolu to u odstavce řekni.
 
 ---
 
