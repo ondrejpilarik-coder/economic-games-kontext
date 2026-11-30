@@ -30,10 +30,17 @@ cestou do hlasu. Co se tím mění:
 - **Úspory délky:** úvod kola je v regionech 2 až 6 jedna krátká věta (věta, která od 27. 11. připomínala lekci
   o výkonu, v nich už není); žádné mechanické zlomky u malých oborů; co zaznělo v kolech, se v cíli nevypráví znovu.
   **Faktická verze smí zůstat plná, krátí až čtivá verze** (Ondřej 30. 11. 2026 večer: „to zkracování by mohlo přijít
-  až ve čtivé verzi a diváckém filtru“; „myslel jsem si, že to půjde ještě na míň než na 14“ minut): čtivá verze
-  vybírá z faktické verze na cílovou délku (3 země 1 200 slov, 5 zemí 1 750, tedy asi 12 minut, 6 zemí 2 050) podle
-  pevného pořadí škrtů a vypisuje, co odešlo; divácký filtr délku drží (skill čtivé verze 3.12 oddíl 7, nástroj
-  `tri_kroky.py`).
+  až ve čtivé verzi a diváckém filtru“): čtivá verze vybírá z faktické verze na cílovou délku podle pevného pořadí
+  škrtů a vypisuje, co odešlo; divácký filtr délku drží (skill čtivé verze 3.12 oddíl 7, nástroj `tri_kroky.py`).
+  **Cílová délka od 1. 12. 2026: region s pěti zeměmi asi 2 300 slov, 15 až 16 minut** (3 země 1 500 slov, 6 zemí
+  2 700). Krátká verze na 12 až 14 minut byla podle Ondřeje „strašně chladné… takové akademické“ a chyběl mu
+  „rozsudek“, jestli to země udělaly dobře nebo špatně; limit proto povolil, „aby to bylo mnohem víc barvitější,
+  emocionálnější“, se storytellingem.
+- **Příběh a soud (Ondřej 1. 12. 2026, zkouší se na Západní Evropě):** odstavec země je malý příběh, ne výčet;
+  barvité detaily mají při krácení přednost před výčty a čísly; karta země nese ke každému zastavení jednu větu soudu
+  složenou z toho, co analýza dokládá (pole `voice_core.verdict_line`: dobrý tah, chyba, volba s cenou, dědictví,
+  jízda proti zemím s podobným startem), a čtivá verze ji říká vlastními slovy, nejvýš jednou v odstavci a ne silněji.
+  Šablona „naplnila očekávání“ zůstává zakázaná (skill čtivé verze 3.12, oddíl 2C).
 - Zapsáno na místě ve skillu faktické verze 3.0, ve skillu analýzy zemí 2.0, ve skillu čtivé verze 3.12 a v kontrole
   karet zemí. Důvody: `voiceover-scenar-regionu-HISTORIE.md`. Co je hotové a co čeká: `PREKLADOVY_MUSTEK.md`.
 
