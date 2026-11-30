@@ -10047,8 +10047,11 @@ Tvar se vybírá podle toho, co data vyprávějí. Stejný tvar nemají tři zem
 #### A. Délka
 
 Počítá se mluvený text bez řádků pro obraz a servisních oddílů. Minuty platí pro přirozené tempo českého hlasu, asi
-148 slov za minutu (měření 30. 11. 2026; zrychlený hlas YouTube automaticky nedabuje). Čtivá verze a divácký filtr
-délku drží (nejvýš o pět procent delší než faktická verze).
+148 slov za minutu (měření 30. 11. 2026; zrychlený hlas YouTube automaticky nedabuje). **Faktická verze smí být
+plná, krátí až čtivá verze** (Ondřej 30. 11. 2026: „to zkracování by mohlo přijít až ve čtivé verzi“): čtivá verze
+vybírá z faktické verze na cílovou délku 1 200 slov (3 země), 1 750 slov (5 zemí, asi 12 minut) a 2 050 slov
+(6 zemí) podle pevného pořadí škrtů a vypisuje, co odešlo (skill čtivé verze, oddíl 7; nástroj `tri_kroky.py`).
+Divácký filtr délku drží. Tabulka níže je orientace pro pisatele faktické verze.
 
 | Velikost regionu | Cíl slov | Upozornění od | Ve videu asi |
 |---|---:|---:|---:|
@@ -10064,6 +10067,12 @@ délku drží (nejvýš o pět procent delší než faktická verze).
 - **Délka slouží výkladu.** Horní mez jen upozorní; nikdy není důvodem vyškrtnout rozdíl proti sousedovi ani větu,
   bez které divák nepochopí, proč se něco stalo (krize, která zemi srazila; jak to bylo předtím). Čtyři složité věty
   se nahradí třemi jasnými, a kde to nestačí, region se prodlouží.
+- **Pisatel zná cíl i mez předem.** V zadání kapitoly stojí cíl slov a mez o třetinu vyšší; text nad mezí se vrací
+  pisateli k jedné revizi (v odstavci zůstane jádro a nejvýš dvě další věci, ostatní jde do obrazu). K téže revizi
+  dostane i připomínky koordinujícího sezení k větám, které říkají víc než karta (soubor
+  `pripominky_koordinatora.txt` ve složce běhu). Od 30. 11. 2026 nese skoro každý odstavec jednu představu lidí,
+  a faktická verze je proto delší než cíle v tabulce (Západní Evropa po revizi asi 2 700 slov). Nevadí to: je to
+  zásoba ověřených věcí, ze které čtivá verze vybírá.
 - Každá země má vlastní hlavní scénu (kolo, kde má nejsilnější příběh podle `profily_zemi.json`, nebo cíl) a vlastní
   tvář; žádná se nekrátí na „stejný příběh jako…“. Slova se dělí podle síly příběhu, ne všem stejně.
 - Cíl zabírá asi 25–35 % regionu, výjimečně do 38 %.
@@ -10635,11 +10644,11 @@ nejzajímavější, chce ve videu slyšet).
 
 ---
 name: ekonomicke-hry-ctiva-verze-v2-3
-description: Prepisuje faktickou verzi scenare regionu i uvod epizody pro serii Ekonomicke hry do finalni ctive, sportovne nabite a na prvni poslech srozumitelne komentatorske podoby pro voiceover (v3.12). Obsahuje 12bodovy Skener Claudoviny vcetne Trojuhelniku hypotezy (podezrely-dukaz-zaver No a co?), testu spojek opaku, 10 urovni sportovni emoce, 8 zavodnich oblouku propojujicich kola, 6 stylu hypotez, vynechani definic 1.-3. kola v regionech 2-6, 4bodovy vzor zaveru finale, redakcni filtr delky (strop +5 az +10 %) a overitelny 10bodovy checklist splneni. Pouzij vzdy pri prepisu uvodu nebo regionu Ekonomickych her.
+description: Prepisuje faktickou verzi scenare regionu i uvod epizody pro serii Ekonomicke hry do finalni ctive, sportovne nabite a na prvni poslech srozumitelne komentatorske podoby pro voiceover (v3.12). Obsahuje 12bodovy Skener Claudoviny vcetne Trojuhelniku hypotezy (podezrely-dukaz-zaver No a co?), testu spojek opaku, 10 urovni sportovni emoce, 8 zavodnich oblouku propojujicich kola, 6 stylu hypotez, vynechani definic 1.-3. kola v regionech 2-6, 4bodovy vzor zaveru finale, kraceni na cilovou delku ze zadani podle pevneho poradi skrtu a overitelny 10bodovy checklist splneni. Pouzij vzdy pri prepisu uvodu nebo regionu Ekonomickych her.
 ---
 ## SKILL: Ekonomické hry – Čtivá verze pro voiceover (v3.12)
 
-> **Změna proti 3.11 (30. 11. 2026, zapsal Claude Code podle Ondřejových rozhodnutí z 30. 11. a podle zadání od Gemini 4 Carbon; stejné změny má skill faktické verze):** (1) skill běží i přes Antigravity bez řádků `[VIZUÁL]`: vstupem jsou odstavce hlasu s klíči a poznámkami a výstup má tytéž klíče (oddíl 0A); (2) hlavní věc odstavce, její jména a údaj o velikosti z poznámky `podklad` se nesmějí ztratit ani zmenšit (oddíly 0 a 7); (3) rozdíl proti zemi před sebou má váhu z poznámky `podklad`: naplno, půlvětou, nebo jen místo (oddíl 5 bod 3); (4) žádné mechanické zlomky u malých oborů (oddíl 3); (5) co zaznělo v kolech, se v cíli nevypráví znovu (oddíl 6 bod 3); (6) úvod každého kola je v regionech 2–6 jedna krátká nástupní věta a připomínající věta o výkonu v nich už není (oddíl 5 bod 1). Jinak je text stejný jako 3.11.
+> **Změna proti 3.11 (30. 11. 2026, zapsal Claude Code podle Ondřejových rozhodnutí z 30. 11. a podle zadání od Gemini 4 Carbon; stejné změny má skill faktické verze):** (1) skill běží i přes Antigravity bez řádků `[VIZUÁL]`: vstupem jsou odstavce hlasu s klíči a poznámkami a výstup má tytéž klíče (oddíl 0A); (2) hlavní věc odstavce, její jména a údaj o velikosti z poznámky `podklad` se nesmějí ztratit ani zmenšit (oddíly 0 a 7); (3) rozdíl proti zemi před sebou má váhu z poznámky `podklad`: naplno, půlvětou, nebo jen místo (oddíl 5 bod 3); (4) žádné mechanické zlomky u malých oborů (oddíl 3); (5) co zaznělo v kolech, se v cíli nevypráví znovu (oddíl 6 bod 3); (6) úvod každého kola je v regionech 2–6 jedna krátká nástupní věta a připomínající věta o výkonu v nich už není (oddíl 5 bod 1); (7) od noci 30. 11. 2026 čtivá verze krátí faktickou verzi na cílovou délku ze zadání podle pevného pořadí škrtů a vypisuje, co odešlo (oddíl 7; Ondřej: faktická verze smí být plná, „zkracování by mohlo přijít až ve čtivé verzi“; region s pěti zeměmi má vyjít asi na 12 minut). Jinak je text stejný jako 3.11.
 >
 > **Změna proti 3.10 (27. 11. 2026 večer, zapsal Claude Code podle Ondřejových rozhodnutí z 27. 11. odpoledne a kontroly Gemini 4 Carbon; stejné změny má skill faktické verze):** (1) v cíli zazní u země zase dvě částky: kolik přijde na účet a co si za to člověk koupí (oddíl 3, oddíl 6 bod 3, vlajka 9, kontrolní seznam bod 9); (2) kdo se posunul v průběžném pořadí, říká jen shrnutí na konci kola, a to to říct musí (oddíl 5 body 2 a 4); (3) závěr regionu popisuje cílovou tabuli sportovně a bez důvodů; souboj přes hranice regionů s vysvětlením je jen ten, který má faktická verze (oddíl 6 bod 4); (4) poznámky pod odstavci faktické verze: pole `dráha` je opora pro závodní oblouk, pole `liga` říká, kdo je v kole první nebo poslední z celé ligy (oddíly 2A, 2B, 3 a 6); (5) kontrast s rolí z úvodu epizody nejvýš jednou za region (oddíl 2A); (6) měřítko se do odstavců zemí nevrací (oddíl 3); (7) příklady závodních oblouků odpovídají datům z 27. 11. 2026, oblouk se opírá o faktickou verzi a kvůli počtu se nevymýšlí; sportovní emoce nad tratí je výslovně dovolená (oddíl 2); (8) drahota života proti tomu, co země vyrábí, smí být důvodem pořadí, když ji tak má faktická verze (oddíl 3); (9) skener má dvanáct vlajek i v počtech a zkrácené úvazky už nejsou příklad ve vlajce 1. Jinak je text stejný jako 3.10.
 >
@@ -10826,11 +10835,17 @@ Osm typů:
 * **Zkouška „Kdo koho předjel?“:** Aktivní a jednoznačný slovosled bez dvojznačných vztažných vět.
 * **Stejná věta-kostra nejvýš 2× za region** (*„Představa, že…“*, *„Cenovkou je…“*, *„než by odpovídalo…“*).
 * **Plný respekt ke kompletnímu seznamu `NEŘÍKEJ`** z faktické verze.
-* **(3.7) POVINNÝ 2. PRŮCHOD — REDAKČNÍ FILTR DÉLKY A OŘEZ VATY:**
-  1. **Tvrdý rozpočet slov:** Čistý mluvený text čtivé verze má zůstat v rozmezí **$-5\ \%$ až $+5\ \%$** oproti čistému mluvenému textu faktické verze bez `{volitelné}` (tvrdý strop je **$+10\ \%$**; nikdy ne víc).
-  2. **Ořez vaty při překročení:** Pokud první návrh přetéká, povinně proškrtáš vycpávky (*aspoň částečně, přitom navíc, v samotném, zkrátka a dobře, opravdu*), převedeš roztahané komentáře do úderných sloves a vynecháš méně přínosné `{volitelné}` úseky.
-  3. **Co se NIKDY neškrtá:** Hlavní věc odstavce, její jména a údaj o velikosti (poznámka `podklad`), obě částky v cíli, dopad na výplatu (slovem nebo podílem), posuny ve shrnutí kola, čím se země liší od země před sebou, 1–2 slova motivu podezřelého, logický most ani závěr *„No a co?“*.
+* **POVINNÝ 2. PRŮCHOD — KRÁCENÍ NA CÍLOVOU DÉLKU (Ondřej 30. 11. 2026: faktická verze smí být plná, krátí až čtivá verze):**
+  1. **Cílová délka:** zadání uvádí cílový počet slov celého regionu a orientační délku odstavců (odstavec země v kole kolem 65 slov, v cíli kolem 100, úvod kola a cíle jedna věta, shrnutí kola dvě věty). Faktická verze bývá o třetinu delší: je to zásoba ověřených věcí a ty z ní vybíráš. Čistý mluvený text čtivé verze má skončit nejvýš o pět procent pod cílem nebo nad ním. Zemi se silným příběhem dej víc slov, zemi bez něj méně. *(Když zadání cílovou délku neuvádí, drž délku faktické verze: $-5\ \%$ až $+5\ \%$, tvrdý strop $+10\ \%$.)*
+  2. **Pořadí škrtů** (další krok ber, až když předchozí nestačí):
+     - **(a)** výčty a čísla, která unese obraz (napiš je do protokolu pod `DO OBRAZU`);
+     - **(b)** vata, vycpávky (*aspoň částečně, přitom navíc, v samotném, zkrátka a dobře, opravdu*) a všechno, co už zaznělo v jiném kole nebo odstavci, včetně definice pojmu, který epizoda vysvětlila dřív (stačí pojem sám);
+     - **(c)** vedlejší kroky vlád a firem, které nejsou hlavní věcí odstavce;
+     - **(d)** ze dvojice „druhá věc“ a „představa lidí“ ta slabší: nech tu, která diváka víc překvapí, nebo bez které by hlavní věc nedávala smysl.
+     Představa lidí, která zůstane, zůstane celá (podezřelý, důkaz, závěr *„No a co?“*); půlka představy je horší než žádná. Každé zemi nech v regionu aspoň jednu představu lidí, nejlépe tam, kde má hlavní scénu. Nezhušťuj: kratší text vzniká tím, že věc odejde celá, ne tím, že se tři věci vmáčknou do jedné věty.
+  3. **Co se NIKDY neškrtá:** Hlavní věc odstavce, její jména a údaj o velikosti (poznámka `podklad`), obě částky v cíli, posuny ve shrnutí kola, čím se země liší od země před sebou (ve váze z poznámky `podklad`), jediný přepočet *„Kdyby…“* regionu, souboj přes hranice regionů v závěru a logický most, bez kterého by věta, která zůstala, nedávala smysl.
   4. **Opakování Skeneru (Vlajky 1–12 + Test jedné nitě)** nad finálním zkráceným textem.
+  5. **Co odešlo, vypiš:** v protokolu pod `CO ODEŠLO PŘI KRÁCENÍ` klíč odstavce a jednou větou, co z hlasu vypadlo a nešlo do obrazu. Podle toho kontrola podstatnosti posoudí, jestli neodešlo něco nosného.
 
 ---
 
@@ -10839,7 +10854,7 @@ Osm typů:
 Pod hotovou čtivou verzí regionu vždy vypiš přesně těchto **7 položek**:
 
 1. **`SEBEKONTROLA SPLNĚNÍ (10BODOVÝ CHECKLIST v3.12)`:** Tabulka `Kritério | Ověření na hotovém textu | Stav (SPLNĚNO / OPRAVENO)`:
-   - (1) Rozpočet slov ($\le +5\ \%$ až $+10\ \%$ proti faktické verzi),
+   - (1) Rozpočet slov (nejvýš pět procent pod cílovou délkou ze zadání nebo nad ní; bez cílové délky $\le +5\ \%$ až $+10\ \%$ proti faktické verzi),
    - (2) Definice kol 1–3 v regionech 2–6 smazány; lekce o výkonu a připomínající věta v úvodu 1. kola zůstaly,
    - (3) Skener Claudoviny (Vlajky 1–12) + Test jedné nitě proveden i podruhé na hotovém textu,
    - (4) Každá hypotéza uzavřela Trojúhelník (podezřelý + důkaz + „No a co?“) a dodržela pravidla 6 stylů,
@@ -10852,7 +10867,8 @@ Pod hotovou čtivou verzí regionu vždy vypiš přesně těchto **7 položek**:
 2. **`SKENER CLAUDOVINY` (tabulka nálezů):** `země a odstavec | původní úryvek | riziko pro posluchače | akce | nová věta / otázka | opora ve faktické verzi | stav`.
 3. **`DOPLNĚNO`:** Pouze z `{volitelné}` nebo z `[VIZUÁL]` (včetně sportovního závěru tabulky).
 4. **`DO OBRAZU`:** Co bylo zjednodušeno nebo odsunuto do `[VIZUÁL]`; přes Antigravity vždy s klíčem odstavce na začátku řádku.
-5. **`PŘESTAVĚNO & OŘEZ VATY`:** Použité závodní oblouky, styly hypotéz, smazané definice kol a konkrétní místa, kde byla proškrtána vata pro udržení rozpočtu slov.
+5. **`PŘESTAVĚNO & OŘEZ VATY`:** Použité závodní oblouky, styly hypotéz, smazané definice kol a konkrétní místa, kde byla proškrtána vata.
+   **`CO ODEŠLO PŘI KRÁCENÍ`** (když zadání uvádí cílovou délku): klíč odstavce a jednou větou, co z hlasu vypadlo a nešlo do obrazu (druhá věc, představa lidí, vedlejší krok).
 6. **`NEROZUMĚL JSEM / K OVĚŘENÍ`:** Všechny `STOP` body a drobné dotazy pro kontrolora.
 7. **`POČET SLOV`:** Přesný počet slov čistého mluveného textu vs. faktická verze (rozdíl v %) vs. cíl regionu.
 

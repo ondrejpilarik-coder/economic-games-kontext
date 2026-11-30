@@ -29,6 +29,11 @@ cestou do hlasu. Co se tím mění:
   zajímavé“), a smí jich být víc (nejvýš dvě položky na jeden krok); hlavní věc odstavce se neopravuje škrtem.
 - **Úspory délky:** úvod kola je v regionech 2 až 6 jedna krátká věta (věta, která od 27. 11. připomínala lekci
   o výkonu, v nich už není); žádné mechanické zlomky u malých oborů; co zaznělo v kolech, se v cíli nevypráví znovu.
+  **Faktická verze smí zůstat plná, krátí až čtivá verze** (Ondřej 30. 11. 2026 večer: „to zkracování by mohlo přijít
+  až ve čtivé verzi a diváckém filtru“; „myslel jsem si, že to půjde ještě na míň než na 14“ minut): čtivá verze
+  vybírá z faktické verze na cílovou délku (3 země 1 200 slov, 5 zemí 1 750, tedy asi 12 minut, 6 zemí 2 050) podle
+  pevného pořadí škrtů a vypisuje, co odešlo; divácký filtr délku drží (skill čtivé verze 3.12 oddíl 7, nástroj
+  `tri_kroky.py`).
 - Zapsáno na místě ve skillu faktické verze 3.0, ve skillu analýzy zemí 2.0, ve skillu čtivé verze 3.12 a v kontrole
   karet zemí. Důvody: `voiceover-scenar-regionu-HISTORIE.md`. Co je hotové a co čeká: `PREKLADOVY_MUSTEK.md`.
 
