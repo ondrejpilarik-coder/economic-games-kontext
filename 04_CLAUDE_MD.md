@@ -51,11 +51,17 @@ cestou do hlasu. Co se tím mění:
   (`thesis.race_story`). Stav, čísla a otevřené otázky: `PREKLADOVY_MUSTEK.md` a
   `10_documents/active/2026-12-01_nocni_beh_ctyri_regiony/STAV.md`.
 - **Doba kola (Ondřej 1. 12. 2026 při ručním krácení Balkánu: „u produktivity do roku 1996 se… objevují údaje…
-  k roku 2024… Tam není žádná kontrola?“):** v prvním kole (start 1996) nezazní rok po startu, „dnes“ ani
-  „v cílovém roce“; slavná věc z dneška smí zaznít jen tím, co platilo už tehdy, a dnešní číslo patří do obrazu
-  s rokem nebo do cíle. Totéž platí pro pole karty, která jdou do hlasu (hlavní věc, barva, soud, rozdíl proti
+  k roku 2024… Tam není žádná kontrola?“):** v prvním kole (start 1996) nezazní rok po startu, „v cílovém roce“
+  ani dnešní údaj o zemi (prosté srovnání „tehdy levnější než dnes“ smí); slavná věc z dneška smí zaznít jen tím,
+  co platilo už tehdy, a dnešní číslo patří do obrazu s rokem nebo do cíle. Totéž platí pro pole karty, která jdou do hlasu (hlavní věc, barva, soud, rozdíl proti
   sousedovi). Hlídají to `scripts/kontrola_karty_zeme_v2.py` a `scripts/kontrola_scenare_v2.py` (nález). Opravy
   karet a sedmi vět čtivých verzí: `10_documents/active/2026-12-01_doba_kola/`.
+- **Vzor od Ondřeje (1. 12. 2026 odpoledne; zkouší se, do skillů zatím nezapsáno):** Ondřej sám přepsal první kolo
+  Skandinávie a Beneluxu a ke každému odstavci napsal, co mu vadilo („řeší se tam podstatné věci… jen se o nich
+  mluví úplně hloupým způsobem… krkolomné“). Doslovný zápis:
+  `10_documents/active/2026-12-01_zlaty_vzor/PREPIS_AUTORA_kolo1_Skandinavie_a_Benelux.md`. Zkouší se, jestli
+  pisateli stačí dvojice „původní odstavec, jeho přepis, jeho poznámka“ jako hlavní zadání (ukázka druhého kola
+  v téže složce). Co z přepisu plyne a co se navrhuje změnit v kartách a kontrolách: `PREKLADOVY_MUSTEK.md`.
 - Zapsáno na místě ve skillu faktické verze 3.0, ve skillu analýzy zemí 2.0, ve skillu čtivé verze 3.12 a v kontrole
   karet zemí. Důvody: `voiceover-scenar-regionu-HISTORIE.md`. Co je hotové a co čeká: `PREKLADOVY_MUSTEK.md`.
 
