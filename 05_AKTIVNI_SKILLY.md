@@ -1,6 +1,6 @@
 # Aktivní skilly Ekonomických her
 
-Obsah (40 skillů):
+Obsah (41 skillů):
 
 - pipeline-orchestration-SKILL-v3.md
 - data-collection-SKILL-v1.0.md
@@ -24,6 +24,7 @@ Obsah (40 skillů):
 - kontrola-podstatnosti-SKILL-v0.1.md (NÁVRH K PILOTU, zatím neplatí)
 - ekonomicke-hry-ctiva-verze-SKILL-v3.12.md (NÁVRH K PILOTU, zatím neplatí)
 - ekonomicke-hry-divacky-filtr-SKILL-v1.2.md (NÁVRH K PILOTU, zatím neplatí)
+- ekonomicke-hry-zaverecny-prepis-SKILL-v0.1.md (NÁVRH K PILOTU, zatím neplatí)
 - voiceover-cestina-SKILL-v1.0.md
 - voiceover-review-skill-v2_4.md
 - voiceover-creative-control-v2_3.md
@@ -43,7 +44,7 @@ Obsah (40 skillů):
 - causal-claim-repair-ADDENDUM-v1.0.md
 - ekonomicke-hry-ctiva-verze-SKILL-v3.11.md
 
-Návrhy k pilotu (6) jsou označené v obsahu i v nadpisu. Neplatí, dokud pilot neprojde a Ondřej nerozhodne o přepnutí; do té doby platí dosavadní postupy.
+Návrhy k pilotu (7) jsou označené v obsahu i v nadpisu. Neplatí, dokud pilot neprojde a Ondřej nerozhodne o přepnutí; do té doby platí dosavadní postupy.
 
 # Skill: pipeline-orchestration-SKILL-v3.md
 
@@ -11038,6 +11039,108 @@ nezměnil, do seznamu nepatří. Počet zásahů není cíl: dobře napsaný reg
 
 `STOP` vypisuje každou díru zvlášť: klíč, která věta ji otevírá a co by divák potřeboval slyšet. Řešení nenavrhuješ
 slovy textu; řeší ho analýza a faktická verze.
+
+
+# Skill (NÁVRH K PILOTU, zatím neplatí): ekonomicke-hry-zaverecny-prepis-SKILL-v0.1.md
+
+## Závěrečný přepis podle vzoru (čtvrtý krok scénáře regionu), verze 0.1
+
+**Stav:** NÁVRH, ZKOUŠÍ SE na Skandinávii a Beneluxu (Ondřej 1. 12. 2026: „Potřebuju, aby z toho vznikl… čtvrtý
+završující skill“). Vzor má zatím jen první kolo; druhé kolo Ondřej přepisuje, pro třetí kolo a cíl vzor chybí.
+Předchozí tři kroky (faktická verze, čtivá verze, divácký filtr) se tímto skillem nemění.
+
+### 1. K čemu tento krok je
+
+Je to poslední průchod hlasem regionu. Předchozí kroky vybraly, **o čem** se mluví: hlavní důvod, představy lidí,
+soud, barvitý detail, sportovní příběh. Tento krok rozhoduje, **jak** se to řekne, aby odstavci na první poslech
+rozuměl člověk, který se o ekonomii nezajímá. Obsah se nemění, mění se způsob.
+
+Ondřej nad textem, který prošel třemi kroky: „Řeší se tam podstatné věci, ty, které opravdu rozhodují, jen se o nich
+mluví úplně hloupým způsobem. Je to strašně krkolomné a divák to nepochopí.“
+
+### 2. Hlavní vodítko je vzor
+
+Vzor jsou trojice odstavců: **jak to vypadat nemá** (dosavadní znění), **jak to vypadat má** (přepis autora pořadu)
+a **co mu vadilo** (jeho poznámky). Soubor:
+`references/zaverecny-prepis-vzor-kolo1-skandinavie-benelux.md`.
+
+Piš tak, jak přepisuje autor. Seznam níže jen shrnuje, co z jeho přepisů plyne; když si seznam a vzor odporují,
+platí vzor.
+
+### 3. Co dostaneš
+
+1. Vzor (oddíl 2).
+2. Odstavce k přepsání: konečné znění po diváckém filtru a k němu faktickou verzi téhož odstavce. Faktická verze
+   je jen zdroj faktů, ne předloha stylu.
+3. Z karty země, pokud to karta má: proč obor nebo firma vydělávaly víc nebo míň.
+
+### 4. Stavba odstavce země
+
+1. **Kde země v kole stojí.** Jedna sportovní věta.
+2. **Čím to bylo.** Hlavní důvod řečený kladně, se jmény firem nebo oborů.
+3. **Proč to produktivitu zvedlo nebo srazilo.** Jedna věta lidsky: hodnotnější výrobky, za které lidé platí víc;
+   vyspělejší stroje; zdražení nebo zlevnění toho, co země prodává; zavřené továrny; obor, který zaspal.
+4. **Teprve potom rozdíl proti zemi před ní.** Často stačí půlvěta. Na začátek odstavce nepatří: „Nejdřív popíšeme
+   ten švédský výkon a až pak ty rozdíly.“
+5. **Uzávěr.** Krátké zhodnocení: dobrá jízda, smůla, cena volby, promarněná šance, co se dalo čekat. Sportovně
+   a s rolí země z úvodu epizody, když ji má („Jeden z hlavních favoritů začíná skvěle“).
+
+Představa lidí, pokud v odstavci je, přichází až po hlavním důvodu a potvrzuje nebo vyvrací se porovnáním s ním
+(„tento motor přinesl mnohem víc než věhlasné přístavy“), ne číslem.
+
+### 5. Jak se o věcech mluví
+
+- **Co věc znamená, ne z čeho se skládá.** „Lidi nezajímá, kde přesně kolik pracuje lidí. Zajímá je, co to znamená…
+  Důležité je, jak hodnotné produkty se vyrábí.“
+- **Čísla.** Žádné podíly oborů, počty a díly pracujících, tuny ani přepočty „na pracujícího“, „na obyvatele“,
+  „ve skutečném objemu“. To „by zajímalo analytika v nějaké velké bance“. Číslo zůstává jen tam, kde je samo
+  pointou, nejvýš jedno v odstavci („až o pětinu“, „37 hodin“). Co z hlasu odejde, vypiš pro obraz.
+- **Odborný obrat** řekni slovy, kterým rozumí člověk mimo obor, nebo ho vynech. „Vývoz oproti dovozu zlevnil“
+  znamená: země dostává za to, co prodává do světa, méně než dřív.
+- **Žádné věty pro kontrolory.** Zpřesnění a výhrady, které divákovi nic neřeknou („samotné“, „zčásti“,
+  „v přepočtu“), do hlasu nepatří: „Tady se zas obhajuješ jenom před kontrolory.“
+- **Drž se tématu kola.** V kole o produktivitě se nemluví o bohatství na obyvatele ani o zaměstnanosti.
+- **Zajímavost, která nic nevysvětluje, pryč** (nejvyšší přesunutá stavba, miliony tun). Scéna a jména, která nesou
+  příčinu, zůstávají (král Harald otevírá plošinu Troll A; Nokia, která začínala jako brusírna dřeva).
+- **Věty spojuj příčinou a následkem** („a tak“, „proto“, „díky tomu“, „což“), jak člověk mluví. Žádné úsečné
+  útržky, hesla s dvojtečkou ani řečnická otázka s odpovědí „Nesrazilo:“.
+- **Slovo produktivita** používat smíš, divák ho zná z úvodu.
+- **Délka.** Nejde o krácení. Odstavec nesmí být delší než vstup; slova ušetřená na údajích patří vysvětlení
+  a uzávěru.
+
+### 6. Co nesmíš
+
+- Měnit pořadí zemí, výsledky, jména, roky, směr a váhu důvodů.
+- Přidat fakt, který ve vstupu není. Lidské vysvětlení obecně známou ekonomickou souvislostí přidat smíš; každé
+  takové doplnění vypiš (oddíl 8).
+- Vyškrtnout hlavní důvod, soud, představu lidí nebo scénu, která nese příčinu. Ty se říkají jinak, neztrácejí se.
+
+### 7. Když chybí „proč“
+
+Když vstup neříká, proč se něco stalo, a obecně známá souvislost to bezpečně nevysvětlí, nepiš vatu. Odstavec přepiš
+bez toho a na konci to ohlas (`## CHYBÍ PROČ`: odstavec a otázka, na kterou divák nedostal odpověď). Odpověď doplní
+analýza do karty země a odstavec se přepíše znovu. Divák si „proč“ nemá dohledávat sám a autor pořadu také ne.
+
+### 8. Výstup
+
+Přepsané odstavce, každý uvedený řádkem s klíčem přesně jako ve vstupu, ve stejném pořadí, bez nadpisů a bez řádků
+pro obraz. Za nimi:
+
+- `## DOPLNĚNO`: odstavec, co jsi vysvětlil nad rámec vstupu a jak jistě to platí.
+- `## DO OBRAZU`: čísla a údaje, které z hlasu odešly a mají se ukázat v obraze.
+- `## CHYBÍ PROČ`: podle oddílu 7; když nic nechybí, napiš „nic“.
+
+### 9. Co se děje po tomto kroku (pro toho, kdo řetěz řídí)
+
+- **Kontrola faktů** jiným modelem smí nepravdivou větu škrtnout nebo nahradit jednodušší pravdivou. Nesmí přidat
+  výhradu ani vrátit číslo, které tento krok poslal do obrazu. Drobnou volnost vyjádření hlásí jednou větou
+  a rozhoduje autor pořadu.
+- **Kontrola chráněných věcí** hlídá po tomto kroku jen jména a hlavní důvod odstavce, ne čísla.
+- **Všechno z oddílu `DOPLNĚNO`** se ověří u zdroje dřív, než text půjde do hlasu.
+- **Vzor roste.** Každá oprava, kterou autor pořadu ve výstupu udělá, se přidá do vzoru jako další trojice;
+  seznam v oddílech 4 a 5 se mění jen tehdy, když oprava ukáže věc, kterou nepokrývá.
+- **Nástroj:** zatím `10_documents/active/2026-12-01_zlaty_vzor/ukazka_druhe_kolo.py` (ukázka na druhém kole
+  Skandinávie a Beneluxu); do nástroje tří kroků (`tri_kroky.py`) se krok zapojí, až Ondřej potvrdí směr.
 
 
 # Skill: voiceover-cestina-SKILL-v1.0.md
