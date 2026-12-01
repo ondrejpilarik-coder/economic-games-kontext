@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 01. 12. 2026 05:50 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `43fe1b31`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 01. 12. 2026 12:22 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `575e8a4d`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -619,6 +619,8 @@ kopie projektu (`C:\Users\ondre\Desktop\Ekonomické hry Codex\KOMPLETNI_KONTEXT.
   nebo do seznamu `NAVIC` ve skriptu. Souborů je nejvýš 10, aby se vešly do znalostí jednoho Gemu. Návrh, který
   ještě neplatí, se navíc zapíše do seznamu `PILOTNI`; v souhrnu je pak označený jako návrh k pilotu.
 
+> **Tempo anglického hlasu — 1. 12. 2026 (Ondřej):** angličtina, hlavní jazyk videa, se vždy namlouvá v přirozeném tempu klonu Ondřejova hlasu, asi 170 slov za minutu („v tempu, v jakém se namlouvají audioknihy, tak jak jsme vyzkoušeli u Střední Evropy“; upřesnil „Přirozené, asi 170“). Po namluvení se nezrychluje: `py scripts/strih_hlas.py <složka>/hlas_en --pomer 1.0`; už namluvený hlas se vrátí bez nového namlouvání volbou `--jen-tempo`. Zrychlení o 12 % z 28. 11. 2026 neplatí. Pravidlo je v TTS skillu `05_epizode_packs/_skills/section-14-1-elevenlabs-tts.md` (oddíl „Tempo anglického hlasu“) a ve skillu obrazů a střihu `obrazy-panorama-a-predmety-SKILL-v0.1.md` (§12.7). Dabingy se ještě dořeší.
+
 > **Hlas a model voiceoverů — 1. 10. 2026 (Ondřej):** každý voiceover se tvoří jen klonem Ondřejova hlasu (`Cak3fRkQmNTeK1EmSkdA`) a jen modelem Eleven v4 (`eleven_v4`). Hlas a model jsou pevně ve `scripts/tts_hlas.py` a skripty, které volají ElevenLabs, jiný hlas ani model nepustí. Pravidlo je v TTS skillu `05_epizode_packs/_skills/section-14-1-elevenlabs-tts.md` (oddíl „Závazný hlas a model“). Kontrola na PC: `py scripts/tts_hlas.py --env-file <.env>`.
 
 > **Writer v10.10, doplňky z Ondřejových připomínek — 30. 9. 2026:** Ondřej ke všem 27 zemím FINAL mezd napsal připomínky a na návrh doplňků odpověděl „určitě ano“. Writer skill §3.10 z nich dělá dvanáct mechanismů s podkladem z builderu (`live.json`) a kontrolou v detektoru (`--live`, `--measured-year`):
@@ -894,7 +896,7 @@ Instrukční dokumenty pro generování obsahu jsou v `05_epizode_packs/_skills/
 - **`voiceover-review-skill-v2_4.md`** — Recenzuje voiceover z osy analytické hloubky, kreativní kvality, UI synchronizace a týmové validace.
 - **`voiceover-creative-control-v2_3.md`** — Kontroluje a opravuje kreativní kvalitu (pomlčky, vzorce, dynamika, neutralita, VO=✓ ochrana, týmové úvody).
 - **`voiceover-to-factor-cards-stage-SKILL-v1.0.md`** — Vizuální handoff bloků 2/3: country stage panorama + factor-card kartičky (locked diorama styl, assembler gate). Pro v18 reason-first packy platí tails addendum (canonical výběr z `output/tails`, počty dle analýzy, ne 3+3).
-- **`section-14-1-elevenlabs-tts.md`** — TTS generování + word-level timestamps (ElevenLabs API). Od 1. 10. 2026 jediný hlas `Cak3fRkQmNTeK1EmSkdA` (klon Ondřejova hlasu) a jediný model `eleven_v4` (Eleven v4), oddíl „Závazný hlas a model“.
+- **`section-14-1-elevenlabs-tts.md`** — TTS generování + word-level timestamps (ElevenLabs API). Od 1. 10. 2026 jediný hlas `Cak3fRkQmNTeK1EmSkdA` (klon Ondřejova hlasu) a jediný model `eleven_v4` (Eleven v4), oddíl „Závazný hlas a model“. Od 1. 12. 2026 se angličtina nechává v přirozeném tempu hlasu, asi 170 slov za minutu (oddíl „Tempo anglického hlasu“).
 - **`remotion-skutecny-obraz-sport-SKILL-v1.0.md`** — AKTIVNÍ edit zemí ve fotorealistickém stylu (Ondřej 23. 9. – 8. 10. 2026, prototyp Belgie `be6-real`): skutečné fotky a autentická videa přes celý obraz s pohybem, tempo do 2 s, co nejméně textu (ikony, vlajky, čísla), sportovní grafika s pevnými zónami (karta kola, graf míst proti průběžnému lídrovi, faktory 0–100 v barvě pásma pod sebou, velké průhledné panely ve výsledcích), mapy s vlajkami v hranicích států, moderní hudba po blocích. Pro bloky zemí nahrazuje grafiku z v7_4; diorama z kódu odloženo.
 - **`remotion-skill-v7_4.md`** — Remotion editační instrukce v7.4 (frame-accurate, percentile bars, TeamBanner, TeamLeaderboard, component registry, timestamps sync, týmová episode struktura).
 - **`intro-part1-trademark-startlist-SKILL-v1.0.md`** — LOCKED pixel-exact spec pro Part 1 úvodu (`INTRO_trademark`): keyovaný „blueprint" Economic Games trademark reveal přes B-roll + 27-country START LIST (15+12). Série-level, indikátor-agnostické; mění se jen B-roll. Reference: `ekonomicke-hry-remotion/src/IntroPrototype.tsx` (frames 0–452). Episode-name end card do Part 1 NEPATŘÍ. ⚠ Logo pod právní revizí (podobnost s olympijskými kruhy) — viz LEGAL CAUTION.
@@ -14730,8 +14732,9 @@ Reject the handoff when:
   `ELEVENLABS_VOICE_ID` a `ELEVENLABS_MODEL_ID` v `.env` se ignorují, s upozorněním. Nový skript, který volá
   ElevenLabs, musí brát hlas a model ze stejného místa.
 - **Nastavení hlasu:** skripty neposílají `voice_settings`, takže platí nastavení uložené u hlasu v ElevenLabs.
-  Eleven v4 má jen stabilitu a podobnost, posuvník stylu ani rychlosti nemá a SSML nepodporuje. Tempo na cílových
-  150–153 slov za minutu dál srovnává `scripts/normalize_tts_to_wpm.py` (ffmpeg `atempo`, výška hlasu zůstává).
+  Eleven v4 má jen stabilitu a podobnost, posuvník stylu ani rychlosti nemá a SSML nepodporuje. Tempo **češtiny**
+  na cílových 150–153 slov za minutu dál srovnává `scripts/normalize_tts_to_wpm.py` (ffmpeg `atempo`, výška hlasu
+  zůstává). **Angličtina se nesrovnává, zůstává v přirozeném tempu** (oddíl „Tempo anglického hlasu“ níže).
 - **Jazyk:** Eleven v4 umí češtinu i angličtinu. Hlas ani model se podle jazyka verze nemění.
 - **Délka jednoho volání:** nejvýš 10 000 znaků; bloky po zemích jsou výrazně kratší.
 - **Časové značky:** dál endpoint `/v1/text-to-speech/{voice_id}/with-timestamps`. Kdyby s Eleven v4 časové
@@ -14743,6 +14746,27 @@ Reject the handoff when:
 - **Záznam ve výstupu:** `generate_pack_tts.py`, `generate_block_tts.py` a `tts_zeme.py` zapisují do každého
   `*_timestamps.json` `voice_id` a `model_id`. Audio z jiného hlasu nebo modelu se do produkce nepouští a před TTS
   fází se přegeneruje.
+
+### TEMPO ANGLICKÉHO HLASU (Ondřej, 1. 12. 2026)
+
+> Ondřej 1. 12. 2026: „vždy se to namlouvá v angličtině v tempu, v jakém se namlouvají audioknihy, tak jak jsme
+> vyzkoušeli u Střední Evropy. Pak se budou vytvářet dabingy, ale to ještě dořešíme.“ Na otázku, jestli myslí
+> přirozené tempo svého hlasu z ukázky (asi 170 slov za minutu), nebo ještě o desetinu pomaleji jako běžné
+> audioknihy (asi 150), odpověděl: „Přirozené, asi 170“.
+
+- **Pravidlo:** angličtina je hlavní jazyk videa a namlouvá se vždy v **přirozeném tempu klonu**: po namluvení se
+  nezrychluje ani nezpomaluje. U Střední Evropy to bylo průměrně 169 slov za minutu (ukázka Rakouska v 1. kole 173),
+  blok od bloku asi 145 až 190 podle textu. Platí pro všechny regiony a epizody.
+- **Jak:** `py scripts/strih_hlas.py <složka>/hlas_en --pomer 1.0` (poměr 1,0 = přirozené tempo; hlasitost se dál
+  srovnává na −16 LUFS). Už namluvený hlas se vrátí na přirozené tempo **bez nového namlouvání**:
+  `py scripts/strih_hlas.py <složka>/hlas_en --jen-tempo --pomer 1.0` (vrátí nahrávku `*.mp3.natural` i časové
+  značky slov; obraz střihu se díky vazbě na slova posune sám).
+- **Co se tím ruší:** zrychlení angličtiny o 12 % z 28. 11. 2026 (`--pomer 1.12`, 189 slov za minutu). Ondřejovi
+  přišlo „docela rychlé, dost“ a automatický dabing YouTube příliš rychlou řeč nedabuje.
+- **Čeština** (verze k pouštění) zůstává na 150 slovech za minutu (`--wpm 150`). Jak se budou dělat dabingy a česká
+  stopa k anglickému obrazu, se ještě rozhodne.
+- **Proč:** tempo vyprávění a audioknih je pro diváky, kterým je angličtina druhý jazyk, srozumitelné. Měření
+  a zdroje: `10_documents/active/2026-11-30_tempo_anglictiny/MERENI_TEMPA_A_DABING.md`.
 
 ---
 

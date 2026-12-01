@@ -13756,8 +13756,9 @@ Reject the handoff when:
   `ELEVENLABS_VOICE_ID` a `ELEVENLABS_MODEL_ID` v `.env` se ignorují, s upozorněním. Nový skript, který volá
   ElevenLabs, musí brát hlas a model ze stejného místa.
 - **Nastavení hlasu:** skripty neposílají `voice_settings`, takže platí nastavení uložené u hlasu v ElevenLabs.
-  Eleven v4 má jen stabilitu a podobnost, posuvník stylu ani rychlosti nemá a SSML nepodporuje. Tempo na cílových
-  150–153 slov za minutu dál srovnává `scripts/normalize_tts_to_wpm.py` (ffmpeg `atempo`, výška hlasu zůstává).
+  Eleven v4 má jen stabilitu a podobnost, posuvník stylu ani rychlosti nemá a SSML nepodporuje. Tempo **češtiny**
+  na cílových 150–153 slov za minutu dál srovnává `scripts/normalize_tts_to_wpm.py` (ffmpeg `atempo`, výška hlasu
+  zůstává). **Angličtina se nesrovnává, zůstává v přirozeném tempu** (oddíl „Tempo anglického hlasu“ níže).
 - **Jazyk:** Eleven v4 umí češtinu i angličtinu. Hlas ani model se podle jazyka verze nemění.
 - **Délka jednoho volání:** nejvýš 10 000 znaků; bloky po zemích jsou výrazně kratší.
 - **Časové značky:** dál endpoint `/v1/text-to-speech/{voice_id}/with-timestamps`. Kdyby s Eleven v4 časové
@@ -13769,6 +13770,27 @@ Reject the handoff when:
 - **Záznam ve výstupu:** `generate_pack_tts.py`, `generate_block_tts.py` a `tts_zeme.py` zapisují do každého
   `*_timestamps.json` `voice_id` a `model_id`. Audio z jiného hlasu nebo modelu se do produkce nepouští a před TTS
   fází se přegeneruje.
+
+### TEMPO ANGLICKÉHO HLASU (Ondřej, 1. 12. 2026)
+
+> Ondřej 1. 12. 2026: „vždy se to namlouvá v angličtině v tempu, v jakém se namlouvají audioknihy, tak jak jsme
+> vyzkoušeli u Střední Evropy. Pak se budou vytvářet dabingy, ale to ještě dořešíme.“ Na otázku, jestli myslí
+> přirozené tempo svého hlasu z ukázky (asi 170 slov za minutu), nebo ještě o desetinu pomaleji jako běžné
+> audioknihy (asi 150), odpověděl: „Přirozené, asi 170“.
+
+- **Pravidlo:** angličtina je hlavní jazyk videa a namlouvá se vždy v **přirozeném tempu klonu**: po namluvení se
+  nezrychluje ani nezpomaluje. U Střední Evropy to bylo průměrně 169 slov za minutu (ukázka Rakouska v 1. kole 173),
+  blok od bloku asi 145 až 190 podle textu. Platí pro všechny regiony a epizody.
+- **Jak:** `py scripts/strih_hlas.py <složka>/hlas_en --pomer 1.0` (poměr 1,0 = přirozené tempo; hlasitost se dál
+  srovnává na −16 LUFS). Už namluvený hlas se vrátí na přirozené tempo **bez nového namlouvání**:
+  `py scripts/strih_hlas.py <složka>/hlas_en --jen-tempo --pomer 1.0` (vrátí nahrávku `*.mp3.natural` i časové
+  značky slov; obraz střihu se díky vazbě na slova posune sám).
+- **Co se tím ruší:** zrychlení angličtiny o 12 % z 28. 11. 2026 (`--pomer 1.12`, 189 slov za minutu). Ondřejovi
+  přišlo „docela rychlé, dost“ a automatický dabing YouTube příliš rychlou řeč nedabuje.
+- **Čeština** (verze k pouštění) zůstává na 150 slovech za minutu (`--wpm 150`). Jak se budou dělat dabingy a česká
+  stopa k anglickému obrazu, se ještě rozhodne.
+- **Proč:** tempo vyprávění a audioknih je pro diváky, kterým je angličtina druhý jazyk, srozumitelné. Měření
+  a zdroje: `10_documents/active/2026-11-30_tempo_anglictiny/MERENI_TEMPA_A_DABING.md`.
 
 ---
 
