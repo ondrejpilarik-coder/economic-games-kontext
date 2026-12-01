@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 01. 12. 2026 21:56 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `65db974d`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 01. 12. 2026 22:21 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `65db974d`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -12121,7 +12121,8 @@ závod evropských zemí o čisté výplaty.
   a rostlo“.
 - **Jméno s rolí:** „elektronický gigant Nokia“, „firma Maersk, zaměřující se na lodní dopravu“.
 - **Plná mluvená věta.** Ani telegram („Z druhého místa dojíždí čtvrtá Belgie“), ani vata: každá věta posune příběh
-  o krok a nic se neříká dvakrát.
+  o krok a nic se neříká dvakrát. **Žádné pomlčky ani středníky:** ve dvaceti odstavcích, které autor přepsal, není
+  ani jedna; věty se spojují spojkami („a tak“, „jenže“, „což“).
 - **Jen obraty, které Čech opravdu říká** („ztrácí dech“, ne „ztrácí tah“). Žádný obrat ze vzoru neopisuj doslova
   a žádný neopakuj v regionu dvakrát.
 - **Velikost slovem** („hlavním tahounem“, „dramaticky více“), ne zlomkem. Číslo jen to, které zadání povoluje.
@@ -12148,12 +12149,13 @@ závod evropských zemí o čisté výplaty.
   daně“). Nízké místo tu není selhání, je to cena volby.
 - **Cíl (skutečná čistá výplata):** zkouší se poprvé na Pobaltí, vzor od autora zatím není. Země jdou od poslední
   k vítězi. Odstavec: kde země dojela a jak to celé dopadlo; **dvě částky** spojené větou o cenách (kolik přijde
-  na účet a „za to si doma koupí tolik, co průměrný Evropan za … eur“), jiná čísla ne; nejvýš jedna věc, kterou
-  divák z kol neví; uzávěr se soudem nad celou jízdou a s emocí (vítěz si zaslouží nadšení, i poslední mohl jet
+  na účet a „za to si doma koupí tolik, co průměrný Evropan za … eur“), jiná čísla ne; věta o penězích říká, komu
+  peníze chodí, a u zemí po sobě nezní jako šablona (druhá částka se plně vysvětlí u první země); nejvýš jedna věc,
+  kterou divák z kol neví (když v eurech vede jiná země než v tom, co si lidé koupí, je to ona); uzávěr se soudem nad celou jízdou a s emocí (vítěz si zaslouží nadšení, i poslední mohl jet
   dobře). Co zaznělo v kolech, se nevypráví znovu, stačí tři čtyři slova. Ceny vysvětlují rozdíl mezi částkami,
   ne pořadí. Odstavec neprozradí vítěze ani zemi, která teprve dojede, a neříká místo v celé lize. Závěr regionu:
-  kdo vyhrál, kam se region zařadil mezi země, které už dojely (jen zajímavá místa, slovy), nejvýš jeden souboj
-  přes hranice regionu a předávka dalšímu regionu.
+  kdo vyhrál (jednou větou, bez opakování odstavce vítěze), kam se region zařadil mezi země, které už dojely (jen
+  zajímavá místa, slovy), nejvýš jeden souboj přes hranice regionu a předávka dalšímu regionu.
 
 ### 7. Co nesmíš
 
