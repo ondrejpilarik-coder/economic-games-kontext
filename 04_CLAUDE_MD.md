@@ -41,6 +41,15 @@ cestou do hlasu. Co se tím mění:
   složenou z toho, co analýza dokládá (pole `voice_core.verdict_line`: dobrý tah, chyba, volba s cenou, dědictví,
   jízda proti zemím s podobným startem), a čtivá verze ji říká vlastními slovy, nejvýš jednou v odstavci a ne silněji.
   Šablona „naplnila očekávání“ zůstává zakázaná (skill čtivé verze 3.12, oddíl 2C).
+- **Noční běh 1. 12. 2026 (hotovo, čeká na Ondřejovo čtení):** stejným řetězem jsou hotové Balkán (nové karty, první
+  region epizody), Pobaltí, Jižní Evropa a Skandinávie s Beneluxem: karty ověřené u zdrojů, faktická verze, čtivá
+  verze, divácký filtr a po každém přepisu kontrola faktů jiným modelem. Čtivé verze vznikly se zvláštním pokynem
+  **„vyprávění“** (soubor `pokyn_pro_ctivou.txt` ve složce běhu, nástroj `tri_kroky.py` ho přidá k zadání: odstavec
+  země jako scéna s barvitým detailem z karty, z dvojice druhá věc a představa lidí nejvýš jedna, málo čísel, soud).
+  Západní Evropa je k porovnání ve dvou podobách („vyprávění“ a „úplná varianta“). **Pokyn není ve skillu čtivé verze,
+  dokud ho Ondřej neschválí.** Karta země nově nese i barvitý detail (`voice_core.color`) a sportovní příběh
+  (`thesis.race_story`). Stav, čísla a otevřené otázky: `PREKLADOVY_MUSTEK.md` a
+  `10_documents/active/2026-12-01_nocni_beh_ctyri_regiony/STAV.md`.
 - Zapsáno na místě ve skillu faktické verze 3.0, ve skillu analýzy zemí 2.0, ve skillu čtivé verze 3.12 a v kontrole
   karet zemí. Důvody: `voiceover-scenar-regionu-HISTORIE.md`. Co je hotové a co čeká: `PREKLADOVY_MUSTEK.md`.
 
