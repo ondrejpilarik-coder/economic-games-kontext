@@ -11089,7 +11089,8 @@ odporují, platí vzor.
    stroje; zdražení nebo zlevnění toho, co země prodává; obor, který zaspal; ztráta, kterou se podařilo či
    nepodařilo nahradit.
 4. **Teprve potom srovnání**, a jen to nejpříznačnější (oddíl 7). Když ho vystihne obecná věta („rostlo z vysoké
-   základny“), konkrétní země jmenovat nemusíš.
+   základny“), konkrétní země jmenovat nemusíš. Kde srovnání nic neříká, vynech ho: věta „se sousedem končí
+   prakticky nastejno“ u každé země je šablona.
 5. **Uzávěr se soudem** podle oddílu 8, sportovně a lehce („I tak ale Dánsko ve druhém kole zahrává skvělou
    partii“).
 
@@ -11162,6 +11163,9 @@ výkon.“ Soud v uzávěru se řídí podkladem z dat, který dostaneš ke kaž
 - Přidat fakt, který v heslech není. Lidské vysvětlení obecně známou ekonomickou souvislostí přidat smíš; každé
   takové doplnění vypiš (oddíl 11).
 - Vyškrtnout hlavní důvod nebo scénu, která nese příčinu.
+- Porušit pevná pravidla pořadu, která hlídá strojová kontrola (`scripts/kontrola_scenare_v2.py`): medaile a slovo
+  „medailový“ patří jen do velkého finále; místo v celé lize se v kolech neříká číslicí; říká se „průměrná země
+  ligy“; uzávěr odstavce neslepuj ze dvou nesouvisejících věcí spojkou „a“.
 
 ### 10. Když chybí „proč“
 
