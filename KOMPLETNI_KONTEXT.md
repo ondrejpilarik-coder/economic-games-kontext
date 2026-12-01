@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 01. 12. 2026 15:58 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `f1be2fe8`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 01. 12. 2026 17:28 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `e13f80d3`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -470,11 +470,17 @@ cestou do hlasu. Co se tím mění:
   co platilo už tehdy, a dnešní číslo patří do obrazu s rokem nebo do cíle. Totéž platí pro pole karty, která jdou do hlasu (hlavní věc, barva, soud, rozdíl proti
   sousedovi). Hlídají to `scripts/kontrola_karty_zeme_v2.py` a `scripts/kontrola_scenare_v2.py` (nález). Opravy
   karet a sedmi vět čtivých verzí: `10_documents/active/2026-12-01_doba_kola/`.
-- **Čtvrtý krok: závěrečný přepis podle vzoru (Ondřej 1. 12. 2026; návrh skillu 0.1, zkouší se).** Po ukázce
+- **Čtvrtý krok po Ondřejově přepisu druhého kola (1. 12. 2026 večer; návrh skillu 0.2).** První ukázku psal Gemini
+  4 Carbon, ale opravoval starý text a zdědil jeho obraty; Ondřej: „pořád to je strašně divácky nepříjemné… chyby
+  rozsudku… Přijde mi to takové claudovské, neohrabané.“ Jeho přepis druhého kola s poznámkami je doslova
+  v `10_documents/active/2026-12-01_zlaty_vzor/PREPIS_AUTORA_kolo2_Skandinavie_a_Benelux.md`. Z něj přibyly do
+  skillu pojmenované vzorce a spravedlivý soud podle dat; třetí kolo se zkouší psát od nuly z hesel
+  (`zaverecny_prepis.py` v téže složce). Rozhodl také: v kolech o produktivitě se říká „produktivita“, ne „výkon“.
+- **Čtvrtý krok: závěrečný přepis podle vzoru (Ondřej 1. 12. 2026; první návrh skillu).** Po ukázce
   druhého kola Ondřej: „vidím tam výrazné zlepšení“, seznam vzorců je „docela trefný a systematicky… řeší moje
   hlavní problémy“. Chce z toho čtvrtý, završující skill a raději krok přidat, než upravovat stávající skilly
   („když se upravovaly skilly, tak vypadly některé důležité věci. Teď, když se přidávají… ty důležité věci
-  zůstávají“). Návrh: `ekonomicke-hry-zaverecny-prepis-SKILL-v0.1.md` se vzorem v `references/`. Ondřej přepisuje
+  zůstávají“). Návrh: `ekonomicke-hry-zaverecny-prepis-SKILL-v0.2.md` se vzorem v `references/`. Ondřej přepisuje
   i druhé kolo; po něm se vzor doplní a krok se zapojí do nástroje tří kroků.
 - **Vzor od Ondřeje (1. 12. 2026 odpoledne):** Ondřej sám přepsal první kolo
   Skandinávie a Beneluxu a ke každému odstavci napsal, co mu vadilo („řeší se tam podstatné věci… jen se o nich
@@ -909,7 +915,7 @@ Instrukční dokumenty pro generování obsahu jsou v `05_epizode_packs/_skills/
 - **`kontrola-podstatnosti-SKILL-v0.1.md`** — ZKOUŠÍ SE NA ZÁPADNÍ EVROPĚ (Ondřej 30. 11. 2026: „perfektní… vyzkoušíme to“): kontrola, jestli v kartách zemí a ve scénáři nechybí to, co o zemi říkají ekonomové a co si myslí lidé. Rešeršér nevidí scénář ani karty; porovnávač (Claude Fable 5.2) u každého nálezu rozhodne: do hlasu jako hlavní věc po zkoušce proti datům, do hlasu jako představa, která neplatí, nebo vědomě ne s důvodem; fakta ověří jiný model než ten, který psal karty. Skupina firem se posuzuje podle podílu na výplatách, vytvořené hodnotě a daních, ne podle počtu zaměstnanců jedné firmy. Rozhodnutí se zapisují do karty země (`voice_core`, váha souseda `voice_weight`, `public_beliefs_tests`). Dva průchody: nad kartami před psaním a nad faktickou verzí po kontrole faktů.
 - **`ekonomicke-hry-ctiva-verze-SKILL-v3.12.md`** — ZKOUŠÍ SE NA ZÁPADNÍ EVROPĚ (Ondřej 30. 11. 2026): čtivá verze, kterou píše Gemini 4 Carbon přes Antigravity nástrojem `…/scenare/_psani_gemini/tri_kroky.py`. Proti verzi 3.11: text chodí po odstavcích s klíči a bez řádků pro obraz (nástroj je vrátí), hlavní věc odstavce je nedotknutelná, váhu rozdílu proti zemi před sebou určuje poznámka z karty, žádné mechanické zlomky, cíl nevypráví znovu to, co zaznělo v kolech, úvod kola je jedna věta. Verze 3.11 zůstává pro Gemini na webu, dokud zkouška neprojde.
 - **`ekonomicke-hry-divacky-filtr-SKILL-v1.2.md`** — ZKOUŠÍ SE NA ZÁPADNÍ EVROPĚ (Ondřej 30. 11. 2026; zadání od Gemini 4 Carbon): poslední průchod nad čtivou verzí očima diváka, Gemini 4 Carbon přes Antigravity týmž nástrojem. Jen bodové zásahy (délka nejvýš o 5 % dolů a 2 % nahoru), protokol každého zásahu a povinné hlášení `STOP – CHYBÍ PODSTATNÁ PŘÍČINA`, když odstavci chybí hlavní důvod; chybějící věc se pak doplní v kartě a faktické verzi, ne ve filtru.
-- **`ekonomicke-hry-zaverecny-prepis-SKILL-v0.1.md`** — NÁVRH, ZKOUŠÍ SE NA SKANDINÁVII A BENELUXU (Ondřej 1. 12. 2026: „Potřebuju, aby z toho vznikl… čtvrtý završující skill“): čtvrtý krok scénáře regionu po diváckém filtru. Nemění, o čem se mluví, ale jak: odstavec jde v pořadí místo v kole, hlavní důvod se jmény, proč to produktivitu zvedlo, teprve potom rozdíl proti zemi před ní a uzávěr se soudem; vysvětluje se, co věc znamená, ne z čeho se skládá; žádné podíly, přepočty ani věty pro kontrolory. Hlavním vodítkem je vzor z Ondřejových přepisů (`references/zaverecny-prepis-vzor-kolo1-skandinavie-benelux.md`: jak to vypadat nemá, jak to vypadat má, co mu vadilo), který roste s každou jeho opravou. Po tomto kroku smí kontrola faktů jen škrtnout nebo zjednodušit, ne přidat výhradu ani vrátit číslo. Předchozí tři kroky se nemění.
+- **`ekonomicke-hry-zaverecny-prepis-SKILL-v0.2.md`** — NÁVRH, ZKOUŠÍ SE NA SKANDINÁVII A BENELUXU (Ondřej 1. 12. 2026: „Potřebuju, aby z toho vznikl… čtvrtý završující skill“): čtvrtý krok scénáře regionu po diváckém filtru. Nemění, o čem se mluví, ale jak: odstavec jde v pořadí místo v kole, hlavní důvod se jmény, proč to produktivitu zvedlo, teprve potom rozdíl proti zemi před ní a uzávěr se soudem; vysvětluje se, co věc znamená, ne z čeho se skládá; žádné podíly, přepočty ani věty pro kontrolory. Hlavním vodítkem je vzor z Ondřejových přepisů prvního a druhého kola (`references/zaverecny-prepis-vzor-kolo1-skandinavie-benelux.md` a `…-kolo2-…`: jak to vypadat nemá, jak to vypadat má, co mu vadilo), který roste s každou jeho opravou. Od verze 0.2 (po jeho přepisu druhého kola: „pořád to je strašně divácky nepříjemné… vidím tam i takové chyby rozsudku“): pisatel nedostává starý text, ale fakta v heslech, a píše odstavec od nuly; v kolech o produktivitě se říká „produktivita“, ne „výkon“; věta nesmí být telegram ani vata a smí jen obraty, které Čech opravdu říká; země v kole spojuje společná nit, ne mechanické pořadí; soud v uzávěru se řídí podkladem z dat (velikost odstupu, jízda proti zemím s podobným startem), místo v regionu samo soud není. Po tomto kroku smí kontrola faktů jen škrtnout nebo zjednodušit, ne přidat výhradu ani vrátit číslo. Předchozí tři kroky se nemění.
 - **`voiceover-cestina-SKILL-v1.0.md`** — ČESKÁ JAZYKOVÁ VRSTVA, NA ZKOUŠKU (Ondřej rozhoduje vkus; 2026-09-15, z rešerší R1/R2 a ze slepého porovnání dvou verzí voiceoveru ep_003). Není to writer ani přepis: **omezený druhý průchod** nad hotovou skillovou verzí — mapa bodových oprav jazyka (`scripts/voiceover_apply_replacements.py`), zámek číslovek a hedgí (`scripts/voiceover_cestina_detektory.py --pred`, exit 0), INFO rozdíly kvalifikátorů/první osoby/zesilovačů, čerstvá kontrola, pak standardní slepé čtení + viewer review. §15.1 = pravidla, která obstála (nominalizace → sloveso, aktér místo pasiva, réma na konec, dvojtečka → spojka ne tečka, „kam“, genitiv po „dost“ a u kvantity, statistická jednotka není fyzický objekt); §15.2 = tvrdé zákazy (hodnotící přívlastek u čísla, první osoba u verdiktu, škrtnutý kvalifikátor, změněná kauzální spojka, přidaný fakt, přejmenovaný pojem série, dvojtečka → tečka); §15.4 = otázky vkusu pro Ondřeje (vrstva postoje, první osoba, průvodcovské vazby, nocleh/startér).
 - **`voiceover_skill_v_9_2.md`** — LEGACY craft base (v9.x formát bez živého závodu). ⚠ v19/v20 voiceovery napsané podle v9.2 (FINAL_voiceover_v19, první FINAL_voiceover_v20) NEJSOU stylový kanon — Ondřej 2026-07-31: „absolutně nepoužitelný styl"; slouží jen jako zdroj kauzálních formulací.
 - **`voiceover-review-skill-v2_4.md`** — Recenzuje voiceover z osy analytické hloubky, kreativní kvality, UI synchronizace a týmové validace.
@@ -1019,7 +1025,7 @@ Obsah (41 skillů):
 - kontrola-podstatnosti-SKILL-v0.1.md (NÁVRH K PILOTU, zatím neplatí)
 - ekonomicke-hry-ctiva-verze-SKILL-v3.12.md (NÁVRH K PILOTU, zatím neplatí)
 - ekonomicke-hry-divacky-filtr-SKILL-v1.2.md (NÁVRH K PILOTU, zatím neplatí)
-- ekonomicke-hry-zaverecny-prepis-SKILL-v0.1.md (NÁVRH K PILOTU, zatím neplatí)
+- ekonomicke-hry-zaverecny-prepis-SKILL-v0.2.md (NÁVRH K PILOTU, zatím neplatí)
 - voiceover-cestina-SKILL-v1.0.md
 - voiceover-review-skill-v2_4.md
 - voiceover-creative-control-v2_3.md
@@ -12036,106 +12042,152 @@ nezměnil, do seznamu nepatří. Počet zásahů není cíl: dobře napsaný reg
 slovy textu; řeší ho analýza a faktická verze.
 
 
-# Skill (NÁVRH K PILOTU, zatím neplatí): ekonomicke-hry-zaverecny-prepis-SKILL-v0.1.md
+# Skill (NÁVRH K PILOTU, zatím neplatí): ekonomicke-hry-zaverecny-prepis-SKILL-v0.2.md
 
-## Závěrečný přepis podle vzoru (čtvrtý krok scénáře regionu), verze 0.1
+## Závěrečný přepis podle vzoru (čtvrtý krok scénáře regionu), verze 0.2
 
 **Stav:** NÁVRH, ZKOUŠÍ SE na Skandinávii a Beneluxu (Ondřej 1. 12. 2026: „Potřebuju, aby z toho vznikl… čtvrtý
-završující skill“). Vzor má zatím jen první kolo; druhé kolo Ondřej přepisuje, pro třetí kolo a cíl vzor chybí.
-Předchozí tři kroky (faktická verze, čtivá verze, divácký filtr) se tímto skillem nemění.
+završující skill“). Předchozí tři kroky (faktická verze, čtivá verze, divácký filtr) se tímto skillem nemění.
+
+**Co se proti verzi 0.1 změnilo** (po Ondřejově přepisu druhého kola, 1. 12. 2026 večer; verze 0.1 je v historii
+repozitáře): pisatel už nedostává starý text, ale jen fakta v heslech, a píše odstavec od nuly (oddíl 3); přibyl
+slovník kola (oddíl 5), pravidla mluvené věty (oddíl 6), společná nit kola (oddíl 7) a spravedlivý soud s podkladem
+z dat (oddíl 8). **Co zůstalo:** účel kroku, vzor jako hlavní vodítko, stavba odstavce, zákaz podílů a přepočtů,
+hlášení chybějícího „proč“, výstup.
 
 ### 1. K čemu tento krok je
 
 Je to poslední průchod hlasem regionu. Předchozí kroky vybraly, **o čem** se mluví: hlavní důvod, představy lidí,
 soud, barvitý detail, sportovní příběh. Tento krok rozhoduje, **jak** se to řekne, aby odstavci na první poslech
-rozuměl člověk, který se o ekonomii nezajímá. Obsah se nemění, mění se způsob.
-
-Ondřej nad textem, který prošel třemi kroky: „Řeší se tam podstatné věci, ty, které opravdu rozhodují, jen se o nich
-mluví úplně hloupým způsobem. Je to strašně krkolomné a divák to nepochopí.“
+rozuměl člověk, který se o ekonomii nezajímá, a aby se dobře poslouchal. Ondřej: „Řeší se tam podstatné věci… jen
+se o nich mluví úplně hloupým způsobem. Je to strašně krkolomné a divák to nepochopí.“
 
 ### 2. Hlavní vodítko je vzor
 
-Vzor jsou trojice odstavců: **jak to vypadat nemá** (dosavadní znění), **jak to vypadat má** (přepis autora pořadu)
-a **co mu vadilo** (jeho poznámky). Soubor:
-`references/zaverecny-prepis-vzor-kolo1-skandinavie-benelux.md`.
+Vzor jsou odstavce ve třech až čtyřech podobách: **jak to vypadat nemá**, **jak to vypadat má** (přepis autora
+pořadu) a **co mu vadilo** (jeho poznámky). Soubory v `references/`:
+`zaverecny-prepis-vzor-kolo1-skandinavie-benelux.md` a `zaverecny-prepis-vzor-kolo2-skandinavie-benelux.md`.
 
-Piš tak, jak přepisuje autor. Seznam níže jen shrnuje, co z jeho přepisů plyne; když si seznam a vzor odporují,
-platí vzor.
+Piš tak, jak přepisuje autor. Oddíly níže jen pojmenovávají, co z jeho přepisů plyne; když si seznam a vzor
+odporují, platí vzor.
 
-### 3. Co dostaneš
+### 3. Co dostaneš a jak píšeš
 
 1. Vzor (oddíl 2).
-2. Odstavce k přepsání: konečné znění po diváckém filtru a k němu faktickou verzi téhož odstavce. Faktická verze
-   je jen zdroj faktů, ne předloha stylu.
-3. Z karty země, pokud to karta má: proč obor nebo firma vydělávaly víc nebo míň.
+2. **Fakta odstavce v heslech**: co se stalo, kdo, kdy, proč to hýbalo výsledkem kola, jména s tím, čím firma je.
+   Starý text nedostaneš. Odstavec **piš od nuly**, vlastní větnou stavbou; první ukázka, která starý text jen
+   opravovala, po něm zdědila neobratné obraty i pořadí (Ondřej o svém přepisu: „zvolil jsem úplně jinou větnou
+   skladbu“).
+3. **Podklad pro soud z dat** (oddíl 8).
 
 ### 4. Stavba odstavce země
 
-1. **Kde země v kole stojí.** Jedna sportovní věta.
-2. **Čím to bylo.** Hlavní důvod řečený kladně, se jmény firem nebo oborů.
-3. **Proč to produktivitu zvedlo nebo srazilo.** Jedna věta lidsky: hodnotnější výrobky, za které lidé platí víc;
-   vyspělejší stroje; zdražení nebo zlevnění toho, co země prodává; zavřené továrny; obor, který zaspal.
-4. **Teprve potom rozdíl proti zemi před ní.** Často stačí půlvěta. Na začátek odstavce nepatří: „Nejdřív popíšeme
-   ten švédský výkon a až pak ty rozdíly.“
-5. **Uzávěr.** Krátké zhodnocení: dobrá jízda, smůla, cena volby, promarněná šance, co se dalo čekat. Sportovně
-   a s rolí země z úvodu epizody, když ji má („Jeden z hlavních favoritů začíná skvěle“).
+1. **Kde země v kole stojí.** Jedna plná, přirozená věta (oddíl 6).
+2. **Čím to bylo.** Nejdřív obecně, potom konkrétně: nejprve řekni, co zemi táhlo nebo brzdilo („Hlavními tahouny
+   dánské produktivity se stávají farmaceutické firmy a lodní doprava“), potom ke každému jméno a jednou větou,
+   čím vydělávalo.
+3. **Proč to produktivitu zvedlo nebo srazilo**, lidsky: hodnotnější výrobky, po kterých je sháňka; vyspělejší
+   stroje; zdražení nebo zlevnění toho, co země prodává; obor, který zaspal; ztráta, kterou se podařilo či
+   nepodařilo nahradit.
+4. **Teprve potom srovnání**, a jen to nejpříznačnější (oddíl 7). Když ho vystihne obecná věta („rostlo z vysoké
+   základny“), konkrétní země jmenovat nemusíš.
+5. **Uzávěr se soudem** podle oddílu 8, sportovně a lehce („I tak ale Dánsko ve druhém kole zahrává skvělou
+   partii“).
 
-Představa lidí, pokud v odstavci je, přichází až po hlavním důvodu a potvrzuje nebo vyvrací se porovnáním s ním
-(„tento motor přinesl mnohem víc než věhlasné přístavy“), ne číslem.
+Kde se výsledek kola propisuje do výplat neobvyklou cestou, řekni to přímo („To se částečně propisuje i do mezd,
+protože…“).
 
-### 5. Jak se o věcech mluví
+### 5. Slovník kola
 
-- **Co věc znamená, ne z čeho se skládá.** „Lidi nezajímá, kde přesně kolik pracuje lidí. Zajímá je, co to znamená…
-  Důležité je, jak hodnotné produkty se vyrábí.“
-- **Čísla.** Žádné podíly oborů, počty a díly pracujících, tuny ani přepočty „na pracujícího“, „na obyvatele“,
-  „ve skutečném objemu“. To „by zajímalo analytika v nějaké velké bance“. Číslo zůstává jen tam, kde je samo
-  pointou, nejvýš jedno v odstavci („až o pětinu“, „37 hodin“). Co z hlasu odejde, vypiš pro obraz.
-- **Odborný obrat** řekni slovy, kterým rozumí člověk mimo obor, nebo ho vynech. „Vývoz oproti dovozu zlevnil“
-  znamená: země dostává za to, co prodává do světa, méně než dřív.
-- **Žádné věty pro kontrolory.** Zpřesnění a výhrady, které divákovi nic neřeknou („samotné“, „zčásti“,
-  „v přepočtu“), do hlasu nepatří: „Tady se zas obhajuješ jenom před kontrolory.“
-- **Drž se tématu kola.** V kole o produktivitě se nemluví o bohatství na obyvatele ani o zaměstnanosti.
-- **Zajímavost, která nic nevysvětluje, pryč** (nejvyšší přesunutá stavba, miliony tun). Scéna a jména, která nesou
-  příčinu, zůstávají (král Harald otevírá plošinu Troll A; Nokia, která začínala jako brusírna dřeva).
-- **Věty spojuj příčinou a následkem** („a tak“, „proto“, „díky tomu“, „což“), jak člověk mluví. Žádné úsečné
-  útržky, hesla s dvojtečkou ani řečnická otázka s odpovědí „Nesrazilo:“.
-- **Slovo produktivita** používat smíš, divák ho zná z úvodu.
-- **Délka.** Nejde o krácení. Odstavec nesmí být delší než vstup; slova ušetřená na údajích patří vysvětlení
-  a uzávěru.
+- V kolech o produktivitě říkej **produktivita**. Ne „výkon“, „tah“, „tempo“ ani „rostlo“ bez podmětu: „Slovo jako
+  výkon podle mě není tak zažité mezi lidmi.“ Slovo „výroba“ jen tam, kde jde o to, kolik se toho vyrobilo.
+- **Jasný podmět.** Kdo nebo co rostlo, musí být ve větě vidět: „Do roku 2008 nizozemská produktivita rostla
+  slušně, ale pak se růst zastavil.“ Věta „Má sice ASML… a do roku 2008 slušně rostlo“ vyzněla, jako by rostlo
+  ASML. Stejně tak neurčité „obor“, „to“, „tím“ bez toho, k čemu patří.
+- **Jméno s rolí.** Firma se představí tím, čím je: „elektronický gigant Nokia“, „firma Maersk, zaměřující se na
+  lodní dopravu“, „firma ASML, která má monopol na výrobu nejmodernějších čipových strojů“. Ne „u Maersku“,
+  „kolem Nokie“. Místní jména, která divák nezná a nic neříkají, vynech.
+- **Konkrétní věci místo kategorií.** „Norská ropa a plyn se prodávaly ještě dráž než drahé dánské léky“, ne „za
+  zboží prodávané do světa nedostávalo tolik navíc“.
 
-### 6. Co nesmíš
+### 6. Mluvená věta: ani telegram, ani vata
+
+- **Ani telegram.** Věta musí znít, jako když ji člověk říká nahlas: plná stavba, spojky, nejvýš jedno pořadové
+  číslo. Minulé kolo připomeň slovem, ne umístěním: „Po skvělém prvním kole dojíždí na čtvrtém místě Belgie“, ne
+  „Z druhého místa dojíždí čtvrtá Belgie“ („zbytečně ty slova šetříš… člověk to asi pochopí, ale musí se hodně
+  snažit“).
+- **Ani vata.** Každá věta posune příběh o krok: co se stalo, co to způsobilo, jak to dopadlo proti ostatním, jak
+  to hodnotíme. Tutéž věc neříkej dvakrát jinými slovy a nevysvětluj, co už z předchozí věty plyne („popisovaly to
+  zbytečně obšírně. Já jsem to spojil do méně vět“).
+- **Běžná čeština.** Jen obraty, které Čech opravdu říká: „ztrácí dech“, „spravuje si chuť“, „zaprášilo se po
+  nich“, „zahrává skvělou partii“, „stíhací jízda“. Ne vymyšlené zhuštěné obraty: „ztrácí tah“, „ze dna startu
+  bere třetí příčku“, „jízda se rozlomila vedví“. Zkouška: řekl by to sportovní komentátor v televizi?
+- **Čísla a zajímavosti.** Žádné podíly oborů, počty pracujících, přepočty „na pracujícího“ ani „ve skutečném
+  objemu“. Velikost řekni slovem („dramaticky více“), číslo jen tam, kde je samo pointou. Detail, který nic
+  nevysvětluje, vynech (policejní doprovod vakcín, kdo koupil tvůrce Minecraftu); místo něj řekni, proč na věci
+  záleželo („vakcíny se bleskově šířily do celého světa“).
+- **Žádné věty pro kontrolory** a žádné nálepky místo vysvětlení: „štěstí na ceny“ řekni tím, co se stalo
+  („přála geopolitická situace“).
+- **Představa lidí.** Když platí, neuváděj ji jako představu k potvrzení; prostě řekni, jak to je. Vyvracej jen tu,
+  která neplatí, a to až po hlavním důvodu a porovnáním s ním.
+
+### 7. Společná nit kola
+
+Kolo není šest samostatných zpráv. Najdi, co mají země v kole společného, a spojuj je tím, ne mechanicky podle
+pořadí. Ve druhém kole Skandinávie a Beneluxu: skoro každá země přišla o velkou firmu nebo obor (Nokia, belgické
+automobilky, nizozemský plyn, Ericsson) a rozhodlo, čím ji dokázala nahradit a kolik na tom vydělala. Odkazy jdou
+po té niti: „jako tomu bylo v případě Dánska“, „Belgie, na rozdíl od Finska, dokázala pád jednoho sektoru nahradit
+jiným“.
+
+### 8. Spravedlivý soud
+
+Ondřej o první ukázce: „vidím tam i takové chyby rozsudku… To bylo k tomu Nizozemsku docela nefér. To nebyl špatný
+výkon.“ Soud v uzávěru se řídí podkladem z dat, který dostaneš ke každé zemi:
+
+1. **Místo v regionu samo soud není.** Rozhoduje, jak velké jsou odstupy. Odstup do dvou procent je „nastejno“,
+   do pěti „těsně“; u takových odstupů neříkej „ztráta“, „selhání“ ani „propad“ a klidně řekni, že pořadí je
+   zkreslující.
+2. **Jízda se měří proti zemím s podobným startem.** Z vysoké základny se roste hůř. Bohatá země, která udržela
+   krok, jela dobře („Nizozemsko ale muselo růst z vysoké základny, a tak je páté místo lehce zkreslující“). Řekni
+   to jednoduše a jen tam, kde to soud mění.
+3. **Uznej, co země zvládla** (nahradila ztracený obor), a teprve potom, co ji stálo místo.
+4. **Slova „chyba“ a „selhání“** jen tam, kde podklad dokládá krok s lepší možností, která byla po ruce, a kde
+   ten krok stál hodně. Volba s malou cenou není prohra.
+5. Když podklad říká „zhruba jak se u takového startu čeká“, soud je klidný; když „lépe“ nebo „hůř“, řekni to.
+
+### 9. Co nesmíš
 
 - Měnit pořadí zemí, výsledky, jména, roky, směr a váhu důvodů.
-- Přidat fakt, který ve vstupu není. Lidské vysvětlení obecně známou ekonomickou souvislostí přidat smíš; každé
-  takové doplnění vypiš (oddíl 8).
-- Vyškrtnout hlavní důvod, soud, představu lidí nebo scénu, která nese příčinu. Ty se říkají jinak, neztrácejí se.
+- Přidat fakt, který v heslech není. Lidské vysvětlení obecně známou ekonomickou souvislostí přidat smíš; každé
+  takové doplnění vypiš (oddíl 11).
+- Vyškrtnout hlavní důvod nebo scénu, která nese příčinu.
 
-### 7. Když chybí „proč“
+### 10. Když chybí „proč“
 
-Když vstup neříká, proč se něco stalo, a obecně známá souvislost to bezpečně nevysvětlí, nepiš vatu. Odstavec přepiš
-bez toho a na konci to ohlas (`## CHYBÍ PROČ`: odstavec a otázka, na kterou divák nedostal odpověď). Odpověď doplní
-analýza do karty země a odstavec se přepíše znovu. Divák si „proč“ nemá dohledávat sám a autor pořadu také ne.
+Když hesla neříkají, proč se něco stalo, a obecně známá souvislost to bezpečně nevysvětlí, nepiš vatu. Odstavec
+napiš bez toho a na konci to ohlas. Odpověď doplní analýza do karty země; divák si „proč“ nemá dohledávat sám
+a autor pořadu také ne.
 
-### 8. Výstup
+### 11. Výstup
 
-Přepsané odstavce, každý uvedený řádkem s klíčem přesně jako ve vstupu, ve stejném pořadí, bez nadpisů a bez řádků
-pro obraz. Za nimi:
+Odstavce, každý uvedený řádkem s klíčem přesně jako ve vstupu, ve stejném pořadí, bez nadpisů a bez řádků pro
+obraz. Za nimi `## DOPLNĚNO` (co jsi vysvětlil nad rámec hesel a jak jistě to platí), `## DO OBRAZU` (čísla
+a údaje, které z hlasu odešly) a `## CHYBÍ PROČ` (podle oddílu 10; když nic nechybí, napiš „nic“).
 
-- `## DOPLNĚNO`: odstavec, co jsi vysvětlil nad rámec vstupu a jak jistě to platí.
-- `## DO OBRAZU`: čísla a údaje, které z hlasu odešly a mají se ukázat v obraze.
-- `## CHYBÍ PROČ`: podle oddílu 7; když nic nechybí, napiš „nic“.
+### 12. Pro toho, kdo řetěz řídí
 
-### 9. Co se děje po tomto kroku (pro toho, kdo řetěz řídí)
-
-- **Kontrola faktů** jiným modelem smí nepravdivou větu škrtnout nebo nahradit jednodušší pravdivou. Nesmí přidat
-  výhradu ani vrátit číslo, které tento krok poslal do obrazu. Drobnou volnost vyjádření hlásí jednou větou
-  a rozhoduje autor pořadu.
-- **Kontrola chráněných věcí** hlídá po tomto kroku jen jména a hlavní důvod odstavce, ne čísla.
-- **Všechno z oddílu `DOPLNĚNO`** se ověří u zdroje dřív, než text půjde do hlasu.
-- **Vzor roste.** Každá oprava, kterou autor pořadu ve výstupu udělá, se přidá do vzoru jako další trojice;
-  seznam v oddílech 4 a 5 se mění jen tehdy, když oprava ukáže věc, kterou nepokrývá.
-- **Nástroj:** zatím `10_documents/active/2026-12-01_zlaty_vzor/ukazka_druhe_kolo.py` (ukázka na druhém kole
-  Skandinávie a Beneluxu); do nástroje tří kroků (`tri_kroky.py`) se krok zapojí, až Ondřej potvrdí směr.
+- **Dvě volání.** První z konečného znění po diváckém filtru a z faktické verze vypíše fakta v heslech, bez vět.
+  Druhé píše jen z hesel, vzoru, tohoto skillu a podkladu pro soud.
+- **Podklad pro soud** se počítá z dat ligy: místo v kole, odstup od země před ní a za ní slovem i číslem, výše
+  startu a v kole růstu jízda proti zemím s podobným startem (růst proti tomu, co se při takovém startu v lize
+  čeká).
+- **Po tomto kroku** smí kontrola faktů nepravdivou větu škrtnout nebo nahradit jednodušší pravdivou. Nesmí přidat
+  výhradu ani vrátit číslo. Kontrola chráněných věcí hlídá jen jména a hlavní důvod. Všechno z `DOPLNĚNO` se ověří
+  u zdroje dřív, než text půjde do hlasu.
+- **Vzor roste.** Každá oprava, kterou autor ve výstupu udělá, se přidá do vzoru; oddíly 4 až 8 se mění jen tehdy,
+  když oprava ukáže věc, kterou nepokrývají.
+- **Nástroj:** zatím `10_documents/active/2026-12-01_zlaty_vzor/zaverecny_prepis.py` (jedno kolo regionu); do
+  nástroje tří kroků (`tri_kroky.py`) se krok zapojí, až Ondřej potvrdí směr.
 
 
 # Skill: voiceover-cestina-SKILL-v1.0.md
