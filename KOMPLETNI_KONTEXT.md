@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 01. 12. 2026 21:16 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `426a17bd`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 01. 12. 2026 21:37 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `c4477c15`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -12072,8 +12072,11 @@ přepisů jako hlavní vodítko, slovník, mluvená věta, spravedlivý soud, pe
    mechanismus, soud a co za to lidé mají, očekávání, přidělené srovnání, nejvýš jeden detail, nejvýš jedno číslo.
    Co v zadání není, pisatel nevidí a neřekne.
 2. **Pisatel** napíše odstavec od nuly podle zadání, tohoto skillu a vzoru. O obsahu nerozhoduje.
-3. **Slepý posluchač** (další model, jen hlas, žádné podklady) odpoví na čtyři otázky; co neprojde, se píše znovu.
-   Autor pořadu dostává až to, co prošlo.
+3. **Čtení očima autora a vrácení s výtkou.** Koordinující sezení hotový hlas přečte tak, jak by ho četl autor
+   pořadu, a odstavec s vadou vrátí pisateli s konkrétní výtkou (`oprava_odstavcu.py`); ostatní odstavce zůstávají.
+   Takhle vzniklo Pobaltí, o kterém Ondřej 1. 12. 2026 večer řekl „toto už se povedlo“. Slepý posluchač (další model, jen
+   hlas, čtyři otázky) tuhle práci zatím nepřevzal: na Ondřejových odmítnutých a přijatých odstavcích se s ním
+   shodl jen v pěti případech z dvanácti. Autor pořadu dostává až to, co čtením prošlo.
 
 ### 2. Pro koho píšeš
 
@@ -12129,7 +12132,16 @@ závod evropských zemí o čisté výplaty.
 - **Růst:** co zemi táhlo nebo brzdilo, co ztratila a čím to nahradila. Soud proti zemím s podobným startem;
   z vysoké základny se roste hůř.
 - **Daně a odvody:** nejdřív, jestli lidem zbude hodně, nebo málo. Potom kdo to platí a proč. Nakonec co za to
-  lidé mají. Nízké místo tu není selhání, je to cena volby.
+  lidé mají (důchod, lékař, školy; Ondřej po Pobaltí: „opravdu by bylo dobré zmínit, co lidé dostávají za ty
+  daně“). Nízké místo tu není selhání, je to cena volby.
+- **Cíl (skutečná čistá výplata):** zkouší se poprvé na Pobaltí, vzor od autora zatím není. Země jdou od poslední
+  k vítězi. Odstavec: kde země dojela a jak to celé dopadlo; **dvě částky** spojené větou o cenách (kolik přijde
+  na účet a „za to si doma koupí tolik, co průměrný Evropan za … eur“), jiná čísla ne; nejvýš jedna věc, kterou
+  divák z kol neví; uzávěr se soudem nad celou jízdou a s emocí (vítěz si zaslouží nadšení, i poslední mohl jet
+  dobře). Co zaznělo v kolech, se nevypráví znovu, stačí tři čtyři slova. Ceny vysvětlují rozdíl mezi částkami,
+  ne pořadí. Odstavec neprozradí vítěze ani zemi, která teprve dojede, a neříká místo v celé lize. Závěr regionu:
+  kdo vyhrál, kam se region zařadil mezi země, které už dojely (jen zajímavá místa, slovy), nejvýš jeden souboj
+  přes hranice regionu a předávka dalšímu regionu.
 
 ### 7. Co nesmíš
 
@@ -12151,7 +12163,9 @@ v souborech `…-vzor-kolo1/2/3-skandinavie-benelux.md`. Vzor ukazuje způsob, n
 ### 10. Pro toho, kdo řetěz řídí
 
 - Nástroj: `10_documents/active/2026-12-01_zlaty_vzor/novy_postup.py` (podklady z karet, zadání odstavců, psaní,
-  slepý posluchač, znění vedle dosavadního).
+  slepý posluchač, znění vedle dosavadního; pro cíl regionu kroky `podklady-cil`, `brief-cil`, `pis-cil`)
+  a `oprava_odstavcu.py` (cílený přepis odstavců s výtkou). Dramaturgem i pisatelem je Gemini 4 Neon (Ondřej
+  1. 12. 2026: „přirozenější než ten Carbon“, levnější a rychlejší); Carbon při zkoušce zhušťoval.
 - Zadání odstavce říká, co v kartě chybí (pole CHYBÍ). To je úkol pro analýzu, pisatel ani dramaturg si odpověď
   nevymýšlejí.
 - Slepý posluchač smí do provozu, když na Ondřejových odmítnutých a přijatých odstavcích pozná aspoň pět z šesti na
