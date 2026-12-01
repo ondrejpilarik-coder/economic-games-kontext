@@ -11099,6 +11099,9 @@ závod evropských zemí o čisté výplaty.
   a žádný neopakuj v regionu dvakrát.
 - **Velikost slovem** („hlavním tahounem“, „dramaticky více“), ne zlomkem. Číslo jen to, které zadání povoluje.
 - **Žádné věty pro kontrolory** a žádné nálepky místo vysvětlení.
+- **Raději vynech, než zhušťuj.** Když se zadání nevejde do odstavce tak, aby ho divák stihl pochopit na jeden
+  poslech, vynech to nejméně důležité a napiš to do POCHYBNOSTÍ. Zadání odstavce proto nese nejvýš jednu věc navíc
+  (srovnání, představu lidí, nebo detail).
 
 ### 6. Podle druhu kola
 

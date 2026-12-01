@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 01. 12. 2026 19:16 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `f04756f6`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 01. 12. 2026 19:52 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `16bfd54c`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -12111,6 +12111,9 @@ závod evropských zemí o čisté výplaty.
   a žádný neopakuj v regionu dvakrát.
 - **Velikost slovem** („hlavním tahounem“, „dramaticky více“), ne zlomkem. Číslo jen to, které zadání povoluje.
 - **Žádné věty pro kontrolory** a žádné nálepky místo vysvětlení.
+- **Raději vynech, než zhušťuj.** Když se zadání nevejde do odstavce tak, aby ho divák stihl pochopit na jeden
+  poslech, vynech to nejméně důležité a napiš to do POCHYBNOSTÍ. Zadání odstavce proto nese nejvýš jednu věc navíc
+  (srovnání, představu lidí, nebo detail).
 
 ### 6. Podle druhu kola
 
