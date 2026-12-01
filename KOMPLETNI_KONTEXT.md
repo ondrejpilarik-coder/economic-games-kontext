@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 01. 12. 2026 12:22 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `c046542b`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 01. 12. 2026 14:15 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `0016a1cb`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -464,6 +464,12 @@ cestou do hlasu. Co se tím mění:
   dokud ho Ondřej neschválí.** Karta země nově nese i barvitý detail (`voice_core.color`) a sportovní příběh
   (`thesis.race_story`). Stav, čísla a otevřené otázky: `PREKLADOVY_MUSTEK.md` a
   `10_documents/active/2026-12-01_nocni_beh_ctyri_regiony/STAV.md`.
+- **Doba kola (Ondřej 1. 12. 2026 při ručním krácení Balkánu: „u produktivity do roku 1996 se… objevují údaje…
+  k roku 2024… Tam není žádná kontrola?“):** v prvním kole (start 1996) nezazní rok po startu, „dnes“ ani
+  „v cílovém roce“; slavná věc z dneška smí zaznít jen tím, co platilo už tehdy, a dnešní číslo patří do obrazu
+  s rokem nebo do cíle. Totéž platí pro pole karty, která jdou do hlasu (hlavní věc, barva, soud, rozdíl proti
+  sousedovi). Hlídají to `scripts/kontrola_karty_zeme_v2.py` a `scripts/kontrola_scenare_v2.py` (nález). Opravy
+  karet a sedmi vět čtivých verzí: `10_documents/active/2026-12-01_doba_kola/`.
 - Zapsáno na místě ve skillu faktické verze 3.0, ve skillu analýzy zemí 2.0, ve skillu čtivé verze 3.12 a v kontrole
   karet zemí. Důvody: `voiceover-scenar-regionu-HISTORIE.md`. Co je hotové a co čeká: `PREKLADOVY_MUSTEK.md`.
 
@@ -10319,6 +10325,7 @@ Gemini tak u každého odstavce ví, co má divák pochopit.
 
 **Barva a sportovní příběh v kartě (Ondřej 1. 12. 2026: „v té kartě ponechat ten energetický náboj, barvitost a soudy výkonu a ideálně i takové ty sportovní příběhy… ty příběhy sportovní nám z toho trošku vypadly“).** Karta nese nejen fakta, ale i to, z čeho se dá vyprávět:
 - `voice_core.color` (u každého kola a v cíli): jeden až dva barvité detaily ze života k tomuto kroku, které má hlas udržet i při krácení: konkrétní událost, místo, firma, výrobek, rok nebo číslo, které je samo příběhem („fronty před bankou Northern Rock“, „východní mzdy přepočtené na marky jedna k jedné“, „3 700 zavřených závodů“). Každý má oporu ve zdroji; výčet čísel barva není.
+- **Co jde do hlasu kola, patří do doby toho kola (Ondřej 1. 12. 2026 nad prvním kolem: „u produktivity do roku 1996 se… objevují údaje… k roku 2024“; větu o Rotterdamu s překladem z roku 2024 četl jako údaj o startu: „je to strašně krkolomné“).** Hlavní věc, druhá věc, mluvená část údaje o velikosti, barva, věta soudu i rozdíl proti sousedovi (`voice_core.main_thing`, `second_thing`, `scale_fact` před částí „Do obrazu“, `color`, `verdict_line`, `neighbor.line_for_voice`) říkají jen to, co se stalo nebo platilo nejpozději v roce, který kolo měří: ve startovním kole nic po roce 1996 a žádné „dnes“. Slavná věc z dneška (flotila rejdařů k roku 2024, překlad přístavu v roce 2024, dnešní podíl vývozu) smí do prvního kola jen v podobě, která platila už tehdy, a bez dnešního čísla („Rotterdam byl už tehdy největší přístav Evropy“); dnešní číslo patří do části „Do obrazu“ s rokem, nebo do cíle. Totéž platí pro tvář země (`country_face`) a pro představu lidí určenou tomuto kolu: vyvrací se údajem z doby kola. `color` je vždy seznam vět, ne jeden řetězec. Kontrola: `scripts/kontrola_karty_zeme_v2.py` (rok po období kola nebo „dnes“ v polích pro hlas startovního kola je nález; závorka se zdrojem se nehlídá).
 - `thesis.race_story` (jednou za zemi): sportovní příběh země v regionu, jen z dat pořadí (`liga_data.json`: místa v regionu v kolech, po kolech a v cíli). Pole `arc` (oblouk: stíhací jízda, zaseknutí po velkém startu, studená sprcha v daních, tichý trumf ve třetím kole, jízda start–cíl, rozplynutý náskok, obrat na cílové pásce, trpělivé ukrajování manka, nebo klidná jízda, když se nic nestalo), `duel` (s kým země svádí souboj o místo a kde se rozhodl) a `line` (dvě věty, jak by to řekl sportovní komentátor). Posun, který v datech není, se nevymýšlí.
 - Soud výkonu je ve `voice_core.verdict_line` (odstavec výše). Energii dodává hlas; karta mu k ní dává materiál: soud, barvu a závodní příběh.
 
@@ -11259,6 +11266,13 @@ divák v částkách ztratí.
   („jenže zaměstnává jen každého dvoustého“ patří do obrazu). Po tváři přijde skutečný důvod, řečený kladně. Jména,
   která karta uvádí u hlavní věci (`voice_core.names`), tváří nejsou: jsou to příklady skupiny a v hlase zaznít mají
   (oddíl 2B).
+- **V kole zazní jen to, co do jeho doby patří.** V prvním kole (start 1996) nezazní rok po startu, „dnes“ ani
+  „v cílovém roce“. Divák takový údaj čte jako údaj o startu: větu „přístav Rotterdam, který i v cílovém roce 2024
+  přeložil skoro 436 milionů tun“ pochopil Ondřej tak, že na tom bylo Nizozemsko dřív hůř („je to strašně
+  krkolomné“, 1. 12. 2026). Tvář země nebo představa lidí z dneška smí v prvním kole zaznít jen tím, co platilo už
+  tehdy, bez dnešního čísla („doma má největší evropský přístav Rotterdam“); dnešní číslo patří do řádku pro obraz
+  s rokem, nebo do cíle. Pozdější údaj se do prvního kola nepřemosťuje vsuvkou. Kontrola
+  `scripts/kontrola_scenare_v2.py` to ve faktické i čtivé verzi hlásí jako nález.
 
 #### 4.6 Značení pro Gemini a řádky pro obraz
 
@@ -11803,6 +11817,7 @@ Ondřej nad první krátkou verzí Západní Evropy: *„je to strašně chladn�
 ### 4. PRÁCE S HYPOTÉZAMI (`public_beliefs`) – TROJÚHELNÍK + 6 STYLŮ
 
 * **Závazné místo (`target_slot`):** Hypotézu nech přesně v kole, kde stojí ve faktické verzi.
+* **Doba kola:** V odstavcích prvního kola (start 1996) neříkej rok po startu, *„dnes“* ani *„v cílovém roce“*. Když faktická verze takový údaj v prvním kole má, řekni jen to, co platilo už tehdy, a dnešní číslo pošli do obrazu (protokol, `do_obrazu`); nepřemosťuj ho vsuvkou (*„který i v cílovém roce 2024 přeložil…“*), divák ji čte jako údaj o startu. Věty o startu drž v minulém čase tam, kde nesou údaj (*„finance zaměstnávaly“*, ne *„zaměstnávají“*).
 * **Zákaz referátových úvodů, razítka „napůl“ a povýšení `odhad_ai`:** Verdikt vždy vyjádři obsahem. Položku z `odhad_ai` nikdy nevydávej za „rozšířenou představu lidí“. Nové stereotypy nevymýšlej.
 * **(3.7) Povinný Trojúhelník hypotézy:** Každá hypotéza musí v 1–2 plynulých větách uzavřít všechny tři vrcholy:
   1. **Podezřelý + 1–2 slova motivu** (*proč* by měl mzdy zvedat či srážet),
