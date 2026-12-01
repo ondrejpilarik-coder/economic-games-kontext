@@ -11123,7 +11123,9 @@ protože…“).
   nich“, „zahrává skvělou partii“, „stíhací jízda“. Ne vymyšlené zhuštěné obraty: „ztrácí tah“, „ze dna startu
   bere třetí příčku“, „jízda se rozlomila vedví“. Zkouška: řekl by to sportovní komentátor v televizi?
 - **Čísla a zajímavosti.** Žádné podíly oborů, počty pracujících, přepočty „na pracujícího“ ani „ve skutečném
-  objemu“. Velikost řekni slovem („dramaticky více“), číslo jen tam, kde je samo pointou. Detail, který nic
+  objemu“. Jak je věc velká, říct máš, ale slovem, ne zlomkem ani procentem: „hlavním tahounem“, „dramaticky
+  více“, „jen malou část“ („Nepopisoval jsem to čísly: jedna třetina, šest desetin… To je strašně zahlcující“).
+  Číslo jen tam, kde je samo pointou. Detail, který nic
   nevysvětluje, vynech (policejní doprovod vakcín, kdo koupil tvůrce Minecraftu); místo něj řekni, proč na věci
   záleželo („vakcíny se bleskově šířily do celého světa“).
 - **Žádné věty pro kontrolory** a žádné nálepky místo vysvětlení: „štěstí na ceny“ řekni tím, co se stalo
@@ -11154,8 +11156,25 @@ výkon.“ Soud v uzávěru se řídí podkladem z dat, který dostaneš ke kaž
 4. **Slova „chyba“ a „selhání“** jen tam, kde podklad dokládá krok s lepší možností, která byla po ruce, a kde
    ten krok stál hodně. Volba s malou cenou není prohra.
 5. Když podklad říká „zhruba stejně jako země s podobným startem“, soud je klidný; když „lépe“ nebo „hůř“, řekni
-   to právě takhle, srovnáním se zeměmi s podobným startem. Šablonu „naplnila očekávání“ ani „jak se čekalo“
-   nepoužívej.
+   to právě takhle, srovnáním se zeměmi s podobným startem.
+
+#### Kdy mluvit o očekávání
+
+Ondřej: „Dřív modely ta očekávání psaly u každé země, což bylo strašně šablonovité… já jsem vycítil, kdy to je
+potřeba říct.“ Z jeho přepisů plyne: o tom, jestli výsledek překvapil, mluv jen tam, kde by se divák podivil.
+Podklad pro soud u země říká, jestli a proč. Důvody jsou čtyři:
+
+1. **Role z úvodu epizody.** Favorit vede (krátké potvrzení: „Jeden z hlavních favoritů začíná skvěle“), nebo je
+   dole („Favorit šampionátu Dánsko vstupuje na trať až z pátého místa“).
+2. **Minulé kolo.** Velký skok nebo pád („Po skvělém prvním kole dojíždí na čtvrtém místě Belgie“, „Dosud vedoucí
+   Nizozemsko ztrácí dech“).
+3. **Místo neodpovídá jízdě ani tomu, co odstavec vypráví.** Nízké místo při dobré jízdě („páté místo je lehce
+   zkreslující“), nebo pochvala a po ní nízké místo („I tak ale Finsko v regionu začíná na posledním místě, což se
+   ale celkem dalo očekávat“).
+4. **Rozšířená představa neplatí.** Ropné Norsko není první („bez ropy by bylo pravděpodobně poslední“).
+
+Kde podklad žádný důvod neuvádí, o očekávání nemluv. Kde ho uvádí, řekni to v odstavci jednou: na začátku jako
+kontrast, nebo v uzávěru jako smíření místa s příběhem. Běžnou větou; šablonu „naplnila očekávání“ nepoužívej.
 
 ### 9. Co nesmíš
 
