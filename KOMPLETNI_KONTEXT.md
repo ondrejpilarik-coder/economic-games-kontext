@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 01. 12. 2026 00:56 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `ccdb7701`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 01. 12. 2026 01:09 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `ccdb7701`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -10449,6 +10449,11 @@ Gemini tak u každého odstavce ví, co má divák pochopit.
 
 **Soud pro hlas (`voice_core.verdict_line`, zkouší se od 1. 12. 2026 na Západní Evropě).** Ondřej nad konečným textem: „ty lidi potřebují nějaký rozsudek… musíš se domyslet, jestli ty země to udělaly dobře nebo špatně.“ Karta soudy měla, ale v polích, která pisatel nedostával, a ve druhém kole je u všech pěti zemí Západní Evropy soud nad kolem prázdný. Každé kolo a cíl proto dostává jednu větu soudu běžnými slovy a pole `verdict_basis` s tím, o které pole karty se opírá. Skládá se jen z toho, co karta dokládá: dílčí soud nad krokem vlády nebo firem (`dobry_tah`, `chyba` se slovem váhy a s lepší možností, která byla po ruce), soud nad kolem (`dedictvi`, `cena_volby`), jízda proti zemím s podobným startem (`performance_verdict`: nad, podle, pod; říká se „rostla rychleji než země s podobným startem“, nikdy „naplnila očekávání“), soud připsaný tomu, kdo ho vyslovil („podle Mezinárodního měnového fondu si brzdí samo“), a v cíli věta nad celou jízdou země. Kde karta soud neunese, věta říká, proč soud není na místě („není to čistá prohra: …“), a nic nevymýšlí. Čtivá verze větu dostane v poznámce `podklad` jako `soud` a smí ji říct vlastními slovy, nejvýš jednou v odstavci a ne silněji. Kolo, kde karta nemá soud nad kolem ani nad žádným krokem, je pro analýzu výzva doplnit ho, ne důvod mlčet.
 
+**Barva a sportovní příběh v kartě (Ondřej 1. 12. 2026: „v té kartě ponechat ten energetický náboj, barvitost a soudy výkonu a ideálně i takové ty sportovní příběhy… ty příběhy sportovní nám z toho trošku vypadly“).** Karta nese nejen fakta, ale i to, z čeho se dá vyprávět:
+- `voice_core.color` (u každého kola a v cíli): jeden až dva barvité detaily ze života k tomuto kroku, které má hlas udržet i při krácení: konkrétní událost, místo, firma, výrobek, rok nebo číslo, které je samo příběhem („fronty před bankou Northern Rock“, „východní mzdy přepočtené na marky jedna k jedné“, „3 700 zavřených závodů“). Každý má oporu ve zdroji; výčet čísel barva není.
+- `thesis.race_story` (jednou za zemi): sportovní příběh země v regionu, jen z dat pořadí (`liga_data.json`: místa v regionu v kolech, po kolech a v cíli). Pole `arc` (oblouk: stíhací jízda, zaseknutí po velkém startu, studená sprcha v daních, tichý trumf ve třetím kole, jízda start–cíl, rozplynutý náskok, obrat na cílové pásce, trpělivé ukrajování manka, nebo klidná jízda, když se nic nestalo), `duel` (s kým země svádí souboj o místo a kde se rozhodl) a `line` (dvě věty, jak by to řekl sportovní komentátor). Posun, který v datech není, se nevymýšlí.
+- Soud výkonu je ve `voice_core.verdict_line` (odstavec výše). Energii dodává hlas; karta mu k ní dává materiál: soud, barvu a závodní příběh.
+
 #### 11. Oblouk vzorců přes regiony (`output/analyza_v2/oblouk_vzorcu.md`)
 Po kontrole všech karet jedna stránka: 3 kola × 6 regionů. V každém poli vzorec regionu, vztah k předchozím regionům
 (`zaveden` / `potvrzen` / `rozsiren` / `zlomen` / `bez_pruzkazneho_vztahu`), test proti datům s pojmenovanými
@@ -11046,6 +11051,12 @@ Soudcem srozumitelnosti je Ondřej nad krátkou ukázkou. Model ji nepotvrdí, p
    země o místo za sousedem, které stojí jen na přepočtu.
 5. **Strop platí pro důvody, ne pro slova.** Odstavec smí být delší; hustší věta řešením není. Při krácení odchází
    nejdřív to, co je v pořadí z bodu 3 poslední; hlavní věc, její jména a údaj o velikosti se nekrátí.
+   **Soud, barva a závod se do stropu nepočítají a při krácení zůstávají** (Ondřej 1. 12. 2026: text bez nich je
+   „strašně chladné… akademické“ a lidem chybí „rozsudek“): věta soudu z karty (`voice_core.verdict_line`: co země
+   zahrála dobře, na co doplatila, co je volba s cenou; jednou v odstavci, vlastními slovy, ne silněji a nikdy
+   šablonou „naplnila očekávání“), barvitý detail ze života (`voice_core.color`) a závodní nit země (kde stála po
+   minulém kole, koho stíhá, s kým svádí souboj; z dat pořadí a z `thesis.race_story`). Při krácení jdou napřed
+   výčty a čísla.
 6. **Když karta příčinu nemá,** řekne se výsledek a kde země stojí proti ostatním. Nevědění se do hlasu nepřiznává
    a měření se nevykládá. Hlas neříká zlomek, po kterém zůstane otázka bez odpovědi („dělá to víc než třetinu
    odstupu“, když o zbytku karta mlčí).
@@ -11163,7 +11174,9 @@ vybírá z faktické verze na cílovou délku podle pevného pořadí škrtů a 
 oddíl 7; nástroj `tri_kroky.py`). Cílová délka od 1. 12. 2026: 1 500 slov (3 země), 2 300 slov (5 zemí, asi 15 až
 16 minut) a 2 700 slov (6 zemí). První zkouška s 1 750 slovy pro pět zemí vyšla podle Ondřeje chladně („hodně
 tlačený časem… bych to povolil třeba na 15, 16 minut, jestli to pomůže, aby to bylo mnohem víc barvitější,
-emocionálnější“). Divácký filtr délku drží. Tabulka níže je orientace pro pisatele faktické verze.
+emocionálnější“). Divácký filtr délku drží. Faktická verze je zásoba a má být o něco delší než čtivá: pisatel
+dostává cíl asi 1 550 slov (3 země), 2 450 slov (5 zemí) a 2 900 slov (6 zemí); tabulka níže ukazuje starší cíle
+z doby, kdy čtivá verze délku jen držela.
 
 | Velikost regionu | Cíl slov | Upozornění od | Ve videu asi |
 |---|---:|---:|---:|
@@ -11900,6 +11913,7 @@ Ondřej nad první krátkou verzí Západní Evropy: *„je to strašně chladn�
 * **Barva má přednost před výčtem.** Konkrétní událost, firmu, místo, rok a obraz ze života z faktické verze nech (*fronty před bankou, marka jedna k jedné, tisíce zavřených závodů, učni ve firmách*). Když se krátí, jdou napřed výčty a čísla, ne obraz.
 * **Emoce slovesem a stavbou věty, ne přívlastkem.** Napětí, překvapení, úleva, zklamání. Řečnická otázka a krátká věta v místě zvratu jsou v pořádku; řada krátkých vět za sebou ne.
 * **Soud o hře.** Kde poznámka `podklad` uvádí pole `soud`, řekni ho vlastními slovy jako komentátor: *zahrála to dobře, vyšlo jí to, doplatila na to, zaplatila za to, je to volba s cenou, přinesla si to z minulosti*. Nejvýš jeden soud v odstavci, ne silnější než v poznámce (co je tam „zčásti“ nebo „podle ekonomů“, zůstane „zčásti“ a „podle ekonomů“). V cíli je soud větou nad celou jízdou země. Kde poznámka pole `soud` nemá, soud nevymýšlej.
+* **Sportovní příběh.** Region je závod a každá země v něm má svůj příběh: stíhací jízdu, zaseknutí po velkém startu, studenou sprchu v daních, obrat na cílové pásce, souboj o místo se sousedem. Poznámka `podklad` k němu dává pole `závod` (v kole: kde země stála v regionu po minulém kole a jak jede toto kolo; v cíli: oblouk, souboj a věta z karty) a pole `dráha`. V kole na příběh navaž jednou větou nebo půlvětou na začátku odstavce, v cíli ho dovyprávěj; souboj dvou zemí o místo drž přes kola a rozhodni ho tam, kde se rozhodl. Posun, který v poznámkách není, nevymýšlej; kam země po kole skáče, říká dál až shrnutí kola. Oddíl 2B (osm oblouků) platí dál a nesmí při krácení vypadnout.
 * **Soud není známka proti očekávání.** Šablony *„naplnila očekávání“, „jak se čekalo“, „lépe, než se čekalo“* zůstávají zakázané (oddíl 2A). Soud říká, co země nebo její vlády, firmy a lidé udělali a jak to dopadlo, ne jak dopadla proti tipu.
 
 ---
