@@ -11188,6 +11188,10 @@ v souborech `…-vzor-kolo1/2/3-skandinavie-benelux.md`. Vzor ukazuje způsob, n
 - Kontrola faktů po psaní: `ZADANI_KONTROLY_FAKTU_ZAVERECNEHO_PREPISU.md` (jen nepravda; oprava je škrt nebo
   jednodušší pravdivá věta).
 - Verzi se známou vadou autorovi neposílat: nejdřív opravit, potom poslat jednou.
+- **Pochybnosti pisatele se před odesláním procházejí** (krok `kontrola` je vypíše): každou buď opravit, nebo
+  vědomě odmítnout. U cíle Pobaltí pisatel sám napsal, že věta o odchodu lidí z Lotyšska „stojí trochu stranou“
+  a že si v závěru odporuje „obě startovaly ze dna“ a „startovala výš“; koordinátor to pustil dál a Ondřej potom
+  vytkl přesně tyhle dvě věci.
 
 
 # Skill: voiceover-cestina-SKILL-v1.0.md

@@ -68,6 +68,18 @@ cestou do hlasu. Co se tím mění:
   smí dořešit obraz (logo, cedule města). **Cíl regionu se píše stejně** (kroky `podklady-cil`, `brief-cil`,
   `pis-cil`; modul „Cíl“ ve skillu 0.3); vzor od Ondřeje pro cíl zatím není, jeho opravy cíle Pobaltí jím budou.
   Starší kroky a skilly se nemění. Stav a další krok: `PREKLADOVY_MUSTEK.md`.
+- **V cíli se říká, co o výsledku rozhodlo, podle velikosti (Ondřej 1. 12. 2026 pozdě večer nad cílem Pobaltí).**
+  K Estonsku: „hlavní příčinou toho, proč je Estonsko za Litvou, je i to, že je v Estonsku mnohem dráž. V čisté mzdě
+  bez parity kupní síly by klidně mohlo vyhrát. Navíc daně nehrají takovou roli… špatné vyhodnocení příčiny
+  výsledku.“ Chybu vyrobilo pravidlo z 21. 11. 2026 „výplata, eura ani ceny nejsou důvod pořadí“ (skill Kontrola
+  váhy důvodů, zkouška A): text hledal důvod v kolech a vydával za něj rozdíl jednoho eura ze sta v daních.
+  **Pravidlo má od 1. 12. výjimku:** když je pořadí dvojice podle eur na účtu opačné než podle toho, co si lidé
+  koupí, jsou ceny důvodem a říkají se naplno, i v soudu; rozdíl v kole pod asi tři procenta se za důvod výsledku
+  nevydává. Velikost rozdílů (peněženka: eura a ceny; závod: tři kola) počítá `novy_postup.py` do podkladů cíle.
+  Z téhož čtení: fakt ze života země do hlasu jen s tím, co znamená („chybí kontext, proč Lotyšsku pomohlo nebo
+  uškodilo to, že lidé odcházeli“), a souboj přes hranice regionu jen když stojí na tom, co jedna země udělala
+  jinak („proč se to teda vytahuje, když ta příčina je úplně zjevná“). Zapsáno ve skillu hlasu 0.3 (modul cíle),
+  ve skillu Kontrola váhy důvodů, ve skillu scénáře 3.0 a v kartách Estonska, Litvy a Lotyšska.
 - **Nový postup hlasu, zkouší se na Pobaltí (Ondřej 1. 12. 2026 v noci: „Potřeboval bych to ale vidět na nějakém
   jiném regionu. To, co Gemini s tebou vymyslíte“).** Po revizi třetího kola („plynulejší, ale co se týká
   srozumitelnosti… posun nevidím“) Ondřej požádal o nezávislý rozbor celého řetězu skillů od Gemini 4 Neon
