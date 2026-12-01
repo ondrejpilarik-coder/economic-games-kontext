@@ -9728,18 +9728,31 @@ ligy“, „proč X v kole stoupl“), (b) na který díl rozkladu ukazuje (v ko
 stojí, zkouška E).
 
 **Krok 2: pět zkoušek.**
-- **A. Není to kruh ani převod.** Důvodem není ukazatel ani jeho část (eura na účtu, „vyšší výplata“) ani převod na
-  kupní sílu (ceny). Ceny patří do věty o penězích na začátku odstavce („bere výrazně víc než Maďar, na Slovensku je
-  ale dráž, a tak si koupí jen o kousek víc“). Mezi důvody patří jen část „drahota života proti cenám výroby“,
-  protože ta je ve specifických faktorech.
-  **Výjimka (Ondřej 1. 12. 2026 nad cílem Pobaltí; pravidlo A tu vyrobilo chybný soud):** když je pořadí dvojice
-  podle eur na účtu opačné než podle toho, co si lidé koupí (Estonec bere o šestinu víc eur než Litevec, život má
-  ale skoro o čtvrtinu dražší, a tak si koupí méně), **jsou ceny důvodem toho přehození a říkají se naplno**, i
-  v soudu („v eurech by Pobaltí vyhrálo, o vítězství ho připravilo, jak je doma draho“). Karta to pak nesmí
-  zakazovat v `forbidden_claims`. Bez té výjimky text hledal důvod v kolech a vydával za něj rozdíl jednoho eura
-  ze sta v daních; Ondřej: „hlavní příčinou toho, proč je Estonsko za Litvou, je i to, že je v Estonsku mnohem
-  dráž… daně nehrají takovou roli… špatné vyhodnocení příčiny výsledku“. Rozdíl v kole menší než asi tři procenta
-  se za důvod výsledku nevydává. Kde se pořadí podle eur a podle kupní síly neliší, platí pravidlo A dál.
+- **A. Není to kruh.** Důvodem není ukazatel ani jeho část (eura na účtu, „vyšší výplata“). **Ceny zakázaný důvod
+  nejsou** (oprava 1. 12. 2026). Platí:
+  - Ceny patří do věty o penězích na začátku odstavce („bere výrazně víc než Maďar, na Slovensku je ale dráž,
+    a tak si koupí jen o kousek víc“). U každé země se dál neopakuje, kolik dělá cenová hladina.
+  - **Jako důvod výsledku se ceny říkají tam, kde hrají zásadní roli,** a tam naplno, i v soudu. Je to hlavně
+    tehdy, když je pořadí dvojice podle eur na účtu opačné než podle toho, co si lidé koupí: Estonec bere o šestinu
+    víc eur než Litevec, život má ale skoro o čtvrtinu dražší, a tak si koupí méně („v eurech by Pobaltí vyhrálo,
+    o vítězství ho připravilo, jak je doma draho“). Rozdíl v kole menší než asi tři procenta se za důvod výsledku
+    nevydává. Velikost rozdílů (eura, ceny, start, růst, daně) počítá nástroj hlasu do podkladů cíle.
+  - Karta země ceny v `forbidden_claims` nezakazuje. Zakázat smí jen užší omyl (například že celý rozdíl dělá
+    samo bydlení nebo energie).
+  - Mezi specifické faktory dál patří část „drahota života proti cenám výroby“.
+
+  *Jak tu do 1. 12. 2026 stál zákaz a proč byl chybný.* Do té doby zkouška A říkala, že ceny jsou jen převod na
+  kupní sílu a mezi důvody nepatří. Vzniklo to 21. 11. 2026 nad cílem Střední Evropy. Ondřej tehdy řekl dvě věci:
+  že „vyšší výplata“ není důvod („kterej faktor, kterej stojí za těma výplatama, je důležitý?“) a že ceny patří
+  hned na začátek k penězům (kolik přijde na účet, potom co si za to koupí). Claude z toho udělal zákaz cen jako
+  důvodu s úvahou, že závod i všechna tři kola se měří v kupní síle, a ceny jsou tedy jen přepočet. Ve Střední
+  Evropě to nevadilo, protože tam je pořadí podle eur stejné jako podle kupní síly (Rakousko, Česko, Polsko,
+  Slovensko, Maďarsko) a ceny tam mezery jen zmenšují nebo zvětšují. Na regionech, kde ceny pořadí obracejí
+  (Balkán, Pobaltí, Skandinávie a Benelux, Západní Evropa), se pravidlo neověřilo. V cíli Pobaltí pak text hledal
+  důvod v kolech a vydával za něj rozdíl jednoho eura ze sta v daních. Ondřej 1. 12. 2026: „hlavní příčinou toho,
+  proč je Estonsko za Litvou, je i to, že je v Estonsku mnohem dráž… špatné vyhodnocení příčiny výsledku“
+  a „rozhodně jsem nechtěl, aby se to zakázalo, protože jsou prostě případy, kde to hraje zásadní roli, jako to
+  Estonsko“; vadilo by mu jen, kdyby se u každé země říkalo, jak velký rozdíl dělá cenová hladina.
 - **B. Odpovídá na otázku odstavce.** Důvod pořadí mezi sousedy musí být díl, ve kterém se sousedé liší. Důvod, proč
   je země hluboko pod středem ligy, nevysvětluje, proč je poslední v regionu, když ostatní v regionu mají totéž
   (Maďarsko startovalo před Slovenskem i Polskem; start po plánování vysvětluje jen polohu v Evropě).
@@ -10237,13 +10250,15 @@ region, jen kde ho karta má spočítaný, jednoduchou větou a s částkou na �
 v cíli proti kolům nezměnilo, přepočet nemá (Ondřej 27. 11. 2026: „Jen u zvratu“). V šesti odstavcích po sobě se
 divák v částkách ztratí.
 
-- **Výplata, eura ani ceny nejsou důvod pořadí.** „Drží ho vyšší výplata“ je kruh. „Je tam levněji, a tak vede“ vydává
-  převod na kupní sílu za příčinu. Ceny patří do věty o penězích. Mezi důvody smí jen drahota života proti cenám
-  výroby (život levnější nebo dražší, než odpovídá tomu, co země vyrábí). **Výjimka (Ondřej 1. 12. 2026 nad cílem
-  Pobaltí):** když je pořadí dvojice podle eur na účtu opačné než podle toho, co si lidé koupí (Estonec bere víc
-  eur než Litevec, a přece si koupí méně), jsou ceny důvodem toho přehození a říkají se naplno, i v soudu; rozdíl
-  v kole menší než asi tři procenta se pak za důvod výsledku nevydává („daně nehrají takovou roli… špatné
-  vyhodnocení příčiny výsledku“). Znění: `kontrola-vahy-duvodu-SKILL-v1.0.md`, zkouška A.
+- **Výplata a eura nejsou důvod pořadí; ceny se říkají tam, kde rozhodují.** „Drží ho vyšší výplata“ je kruh. Ceny
+  patří do věty o penězích; mezi specifické faktory patří drahota života proti cenám výroby (život levnější nebo
+  dražší, než odpovídá tomu, co země vyrábí). Do 1. 12. 2026 tu stálo, že ceny důvod pořadí nejsou nikdy („je tam
+  levněji, a tak vede“ jako převod na kupní sílu). **Oprava (Ondřej 1. 12. 2026 nad cílem
+  Pobaltí):** ceny zakázaný důvod nejsou. Říkají se naplno, i v soudu, tam, kde hrají zásadní roli, hlavně když je
+  pořadí dvojice podle eur na účtu opačné než podle toho, co si lidé koupí (Estonec bere víc eur než Litevec,
+  a přece si koupí méně); rozdíl v kole menší než asi tři procenta se pak za důvod výsledku nevydává. U každé
+  země se neopakuje, kolik dělá cenová hladina. Znění a jak zákaz vznikl: `kontrola-vahy-duvodu-SKILL-v1.0.md`,
+  zkouška A.
 - **Důvod odpovídá na otázku odstavce.** Pořadí v regionu vysvětluje díl, ve kterém se země liší od souseda. Co platí
   pro celý region stejně (start po centrálním plánování), pořadí uvnitř regionu nevysvětlí.
 - **Váha.** Hlavní důvod je největší díl rozkladu. Díl aspoň poloviční velikosti nesmí v hlase chybět, kromě účetních.
@@ -11148,15 +11163,22 @@ závod evropských zemí o čisté výplaty.
     na účtu dojela jinde než podle toho, co si lidé koupí, rozhodly o tom ceny a soud to řekne naplno („v eurech
     by Pobaltí vyhrálo, o vítězství ho připravilo, jak je doma draho“). Rozdíl v kole menší než asi tři procenta
     důvodem výsledku není. Velikost rozdílů (eura, ceny, start, růst, daně) počítá nástroj do podkladů.
+    Ceny tedy zakázaný důvod nejsou, ale u každé země se neopakuje, kolik dělá cenová hladina: kde pořadí
+    nemění, stačí věta o penězích (Ondřej: „rozhodně jsem nechtěl, aby se to zakázalo, protože jsou prostě
+    případy, kde to hraje zásadní roli, jako to Estonsko“).
   - **Fakt ze života země jen s tím, co znamená** (Ondřej: „chybí kontext, proč Lotyšsku pomohlo nebo uškodilo to,
     že lidé odcházeli… jestli to je vlastně dobře, že odešli, anebo špatně“). Když analýza neví, jestli věc zemi
     pomohla, nebo uškodila, do hlasu nepatří a je to úkol pro analýzu.
   - Odstavec neprozradí vítěze ani zemi, která teprve dojede, a neříká místo v celé lize.
   - **Závěr regionu:** kdo vyhrál (jednou větou, bez opakování odstavce vítěze), kam se region zařadil mezi země,
-    které už dojely (jen zajímavá místa, slovy), a předávka dalšímu regionu. **Souboj přes hranice regionu jen
-    tehdy, když rozdíl stojí na tom, co jedna země udělala jinak,** a dá se říct bez rozporu; když ho dělá hlavně
-    to, odkud země startovaly, nezazní (Ondřej nad Litvou a Rumunskem: „proč se to teda vytahuje, když ta příčina
-    je úplně zjevná. A nestojí na tom, že by Litva dělala něco víc dobře“).
+    které už dojely (jen zajímavá místa, slovy), a předávka dalšímu regionu. **Souboj přes hranice regionu,** který určila
+    karta ukazatele, zazní (Ondřej: „ty přeshraniční rozdíly jsou velmi zajímavé“): jednou větou, co mají země
+    společného, a jednou až dvěma, v čem si jedna vedla lépe. To „v čem“ se bere z rozkladu dvojice podle
+    největšího dílu dnešního rozdílu (počítá nástroj) a říká se na lidech a penězích. Nesmí si protiřečit: když
+    obě země startovaly ze dna a rozdíl ze startu mezitím smazal růst, start se za důvod nevydává. První pokus
+    napsal „obě startovaly ze dna“ a hned potom „Litva startovala výš“ (Ondřej: „Jen si to protiřečilo“); z dat
+    přitom vychází, že Rumunsko rostlo rychleji a Litvu skoro dohnalo, a rozdíl dnes dělá hlavně to, že
+    litevské firmy dávají zaměstnancům 58 a rumunské 48 eur ze sta, která vytvoří.
 
 ### 7. Co nesmíš
 
