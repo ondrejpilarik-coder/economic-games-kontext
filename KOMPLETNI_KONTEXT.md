@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 01. 12. 2026 20:40 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `731bb5f9`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 01. 12. 2026 21:15 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `731bb5f9`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -12111,6 +12111,13 @@ závod evropských zemí o čisté výplaty.
   a žádný neopakuj v regionu dvakrát.
 - **Velikost slovem** („hlavním tahounem“, „dramaticky více“), ne zlomkem. Číslo jen to, které zadání povoluje.
 - **Žádné věty pro kontrolory** a žádné nálepky místo vysvětlení.
+- **Slovo, které divák nezná, vysvětli nebo nahraď.** Při prvním výskytu v regionu pár slovy („kolchozy, obří
+  společné statky“), dál už ne. Ondřej po Pobaltí: „nevím, co to jsou kolchozy“.
+- **Emoce podle zadání.** Když zadání říká NADŠENÍ, dej ho najevo jednou větou, jak by to řekl sportovní
+  komentátor běžným českým obratem; u ZKLAMÁNÍ lítost, u NAPĚTÍ těsný souboj. Emoce patří do věty o místě nebo do
+  uzávěru, ne do vysvětlení příčiny. Úvod kola má navnadit: řekne, o co se v kole hraje, ne jak se měří
+  („když nějaký stát předvede dobrý výkon, mohlo by tam být víc entuziastických výrazů… i úvod do toho kola by
+  mohl být více emotivní“).
 - **Raději vynech, než zhušťuj.** Když se zadání nevejde do odstavce tak, aby ho divák stihl pochopit na jeden
   poslech, vynech to nejméně důležité a napiš to do POCHYBNOSTÍ. Zadání odstavce proto nese nejvýš jednu věc navíc
   (srovnání, představu lidí, nebo detail).
