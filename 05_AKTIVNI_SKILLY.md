@@ -11152,7 +11152,9 @@ výkon.“ Soud v uzávěru se řídí podkladem z dat, který dostaneš ke kaž
 3. **Uznej, co země zvládla** (nahradila ztracený obor), a teprve potom, co ji stálo místo.
 4. **Slova „chyba“ a „selhání“** jen tam, kde podklad dokládá krok s lepší možností, která byla po ruce, a kde
    ten krok stál hodně. Volba s malou cenou není prohra.
-5. Když podklad říká „zhruba jak se u takového startu čeká“, soud je klidný; když „lépe“ nebo „hůř“, řekni to.
+5. Když podklad říká „zhruba stejně jako země s podobným startem“, soud je klidný; když „lépe“ nebo „hůř“, řekni
+   to právě takhle, srovnáním se zeměmi s podobným startem. Šablonu „naplnila očekávání“ ani „jak se čekalo“
+   nepoužívej.
 
 ### 9. Co nesmíš
 
@@ -11182,7 +11184,10 @@ a údaje, které z hlasu odešly) a `## CHYBÍ PROČ` (podle oddílu 10; když n
   čeká).
 - **Po tomto kroku** smí kontrola faktů nepravdivou větu škrtnout nebo nahradit jednodušší pravdivou. Nesmí přidat
   výhradu ani vrátit číslo. Kontrola chráněných věcí hlídá jen jména a hlavní důvod. Všechno z `DOPLNĚNO` se ověří
-  u zdroje dřív, než text půjde do hlasu.
+  u zdroje dřív, než text půjde do hlasu. Kontrola faktů má pro tento krok vlastní zadání
+  (`10_documents/active/2026-12-01_zlaty_vzor/ZADANI_KONTROLY_FAKTU_ZAVERECNEHO_PREPISU.md`); starší zadání kontroly
+  faktů čtivé verze se na výstup tohoto kroku nepoužívá, protože žádá užší znění a omezující slova. Která místa
+  starších skillů a kontrol jdou proti tomuto skillu, je v `PROHLIDKA_SKILLU_proti_vzorcum.md` tamtéž.
 - **Vzor roste.** Každá oprava, kterou autor ve výstupu udělá, se přidá do vzoru; oddíly 4 až 8 se mění jen tehdy,
   když oprava ukáže věc, kterou nepokrývají.
 - **Nástroj:** zatím `10_documents/active/2026-12-01_zlaty_vzor/zaverecny_prepis.py` (jedno kolo regionu); do
