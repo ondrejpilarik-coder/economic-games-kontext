@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 01. 12. 2026 23:38 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `29e1f435`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 02. 12. 2026 00:15 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `29e1f435`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -12188,7 +12188,14 @@ závod evropských zemí o čisté výplaty.
 ### 6. Podle druhu kola
 
 - **Start (jak vysoko země stála):** odkud se to vzalo, kdo co vyráběl a proč to vynášelo. Že start je dědictví,
-  za které dnešní hráči nemůžou, zazní v kole jednou, ne u každé země.
+  za které dnešní hráči nemůžou, zazní v kole jednou, ne u každé země. **Doba kola:** v prvním kole nezazní žádný
+  údaj z doby po roce 1996 ani to, jak je na tom země dnes; slavná věc z dneška smí zaznít jen tím, co platilo už
+  tehdy.
+- **První region epizody** má navíc: delší úvod prvního kola (region závod otevírá a kolo měří produktivitu),
+  hned za první zemí odstavec `k1_lekce` (60 až 80 slov: proč se v závodě o výplaty mluví o produktivitě, na
+  příkladu; Ondřej 27. 11. 2026: rodina nechápala, proč se mluví o produktivitě, když výsledkem je mzda), úvod
+  druhého a třetího kola s větou, co kolo měří, a úvod cíle, který vysvětlí obě částky a proč se cíl může lišit
+  od tří kol. V dalších regionech se nic z toho neopakuje.
 - **Růst:** co zemi táhlo nebo brzdilo, co ztratila a čím to nahradila. Soud proti zemím s podobným startem;
   z vysoké základny se roste hůř.
 - **Daně a odvody:** nejdřív, jestli lidem zbude hodně, nebo málo. Potom kdo to platí a proč. Nakonec co za to
@@ -12214,6 +12221,9 @@ závod evropských zemí o čisté výplaty.
     že lidé odcházeli… jestli to je vlastně dobře, že odešli, anebo špatně“). Když analýza neví, jestli věc zemi
     pomohla, nebo uškodila, do hlasu nepatří a je to úkol pro analýzu.
   - Odstavec neprozradí vítěze ani zemi, která teprve dojede, a neříká místo v celé lize.
+  - **Role z úvodu epizody** (favorit, černý kůň, země z opačného konce tabulky; jen ta, která v namluveném úvodu
+    zazněla, ne vnitřní tip) se v cíli regionu zmíní jednou větou: potvrzuje ji země tady, nebo překvapila.
+    Konečné vyhodnocení a medaile patří do velkého finále.
   - **Závěr regionu:** kdo vyhrál (jednou větou, bez opakování odstavce vítěze), kam se region zařadil mezi země,
     které už dojely (jen zajímavá místa, slovy), a předávka dalšímu regionu. **Souboj přes hranice regionu,** který určila
     karta ukazatele, zazní (Ondřej: „ty přeshraniční rozdíly jsou velmi zajímavé“): jednou větou, co mají země
@@ -12227,8 +12237,11 @@ závod evropských zemí o čisté výplaty.
 ### 7. Co nesmíš
 
 Přidat fakt, který v zadání není. Měnit pořadí zemí, jména a roky. Říct medaili nebo slovo „medailový“ (patří do
-velkého finále). Říct místo v celé lize číslicí. Říct „střední země ligy“ (říká se „průměrná země ligy“). Slepit
-uzávěr ze dvou nesouvisejících věcí spojkou „a“.
+velkého finále). Říct místo v celé lize číslicí (zemi, která je v kole první nebo poslední z celé ligy, to smí
+hlas říct slovy, když to zadání uvádí). Říct „střední země ligy“ (říká se „průměrná země ligy“). Slepit uzávěr ze
+dvou nesouvisejících věcí spojkou „a“. Mluvit o některé zemi jako o „nás“ („my“, „u nás“, „naše“); komentátorské
+„čeká nás další kolo“ je v pořádku. Připsat lidem představu, u které zadání říká, že je to jen odhad: smí zaznít
+nejvýš jako otázka komentátora.
 
 ### 8. Výstup pisatele
 
@@ -12254,6 +12267,16 @@ v souborech `…-vzor-kolo1/2/3-skandinavie-benelux.md`. Vzor ukazuje způsob, n
 - Kontrola faktů po psaní: `ZADANI_KONTROLY_FAKTU_ZAVERECNEHO_PREPISU.md` (jen nepravda; oprava je škrt nebo
   jednodušší pravdivá věta).
 - Verzi se známou vadou autorovi neposílat: nejdřív opravit, potom poslat jednou.
+- **Opakování napříč koly:** tři kola píše pisatel souběžně a jedno kolo nevidí ostatní. Krok `kontrola` proto
+  vypisuje obraty, které se v regionu opakují (stejných pět slov po sobě ve dvou odstavcích); při čtení se
+  opakovaný obrat vrací pisateli s výtkou.
+- **Rozdíl proti zemi před ní** se neříká u každé země povinně (jako v Ondřejových vlastních přepisech): je to
+  jedna z věcí navíc. Dramaturg dostává z karty jeho váhu (`naplno`, `pulvetou`, `jen_misto`) a u váhy `naplno`
+  mu má dát přednost. Ondřej 26. a 30. 11. 2026 rozhodl, že se rozdíl říká u každé země; jestli platí nové, nebo
+  staré, je otázka pro něj.
+- **Co nový postup nedělá:** řádky pro obraz, poznámky pod odstavci a slova, na která čeká obraz ve střihu. Do
+  rozhodnutí je nese dosavadní znění regionu (krok `kontrola` je k novému hlasu jen přikládá) a nemusí na nový
+  text sedět. Před střihem je potřeba je vyrobit znovu z řádků `DO OBRAZU` v zadání odstavců a z dat.
 - **Pochybnosti pisatele se před odesláním procházejí** (krok `kontrola` je vypíše): každou buď opravit, nebo
   vědomě odmítnout. U cíle Pobaltí pisatel sám napsal, že věta o odchodu lidí z Lotyšska „stojí trochu stranou“
   a že si v závěru odporuje „obě startovaly ze dna“ a „startovala výš“; koordinátor to pustil dál a Ondřej potom
