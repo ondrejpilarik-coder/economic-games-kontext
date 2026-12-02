@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 02. 12. 2026 21:08 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `e5759353`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 02. 12. 2026 22:07 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `45b3acf5`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -488,11 +488,18 @@ cestou do hlasu. Co se tím mění:
 - **Západní Evropu Ondřej přečetl (2. 12. 2026 večer: „to už je fakt hodně slušné. A těch chyb tam fakt není
   mnoho“).** Systémová oprava: **poslední region epizody nemá závěr regionu** („U posledního regionu bych závěr už
   nedával, protože se tam dost prozradí, jak to nakonec dopadlo. Pak se řekne, že teď jdeme na velké finále.“): po
-  vítězi regionu jedna věta a rovnou velké finále, které poprvé ukáže konečnou tabuli; souboj přes hranice
-  posledního regionu se přesouvá do finále. Zapsáno ve skillu hlasu 0.3, ve skillu velkého finále a v nástroji
-  `novy_postup.py`. **Velké finále první epizody je napsané novým postupem** (Ondřej: „chci, abys tam zapojil i ten
-  nový skill závěrečný“): `10_documents/active/2026-12-02_velke_finale/` (`velke_finale.py`, soubor ke čtení
-  `VELKE_FINALE_novy_hlas_vedle_sebe.md`), čeká na jeho čtení. Stav a otevřené otázky: `PREKLADOVY_MUSTEK.md`.
+  vítězi regionu jedna věta a rovnou velké finále, které poprvé ukáže konečnou tabuli. Zapsáno ve skillu hlasu 0.3,
+  ve skillu velkého finále a v nástroji `novy_postup.py`. **Velké finále má od 2. 12. 2026 večer Ondřejovu stavbu**
+  (po přečtení první verze: „To, jak máš pojmenované ty odstavce, to bych úplně změnil“; skill velkého finále,
+  oddíl 3A): **Přepočet výsledku na body** (vždy první, ještě před tabulí: jen proč se přepočítává a krátce jak),
+  **Konečné pořadí disciplíny** (jeden odstavec od 27. místa k vítězi, jen sportovní výkon: vždy tři nejhorší, kdo
+  během kol hodně stoupal nebo se propadal, těsné skupinky a dvojice, celá první desítka a nakonec první tři; „tam už
+  vůbec do toho nemíchej tu ekonomickou analýzu“), **Týmy** a **Konec a pozvánka** (obojí přijaté). Do finále
+  nepatří tipy z úvodu, „proč“, kdo vyhrál jaký region, medaile po jedné a v první epizodě žlutý trikot (Ondřej ho
+  vysvětlí ve druhé, dostupnost bydlení; z namluveného úvodu se musí vystřihnout). Souboj přes hranice posledního
+  regionu do finále nejde, protože je to rozbor; kam patří, rozhoduje Ondřej. Složka
+  `10_documents/active/2026-12-02_velke_finale/` (`velke_finale.py`, soubor ke čtení
+  `VELKE_FINALE_novy_hlas_vedle_sebe.md`). Stav a otevřené otázky: `PREKLADOVY_MUSTEK.md`.
 - **Střední Evropu novým postupem Ondřej přečetl (2. 12. 2026: „je to fakt veliký pokrok. Je to mnohem
   pochopitelnější, srozumitelnější“), se dvěma výtkami; obě jsou zapracované ve skillu hlasu 0.3, v nástroji
   a v textech všech regionů kromě přijatého Pobaltí.** (1) **Úvod kola i cíle je mimo první region epizody jedna
@@ -10689,7 +10696,10 @@ Do digestu jde **každá karta**, která spustí libovolnou pojistku: stupeň `o
 šampionátu a co všechno musí ve velkém finále zaznít, protože to úvod a regiony slíbily. Stavba, délka a vzory
 velkého finále se doplní, až se bude psát. Platí pro všechny epizody a ligy. **2. 12. 2026** přibylo, že finále
 navazuje přímo na vítěze posledního regionu (poslední region nemá závěr) a že se píše novým postupem hlasu
-(oddíl 3).*
+(oddíl 3). **2. 12. 2026 večer** Ondřej po přečtení prvního finále určil jeho stavbu (oddíl 3A, platí přednostně
+před vším ostatním v tomto skillu): přepočet výsledku na body, konečné pořadí disciplíny od 27. místa k vítězi jako
+čistě sportovní rekapitulace, týmy, konec a pozvánka. Tipy z úvodu, „proč“, vítězové regionů a v první epizodě
+žlutý trikot do finále nepatří.*
 
 Ondřej 21. 11. 2026: „My tam vůbec nemluvíme o přepočtu toho hlavního indikátoru na náš indexový koeficient, což
 vlastně je dost zásadní pro tu dlouhodobou soutěž… Možná až ve finále, myslím ve velkém finále.“ Po Claudově návrhu:
@@ -10704,8 +10714,10 @@ vlastně je dost zásadní pro tu dlouhodobou soutěž… Možná až ve finále
   sousedy ztráta v bodech. Hlas body ani ztrátu číslem neříká, odstupy říká slovem. Karty zemí, grafy kol a cíl
   regionu dál mluví v jednotkách ukazatele (u mezd eura na účtu a kolik si za ně člověk koupí doma). Body týmů
   v regionech nejsou ani na tabuli. Jak se body na tabuli počítají: oddíl 1.2.
-- **Vysvětlí se jednou, ve velkém finále první epizody ligy**, těsně před vyhlášením prvního žlutého trikotu, aby
-  divák věděl, z čeho se trikot počítá. V dalších epizodách stačí jedna připomínková věta.
+- **Vysvětlují se v prvním odstavci každého velkého finále, ještě před konečnou tabulí** (Ondřej 2. 12. 2026
+  večer: „První odstavec se bude jmenovat vždy přepočet výsledku na body. Ještě předtím, než tam bude tabulka“;
+  oddíl 3A). Do 2. 12. 2026 platilo: jednou, ve finále první epizody ligy, těsně před prvním žlutým trikotem. Žlutý
+  trikot se ale v první epizodě neřeší vůbec, Ondřej ho vysvětlí až ve druhé (dostupnost bydlení).
 
 **Proč (Claude 21. 11. 2026, Ondřej souhlasil; bod 2 upravený 28. 11. 2026):**
 1. V první disciplíně body pořadí nemění. Bod je výsledek země vydělený průměrem všech zemí ligy a vynásobený stem,
@@ -10734,7 +10746,8 @@ vlastně je dost zásadní pro tu dlouhodobou soutěž… Možná až ve finále
   střed ligy posunul víc než ony; s průměrem ani jedna (spočítáno 28. 11. 2026). Na konci regionu jsou body
   v kupní síle cíle stejně definované jako body šampionátu výše; cíl regionu je ale neukazuje.
 - **Body týmu** = prostý průměr bodů jeho zemí (tým je region).
-- **Žlutý trikot**: země s nejvíc body v celkovém pořadí, které sčítá body ze všech dosavadních disciplín.
+- **Žlutý trikot**: země s nejvíc body v celkovém pořadí, které sčítá body ze všech dosavadních disciplín. V první
+  epizodě se neřeší, Ondřej ho vysvětlí ve druhé (oddíl 2).
 - **Zelený trikot je dočasně zrušený** (Ondřej 22. 11. 2026): ve finále se nevyhlašuje a v obraze není.
 - U odvětvových disciplín (třeba cestovní ruch) se body do celkového pořadí ředí podle váhy odvětví; zapíše se
   v epizodě, kde to poprvé nastane. Výpočet: `scripts/build_season_standings.py`, registr
@@ -10750,6 +10763,12 @@ vlastně je dost zásadní pro tu dlouhodobou soutěž… Možná až ve finále
 > kdo bere o pětinu víc, má sto dvacet. V první disciplíně body pořadí nemění, rozhodovat začnou, až se k výplatám
 > přidá další disciplína.
 
+**Od 2. 12. 2026 večer v odstavci zazní jen dvě věci** (Ondřej: „Řekne se tam jen, že výsledné skóre indikátorů se
+přepočítává na index tak, aby byly výsledky zemí porovnatelné napříč disciplínami. Pak se jen krátce řekne, jak se to
+vypočítává.“): proč se výsledek přepočítává na body (aby šly výsledky zemí porovnat napříč disciplínami) a krátce
+jak (průměr všech zemí ligy má sto, kdo má o pětinu lepší výsledek, má sto dvacet). Poslední věta vzoru nahoře
+(„v první disciplíně body pořadí nemění…“) už do hlasu nepatří.
+
 V obraze potom tabulka bodů (země i týmy). Čísla se berou z registru celkového pořadí, ne ručně.
 
 ### 2. Co musí ve velkém finále zaznít (sliby z úvodu a regionů)
@@ -10757,17 +10776,77 @@ V obraze potom tabulka bodů (země i týmy). Čísla se berou z registru celkov
 Seznam se doplňuje při psaní každého regionu: co hlas slíbí na později, zapíše se sem. Pro epizodu o mzdách (stav
 21. 11. 2026, zdroj `ekonomicke-hry-remotion/public/strih_balkan/hlas/texty.json` a faktické verze regionů):
 
-1. **První držitel žlutého trikotu** (úvod, část 2: „Jeho lídr veze žlutý trikot, a právě dnes poznáme jeho prvního
-   držitele.“). Před vyhlášením vysvětlení bodů (oddíl 1.3).
+**Stav 2. 12. 2026 večer (Ondřej po čtení prvního finále; přednost má tento stav, starší znění zůstává pod ním):**
+
+1. ~~První držitel žlutého trikotu~~ **V první epizodě se žlutý trikot neřeší vůbec** (Ondřej: „V první epizodě se
+   žlutý trikot vůbec řešit nebude, a to pak vysvětlím, až budem řešit druhou: dostupnost bydlení. Zatím to tam
+   nebude vůbec.“). Namluvený úvod ho ale v části 2 slibuje („Jeho lídr veze žlutý trikot, a právě dnes poznáme jeho
+   prvního držitele.“): tuhle větu je potřeba z úvodu vystřihnout, stejně jako zelený trikot v části 3.
 2. ~~Zelený trikot~~ **dočasně zrušený** (Ondřej 22. 11. 2026). Úvod ve videu ho ale v části 3 slibuje; Ondřej
    úvod upravuje, tuhle část je potřeba vyškrtnout nebo přepsat.
-3. **Pořadí týmů s body týmů** (úvod, část 4: „Soutěží se i týmově“). V regionech body týmů nezazněly.
-4. **Vyhodnocení tipů z úvodu:** favorité Švýcarsko, Dánsko, Nizozemsko, Norsko; černí koně Rakousko a Irsko; u dna
-   tabulky Bulharsko, Chorvatsko, Řecko a Maďarsko (úvod, část 2). Vyhodnotit i tipy, které nevyšly.
-5. **Řecko a poslední místo celé ligy** (závěr Balkánu: „a jestli Řecko uniklo poslednímu místu celé ligy, ukáže až
-   velké finále“).
-6. **Medaile** (zlato, stříbro, bronz) jen tady; v regionech nezazní (skill scénáře regionu 2.0, oddíl 3 bod 11).
-7. **Kdo zůstal v křesle lídra** po posledním regionu a konečná tabule celé ligy.
+3. **Pořadí týmů s body týmů** (úvod, část 4: „Soutěží se i týmově“). V regionech body týmů nezazněly. Odstavec
+   o týmech z prvního finále Ondřej přijal („Ty týmy máš v pořádku, to bych takto nechal“).
+4. ~~Vyhodnocení tipů z úvodu~~ **Ve finále se tipy nevyhodnocují** (Ondřej: „A ty tipy z úvodu bych tam vůbec
+   nedával.“). Roli z úvodu vyhodnocuje jednou větou cíl regionu (skill hlasu 0.3, modul cíle).
+5. ~~Řecko a poslední místo celé ligy~~ Nový hlas Balkánu tenhle slib nedává; ve finále se zvlášť neřeší.
+6. **Medaile:** první tři zazní na konci konečného pořadí disciplíny jako vyvrcholení odpočtu, **bez samostatného
+   předávání bronzu, stříbra a zlata** (Ondřej: „Vůbec bych to nedělil na bronz, stříbro, zlato. Všechno to bude
+   v tom jednom odstavci.“). V regionech medaile nezazní.
+7. ~~Kdo zůstal v křesle lídra~~ Křeslo lídra patřilo k vyhlášení žlutého trikotu a ve finále první epizody
+   nezazní. Konečná tabule celé ligy ano: jako konečné pořadí disciplíny (oddíl 3A).
+8. **„A hlavně proč“ z úvodu** (část 1) odpovídají kola a cíle regionů; finále ho neopakuje (Ondřej: „Asi bych tam
+   nedával ani to ‚proč‘, protože to se tam docela řeklo už v průběhu jednotlivých kol a regionálních finál.“).
+
+Znění do 2. 12. 2026 (nahrazené stavem výše, zůstává jako historie): 1. první držitel žlutého trikotu (úvod, část
+2), před ním vysvětlení bodů; 3. pořadí týmů; 4. vyhodnocení tipů z úvodu (favorité Švýcarsko, Dánsko, Nizozemsko,
+Norsko; černí koně Rakousko a Irsko; u dna Bulharsko, Chorvatsko, Řecko a Maďarsko), i těch, které nevyšly;
+5. Řecko a poslední místo celé ligy (závěr starého Balkánu); 6. medaile jen tady; 7. kdo zůstal v křesle lídra
+po posledním regionu a konečná tabule celé ligy.
+
+### 3A. Stavba velkého finále (Ondřej 2. 12. 2026 večer; platí pro všechny epizody a ligy)
+
+Ondřej po přečtení prvního finále: „To, jak máš pojmenované ty odstavce, to bych úplně změnil.“ Finále má čtyři
+odstavce v tomto pořadí a s těmito názvy (klíč v nástroji v závorce):
+
+1. **Přepočet výsledku na body** (`vf_body`), vždy první, ještě před konečnou tabulí. Zazní jen proč (výsledek
+   disciplíny se přepočítává na body, aby byly výsledky zemí porovnatelné napříč disciplínami) a krátce jak (průměr
+   všech zemí ligy má sto; kdo má o pětinu lepší výsledek, má sto dvacet). Oddíl 1.3. Asi 40 až 60 slov.
+2. **Konečné pořadí disciplíny** (`vf_poradi`), jeden odstavec, odpočet od posledního místa k vítězi:
+   - **vždy tři nejhorší** (Ondřej: „Chtěl bych, aby se vždy zmínily tři nejhorší“);
+   - ze zbytku pod první desítkou **jen země s nejzajímavějším sportovním výkonem**: kdo během kol hodně stoupal,
+     nebo se propadal (Ondřej: „kdy třeba hodně sprintovali nebo se propadali v průběhu kol“);
+   - **těsné skupinky a dvojice** (Ondřej: „abys si všímal skupinek, kde to bylo velmi těsné, nebo dvojic“): země,
+     které v cíli dělí jen kousek bodů;
+   - **celá první desítka jménem a nakonec první tři** (Ondřej: „Samozřejmě budu chtít vyjmenovat všechny státy
+     v top 10 a samozřejmě pak první 3“); první tři jsou vyvrcholení odpočtu, bez samostatného předávání medailí;
+   - **jen sportovní výkon, žádný ekonomický rozbor** (Ondřej: „tam už vůbec do toho nemíchej tu ekonomickou
+     analýzu, jo? Ale spíš jenom ten sportovní výkon“): žádné příčiny, eura, ceny, produktivita, daně ani výplaty
+     v číslech, o tom mluvila kola a cíle regionů;
+   - **neříká se, kdo vyhrál jaký region** (Ondřej: „Vůbec není potřeba mluvit o tom, kdo vyhrál jaký region“);
+     regiony se v odstavci nejmenují vůbec;
+   - sportovní výkon se čte z míst v celé lize po 1., 2. a 3. kole a v cíli a z bodů v cíli (počítá nástroj, oddíl
+     „SPORTOVNÍ VÝKON“ v podkladech). **Výjimka jen pro tento odstavec:** jinde se místo v celé lize po kolech do
+     hlasu neříká; tady ano, protože bez něj sprint ani propad říct nejde. První kolo je start, „startovalo třetí“
+     tedy znamená místo po prvním kole. Místa se říkají slovy („skončilo sedmnácté“), body jen slovy u těsných
+     odstupů („dělí je necelý bod“); čísla všech zemí ukáže tabule;
+   - délka asi 180 až 260 slov; je to nejdelší odstavec finále.
+3. **Týmy** (`vf_tymy`): tým je region, body týmu jsou průměr bodů jeho zemí, pořadí týmů. Odstavec z prvního finále
+   Ondřej přijal beze změny.
+4. **Konec a pozvánka** (`vf_konec`): konec disciplíny a pozvánka na další, jménem; jedna až dvě věty. Ondřej ho
+   přijal („Konec a pozvánka je v pořádku“); v první epizodě bez žlutého trikotu.
+
+**Do finále nepatří** (Ondřej 2. 12. 2026 večer): tipy z úvodu, odpověď na „proč“, kdo vyhrál jaký region,
+samostatné předávání bronzu, stříbra a zlata, v první epizodě žlutý trikot a s ním křeslo lídra, rozpětí tabule
+v eurech a cenách (je to ekonomický rozbor). Souboj přes hranice, který karta ukazatele dávala poslednímu regionu,
+ve finále také nezazní, protože je to rozbor; kam patří místo toho, rozhoduje Ondřej (otázka z 2. 12. 2026 večer,
+záznam v `PREKLADOVY_MUSTEK.md`).
+
+**Jak se pozná zajímavý sportovní výkon** (nástroj `velke_finale.py`, krok `podklady`, z míst v celé lize po kolech
+a v cíli; u mezd `po_kole.N.misto_liga` a `cil.misto_liga` v `liga_data.json`): posun od startu do cíle o pět a víc
+míst; finiš od třetího kola do cíle o čtyři a víc míst; skok v jednom kole o šest a víc míst; země, která po
+některém kole vedla celou ligu, a přesto nevyhrála; země, která jela celý závod na stejném místě. Těsná dvojice má
+v cíli odstup do půl bodu, těsná skupinka jsou tři a víc zemí za sebou s odstupy do jednoho a půl bodu. Dramaturg
+z toho vybírá; všechno, co nástroj najde, zaznít nemusí.
 
 ### 3. Co se doplní, až se bude velké finále psát
 Stavba a délka, pořadí vyhlašování (medaile, trikoty, týmy), práce s tabulí, vzory a kontroly.
@@ -10778,13 +10857,15 @@ Stavba a délka, pořadí vyhlašování (medaile, trikoty, týmy), práce s tab
   že teď jdeme na velké finále. Po tom, co doběhne poslední země… tak se rovnou jde na velké finále.“): po jeho
   vítězi zazní jen věta, že čeká velké finále. Konečnou tabuli celé ligy proto poprvé ukazuje finále a souboj přes
   hranice, který karta ukazatele dávala poslednímu regionu, se přesouvá sem (smí zaznít u medaile země, které se
-  týká). Zapsáno i ve skillu hlasu 0.3 (modul cíle) a v nástroji `novy_postup.py`.
+  týká). Zapsáno i ve skillu hlasu 0.3 (modul cíle) a v nástroji `novy_postup.py`. **Souboj přes hranice ve finále
+  od 2. 12. 2026 večer nezazní** (finále je jen sportovní rekapitulace, oddíl 3A).
 - **Finále se píše novým postupem hlasu** (Ondřej: „chci, abys tam zapojil i ten nový skill závěrečný, který by to
   mohl poupravit a udělat třeba lépe“): podklady spočítané z dat ligy, zadání odstavců (dramaturg), psaní od nuly
   podle skillu hlasu 0.3 a vzoru, čtení koordinátorem, nezávislá kontrola faktů a strojová kontrola. Nástroj
   `10_documents/active/2026-12-02_velke_finale/velke_finale.py` (kroky `podklady`, `brief`, `pis`, `kontrola`,
   `vedle`). Odstavce: `vf_uvod`, `vf_bronz`, `vf_stribro`, `vf_zlato`, `vf_body`, `vf_zluty`, `vf_tymy`, `vf_tipy`,
-  `vf_proc`, `vf_konec`; v hlase nejvýš asi osm čísel, zbytek ukáže tabule.
+  `vf_proc`, `vf_konec`; v hlase nejvýš asi osm čísel, zbytek ukáže tabule. **Nahrazeno 2. 12. 2026 večer
+  oddílem 3A** (`vf_body`, `vf_poradi`, `vf_tymy`, `vf_konec`).
 - **Co je v prvním náčrtu z 22. 11. 2026 zastaralé** (data kol se 27. 11. 2026 převedla na plný úvazek): věta
   „Švýcarsko vedlo podle tří hlavních faktorů i v cíli“ (po třech kolech vedlo celou ligu Norsko; celoligová místa
   po kolech se ale do hlasu neříkají vůbec) a váhy kol (nově skoro polovina, necelá třetina, pár procent a zbytek:
@@ -12327,7 +12408,8 @@ závod evropských zemí o čisté výplaty.
   - Odstavec neprozradí vítěze ani zemi, která teprve dojede, a neříká místo v celé lize.
   - **Role z úvodu epizody** (favorit, černý kůň, země z opačného konce tabulky; jen ta, která v namluveném úvodu
     zazněla, ne vnitřní tip) se v cíli regionu zmíní jednou větou: potvrzuje ji země tady, nebo překvapila.
-    Konečné vyhodnocení a medaile patří do velkého finále.
+    Medaile patří do velkého finále; tipy z úvodu se tam od 2. 12. 2026 nevyhodnocují (Ondřej: „A ty tipy
+    z úvodu bych tam vůbec nedával“), takže tahle věta v cíli regionu je jejich jediné vyhodnocení.
   - **Závěr regionu:** kdo vyhrál (jednou větou, bez opakování odstavce vítěze), kam se region zařadil mezi země,
     které už dojely (jen zajímavá místa, slovy), a předávka dalšímu regionu. **Souboj přes hranice regionu,** který určila
     karta ukazatele, zazní (Ondřej: „ty přeshraniční rozdíly jsou velmi zajímavé“): jednou větou, co mají země
@@ -12340,9 +12422,10 @@ závod evropských zemí o čisté výplaty.
   - **Poslední region epizody závěr nemá** (Ondřej 2. 12. 2026 nad Západní Evropou: „U posledního regionu bych
     závěr už nedával, protože se tam dost prozradí, jak to nakonec dopadlo. Pak se řekne, že teď jdeme na velké
     finále.“). Po odstavci vítěze regionu zazní jen jedna krátká věta, že poslední země ligy projela cílem
-    a přichází velké finále. Cílová tabule celé ligy a souboj přes hranice, který karta ukazatele dává poslednímu
-    regionu, se přesouvají do velkého finále. Ani odstavce zemí posledního regionu neříkají, kde země skončila
-    v celé lize.
+    a přichází velké finále. Cílová tabule celé ligy se přesouvá do velkého finále. Ani odstavce zemí posledního
+    regionu neříkají, kde země skončila v celé lize. Souboj přes hranice, který karta ukazatele dává poslednímu
+    regionu, se do finále nepřesouvá: finále je od 2. 12. 2026 večer jen sportovní rekapitulace bez rozboru
+    (skill velkého finále, oddíl 3A); kam patří, rozhoduje Ondřej.
 
 ### 7. Co nesmíš
 

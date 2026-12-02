@@ -74,11 +74,18 @@ cestou do hlasu. Co se tím mění:
 - **Západní Evropu Ondřej přečetl (2. 12. 2026 večer: „to už je fakt hodně slušné. A těch chyb tam fakt není
   mnoho“).** Systémová oprava: **poslední region epizody nemá závěr regionu** („U posledního regionu bych závěr už
   nedával, protože se tam dost prozradí, jak to nakonec dopadlo. Pak se řekne, že teď jdeme na velké finále.“): po
-  vítězi regionu jedna věta a rovnou velké finále, které poprvé ukáže konečnou tabuli; souboj přes hranice
-  posledního regionu se přesouvá do finále. Zapsáno ve skillu hlasu 0.3, ve skillu velkého finále a v nástroji
-  `novy_postup.py`. **Velké finále první epizody je napsané novým postupem** (Ondřej: „chci, abys tam zapojil i ten
-  nový skill závěrečný“): `10_documents/active/2026-12-02_velke_finale/` (`velke_finale.py`, soubor ke čtení
-  `VELKE_FINALE_novy_hlas_vedle_sebe.md`), čeká na jeho čtení. Stav a otevřené otázky: `PREKLADOVY_MUSTEK.md`.
+  vítězi regionu jedna věta a rovnou velké finále, které poprvé ukáže konečnou tabuli. Zapsáno ve skillu hlasu 0.3,
+  ve skillu velkého finále a v nástroji `novy_postup.py`. **Velké finále má od 2. 12. 2026 večer Ondřejovu stavbu**
+  (po přečtení první verze: „To, jak máš pojmenované ty odstavce, to bych úplně změnil“; skill velkého finále,
+  oddíl 3A): **Přepočet výsledku na body** (vždy první, ještě před tabulí: jen proč se přepočítává a krátce jak),
+  **Konečné pořadí disciplíny** (jeden odstavec od 27. místa k vítězi, jen sportovní výkon: vždy tři nejhorší, kdo
+  během kol hodně stoupal nebo se propadal, těsné skupinky a dvojice, celá první desítka a nakonec první tři; „tam už
+  vůbec do toho nemíchej tu ekonomickou analýzu“), **Týmy** a **Konec a pozvánka** (obojí přijaté). Do finále
+  nepatří tipy z úvodu, „proč“, kdo vyhrál jaký region, medaile po jedné a v první epizodě žlutý trikot (Ondřej ho
+  vysvětlí ve druhé, dostupnost bydlení; z namluveného úvodu se musí vystřihnout). Souboj přes hranice posledního
+  regionu do finále nejde, protože je to rozbor; kam patří, rozhoduje Ondřej. Složka
+  `10_documents/active/2026-12-02_velke_finale/` (`velke_finale.py`, soubor ke čtení
+  `VELKE_FINALE_novy_hlas_vedle_sebe.md`). Stav a otevřené otázky: `PREKLADOVY_MUSTEK.md`.
 - **Střední Evropu novým postupem Ondřej přečetl (2. 12. 2026: „je to fakt veliký pokrok. Je to mnohem
   pochopitelnější, srozumitelnější“), se dvěma výtkami; obě jsou zapracované ve skillu hlasu 0.3, v nástroji
   a v textech všech regionů kromě přijatého Pobaltí.** (1) **Úvod kola i cíle je mimo první region epizody jedna
