@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 02. 12. 2026 15:43 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `500e6482`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 02. 12. 2026 18:15 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `4dc49508`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -1681,7 +1681,7 @@ Sliti i davky jsou deterministicke (zadny LLM mimo samotny web-generovaci krok).
     - output: `ep_XXX/output/{ISO2}_stock_video_selection.json`
     - output: `ekonomicke-hry-remotion/public/ep_XXX/stock_videos/{ISO2}/{showcase|results}/*.mp4`
     - hard contract: stock selection must load and update `05_epizode_packs/_registry/stock_video_usage.json`, avoid duplicate provider video IDs, and bind selected segments to spoken claims/timestamps.
-    - hard contract: queries are MODEL-REASONED per ≤3s window (skill v8.6 §6 — classify the window, no country/semantic lookup tables); the v2 registry enforces an N-episode cooldown (default 5) so a clip is not reused within N episodes (anti-templating); every selection is verified by rendering a still per segment and re-querying wrong-subject drift. Workflow: `select_stock_videos.py emit-plan` → model fills queries → `select_stock_videos.py select --cooldown 5 --update-registry`.
+    - hard contract: queries are MODEL-REASONED per ≤3s window (skill v8.6 §6 — classify the window, no country/semantic lookup tables); the v2 registry enforces a cooldown so a clip is never reused (default 1000 episodes = never, Ondřej 2. 12. 2026: „Rozhodně nechci, aby se opakovaly ty samé. Chci pořád obměnu.“; earlier 5); every selection is verified by rendering a still per segment and re-querying wrong-subject drift. Workflow: `select_stock_videos.py emit-plan` → model fills queries → `select_stock_videos.py select --update-registry`.
 
 18. Remotion edit
     - agent: `.claude/agents/remotion-architect-v9-factor-cards.md`
