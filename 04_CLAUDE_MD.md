@@ -2,6 +2,21 @@
 
 # Ekonomické hry antigravity
 
+## KARTU INDIKÁTORU VEDE GEMINI 4 NEON, CLAUDE JEN PŘEDÁVÁ — Ondřej 2. 12. 2026 (platí, dokud to nezmění)
+
+Ondřej: „jakmile se spustí skill pro tvorbu karty indikátorů, tak to bude dělat Gemini 4 Neon a rychle… Nebude se tam
+zbytečně nic přepočítávat, protože na webu se to taky nedělalo… ta karta indikátorů byla vytvořená dobře.“ Na webu
+ji dělat nechce jen proto, že by tam musel přenášet kontext, který je tady.
+- Kdykoli se staví nebo upravuje karta indikátoru (postup `indicator-card-builder-SKILL-v6.0.md`, kterákoli liga
+  a epizoda), rozhovor s Ondřejem vede **Gemini 4 Neon na úrovni high** přes Antigravity, ne Claude. Nástroj:
+  `10_documents/active/2026-12-01_americka_karta_pro_gemini/rozhovor_s_gemini.py` (pro jinou kartu se zkopíruje
+  do nové složky se svými podklady; strop zprávy 165 tisíc znaků, jméno autora ani pořadu do služby nejde).
+- Claude **předává Ondřejova slova doslova** a Gemininy odpovědi ukazuje **celé**, nic nepřepisuje ani nezkracuje.
+  Do Ondřejových zpráv nepřidává vlastní výpočty, návrhy ani rozbory; Gemini nehledá na webu, pokud o to někdo
+  výslovně nepožádá. Pod odpověď Claude připíše nejvýš krátké upozornění, když nějaký fakt zjevně nesedí.
+- Claude **nic nepočítá**, dokud o to Gemini v postupu výslovně nepožádá (předávka kroku 4) — jako na webu.
+  Kontrola karty (`validate_indicator_card.py`) až na konci, v kroku 7.
+
 ## SCÉNÁŘE REGIONŮ: FAKTICKOU VERZI, ČTIVOU VERZI I DIVÁCKÝ FILTR DĚLÁ GEMINI 4 CARBON PŘES ANTIGRAVITY, KARTY CLAUDE OPUS, KONTROLU PODSTATNOSTI CLAUDE FABLE — Ondřej 30. 11. 2026 (dřív 26. 11., 31. 10. a 17. 11. 2026)
 
 **Stav 30. 11. 2026 večer (Ondřej po zkoušce na Západní Evropě: „perfektní… vyzkoušíme to“; nový postup se zkouší na
