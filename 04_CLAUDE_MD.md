@@ -71,6 +71,14 @@ cestou do hlasu. Co se tím mění:
   co platilo už tehdy, a dnešní číslo patří do obrazu s rokem nebo do cíle. Totéž platí pro pole karty, která jdou do hlasu (hlavní věc, barva, soud, rozdíl proti
   sousedovi). Hlídají to `scripts/kontrola_karty_zeme_v2.py` a `scripts/kontrola_scenare_v2.py` (nález). Opravy
   karet a sedmi vět čtivých verzí: `10_documents/active/2026-12-01_doba_kola/`.
+- **Západní Evropu Ondřej přečetl (2. 12. 2026 večer: „to už je fakt hodně slušné. A těch chyb tam fakt není
+  mnoho“).** Systémová oprava: **poslední region epizody nemá závěr regionu** („U posledního regionu bych závěr už
+  nedával, protože se tam dost prozradí, jak to nakonec dopadlo. Pak se řekne, že teď jdeme na velké finále.“): po
+  vítězi regionu jedna věta a rovnou velké finále, které poprvé ukáže konečnou tabuli; souboj přes hranice
+  posledního regionu se přesouvá do finále. Zapsáno ve skillu hlasu 0.3, ve skillu velkého finále a v nástroji
+  `novy_postup.py`. **Velké finále první epizody je napsané novým postupem** (Ondřej: „chci, abys tam zapojil i ten
+  nový skill závěrečný“): `10_documents/active/2026-12-02_velke_finale/` (`velke_finale.py`, soubor ke čtení
+  `VELKE_FINALE_novy_hlas_vedle_sebe.md`), čeká na jeho čtení. Stav a otevřené otázky: `PREKLADOVY_MUSTEK.md`.
 - **Střední Evropu novým postupem Ondřej přečetl (2. 12. 2026: „je to fakt veliký pokrok. Je to mnohem
   pochopitelnější, srozumitelnější“), se dvěma výtkami; obě jsou zapracované ve skillu hlasu 0.3, v nástroji
   a v textech všech regionů kromě přijatého Pobaltí.** (1) **Úvod kola i cíle je mimo první region epizody jedna
