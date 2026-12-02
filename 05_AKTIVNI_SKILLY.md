@@ -14081,6 +14081,14 @@ Reject the handoff when:
   přišlo „docela rychlé, dost“ a automatický dabing YouTube příliš rychlou řeč nedabuje.
 - **Čeština** (verze k pouštění) zůstává na 150 slovech za minutu (`--wpm 150`). Jak se budou dělat dabingy a česká
   stopa k anglickému obrazu, se ještě rozhodne.
+- **Český dabing k anglickému obrazu (ZKOUŠKA 2. 12. 2026 na nové Střední Evropě, rozhodne Ondřej po zhlédnutí):**
+  Ondřej chce k vyrenderovanému anglickému videu přidat na YouTube českou zvukovou stopu, „aniž by se to video nějak
+  upravovalo“. Čeština se namluví v přirozeném tempu (`--pomer 1.0`) do vlastní složky (`hlas_cs`) a
+  `scripts/strih_dabing.py` ji posadí větu po větě do časů anglického hlasu: věta začne s anglickou větou, tempo se
+  mění jen podle potřeby (nejvýš o 18 % rychleji, nejvýš o 5 % pomaleji; v nouzi u konce bloku o 25 % rychleji),
+  stříhá se jen v tichu mezi větami a hlasitost bloku se srovná s anglickým. Obraz i délky bloků dál čtou anglické
+  časy; ve střihu se přepne jen zvukový soubor (`REMOTION_HLAS=cs`) a česká stopa se renderuje z téže kompozice jako
+  zvuk, stejně dlouhá jako video. Postup a výsledky: `10_documents/active/2026-12-02_strih_stredni_evropy_novy/DABING_CESKY.md`.
 - **Proč:** tempo vyprávění a audioknih je pro diváky, kterým je angličtina druhý jazyk, srozumitelné. Měření
   a zdroje: `10_documents/active/2026-11-30_tempo_anglictiny/MERENI_TEMPA_A_DABING.md`.
 
