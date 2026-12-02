@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 02. 12. 2026 22:07 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `863ca3d7`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 02. 12. 2026 22:50 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `863ca3d7`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -494,10 +494,11 @@ cestou do hlasu. Co se tím mění:
   oddíl 3A): **Přepočet výsledku na body** (vždy první, ještě před tabulí: jen proč se přepočítává a krátce jak),
   **Konečné pořadí disciplíny** (jeden odstavec od 27. místa k vítězi, jen sportovní výkon: vždy tři nejhorší, kdo
   během kol hodně stoupal nebo se propadal, těsné skupinky a dvojice, celá první desítka a nakonec první tři; „tam už
-  vůbec do toho nemíchej tu ekonomickou analýzu“), **Týmy** a **Konec a pozvánka** (obojí přijaté). Do finále
-  nepatří tipy z úvodu, „proč“, kdo vyhrál jaký region, medaile po jedné a v první epizodě žlutý trikot (Ondřej ho
-  vysvětlí ve druhé, dostupnost bydlení; z namluveného úvodu se musí vystřihnout). Souboj přes hranice posledního
-  regionu do finále nejde, protože je to rozbor; kam patří, rozhoduje Ondřej. Složka
+  vůbec do toho nemíchej tu ekonomickou analýzu“), **Týmy** a **Konec a pozvánka** (obojí přijaté). Před první
+  trojicí se předává první sada medailí (bronz, stříbro a zlato jménem, aby hlas ladil s grafikou) a vítěz je
+  zároveň prvním držitelem žlutého trikotu (Ondřej týž večer: „To bude takové slavnostnější“). Do finále nepatří
+  tipy z úvodu, „proč“, kdo vyhrál jaký region, medaile v samostatných odstavcích a křeslo lídra. Souboj přes
+  hranice posledního regionu do finále nejde, protože je to rozbor. Složka
   `10_documents/active/2026-12-02_velke_finale/` (`velke_finale.py`, soubor ke čtení
   `VELKE_FINALE_novy_hlas_vedle_sebe.md`). Stav a otevřené otázky: `PREKLADOVY_MUSTEK.md`.
 - **Střední Evropu novým postupem Ondřej přečetl (2. 12. 2026: „je to fakt veliký pokrok. Je to mnohem
@@ -10698,8 +10699,9 @@ velkého finále se doplní, až se bude psát. Platí pro všechny epizody a li
 navazuje přímo na vítěze posledního regionu (poslední region nemá závěr) a že se píše novým postupem hlasu
 (oddíl 3). **2. 12. 2026 večer** Ondřej po přečtení prvního finále určil jeho stavbu (oddíl 3A, platí přednostně
 před vším ostatním v tomto skillu): přepočet výsledku na body, konečné pořadí disciplíny od 27. místa k vítězi jako
-čistě sportovní rekapitulace, týmy, konec a pozvánka. Tipy z úvodu, „proč“, vítězové regionů a v první epizodě
-žlutý trikot do finále nepatří.*
+čistě sportovní rekapitulace, týmy, konec a pozvánka. Tipy z úvodu, „proč“ a vítězové regionů do finále nepatří.
+Týž večer Ondřej doplnil: před první trojicí se předává první sada medailí (bronz, stříbro, zlato jménem, jak je
+rozdá grafika) a vítěz je zároveň prvním držitelem žlutého trikotu.*
 
 Ondřej 21. 11. 2026: „My tam vůbec nemluvíme o přepočtu toho hlavního indikátoru na náš indexový koeficient, což
 vlastně je dost zásadní pro tu dlouhodobou soutěž… Možná až ve finále, myslím ve velkém finále.“ Po Claudově návrhu:
@@ -10716,8 +10718,9 @@ vlastně je dost zásadní pro tu dlouhodobou soutěž… Možná až ve finále
   v regionech nejsou ani na tabuli. Jak se body na tabuli počítají: oddíl 1.2.
 - **Vysvětlují se v prvním odstavci každého velkého finále, ještě před konečnou tabulí** (Ondřej 2. 12. 2026
   večer: „První odstavec se bude jmenovat vždy přepočet výsledku na body. Ještě předtím, než tam bude tabulka“;
-  oddíl 3A). Do 2. 12. 2026 platilo: jednou, ve finále první epizody ligy, těsně před prvním žlutým trikotem. Žlutý
-  trikot se ale v první epizodě neřeší vůbec, Ondřej ho vysvětlí až ve druhé (dostupnost bydlení).
+  oddíl 3A). Do 2. 12. 2026 platilo: jednou, ve finále první epizody ligy, těsně před prvním žlutým trikotem.
+  Žlutý trikot zazní v první epizodě jen u vítěze (je jeho prvním držitelem), podrobně ho Ondřej vysvětlí ve druhé
+  (dostupnost bydlení).
 
 **Proč (Claude 21. 11. 2026, Ondřej souhlasil; bod 2 upravený 28. 11. 2026):**
 1. V první disciplíně body pořadí nemění. Bod je výsledek země vydělený průměrem všech zemí ligy a vynásobený stem,
@@ -10747,7 +10750,7 @@ vlastně je dost zásadní pro tu dlouhodobou soutěž… Možná až ve finále
   v kupní síle cíle stejně definované jako body šampionátu výše; cíl regionu je ale neukazuje.
 - **Body týmu** = prostý průměr bodů jeho zemí (tým je region).
 - **Žlutý trikot**: země s nejvíc body v celkovém pořadí, které sčítá body ze všech dosavadních disciplín. V první
-  epizodě se neřeší, Ondřej ho vysvětlí ve druhé (oddíl 2).
+  epizodě zazní jen u vítěze, že je jeho prvním držitelem; podrobně ho Ondřej vysvětlí ve druhé (oddíl 2).
 - **Zelený trikot je dočasně zrušený** (Ondřej 22. 11. 2026): ve finále se nevyhlašuje a v obraze není.
 - U odvětvových disciplín (třeba cestovní ruch) se body do celkového pořadí ředí podle váhy odvětví; zapíše se
   v epizodě, kde to poprvé nastane. Výpočet: `scripts/build_season_standings.py`, registr
@@ -10778,10 +10781,13 @@ Seznam se doplňuje při psaní každého regionu: co hlas slíbí na později, 
 
 **Stav 2. 12. 2026 večer (Ondřej po čtení prvního finále; přednost má tento stav, starší znění zůstává pod ním):**
 
-1. ~~První držitel žlutého trikotu~~ **V první epizodě se žlutý trikot neřeší vůbec** (Ondřej: „V první epizodě se
-   žlutý trikot vůbec řešit nebude, a to pak vysvětlím, až budem řešit druhou: dostupnost bydlení. Zatím to tam
-   nebude vůbec.“). Namluvený úvod ho ale v části 2 slibuje („Jeho lídr veze žlutý trikot, a právě dnes poznáme jeho
-   prvního držitele.“): tuhle větu je potřeba z úvodu vystřihnout, stejně jako zelený trikot v části 3.
+1. **První držitel žlutého trikotu zazní jen u vítěze** (Ondřej 2. 12. 2026 pozdě večer: „asi by se u Švýcarska
+   mohlo říct, že kromě zlaté medaile získává i jako první stát žlutý trikot, že je prvním držitelem žlutého
+   trikotu. To je dobře, že jsi mi připomněl. To je určitě tam dobré dodat.“). Splní se tím slib úvodu z části 2
+   („Jeho lídr veze žlutý trikot, a právě dnes poznáme jeho prvního držitele.“). Co trikot je, říká úvod; podrobně
+   ho Ondřej vysvětlí ve druhé epizodě (dostupnost bydlení). Křeslo lídra nezazní. Úvod Ondřej předělává a zelený
+   trikot z něj vyškrtl. Do té doby (týž večer) platilo: „V první epizodě se žlutý trikot vůbec řešit nebude, a to
+   pak vysvětlím, až budem řešit druhou: dostupnost bydlení. Zatím to tam nebude vůbec.“
 2. ~~Zelený trikot~~ **dočasně zrušený** (Ondřej 22. 11. 2026). Úvod ve videu ho ale v části 3 slibuje; Ondřej
    úvod upravuje, tuhle část je potřeba vyškrtnout nebo přepsat.
 3. **Pořadí týmů s body týmů** (úvod, část 4: „Soutěží se i týmově“). V regionech body týmů nezazněly. Odstavec
@@ -10789,9 +10795,13 @@ Seznam se doplňuje při psaní každého regionu: co hlas slíbí na později, 
 4. ~~Vyhodnocení tipů z úvodu~~ **Ve finále se tipy nevyhodnocují** (Ondřej: „A ty tipy z úvodu bych tam vůbec
    nedával.“). Roli z úvodu vyhodnocuje jednou větou cíl regionu (skill hlasu 0.3, modul cíle).
 5. ~~Řecko a poslední místo celé ligy~~ Nový hlas Balkánu tenhle slib nedává; ve finále se zvlášť neřeší.
-6. **Medaile:** první tři zazní na konci konečného pořadí disciplíny jako vyvrcholení odpočtu, **bez samostatného
-   předávání bronzu, stříbra a zlata** (Ondřej: „Vůbec bych to nedělil na bronz, stříbro, zlato. Všechno to bude
-   v tom jednom odstavci.“). V regionech medaile nezazní.
+6. **Medaile:** první tři zazní na konci konečného pořadí disciplíny, pořád v tom jednom odstavci (Ondřej: „Vůbec
+   bych to nedělil na bronz, stříbro, zlato. Všechno to bude v tom jednom odstavci.“). **Před první trojicí zazní,
+   že se předává první sada medailí, a potom bronz, stříbro a zlato jménem** (Ondřej 2. 12. 2026 pozdě večer: „před
+   třemi nejlepšími bych chtěl, aby bylo řečeno, že se předává první sada medailí. A pak bych chtěl, aby se
+   říkalo, že bronz získává Nizozemsko, stříbro Rakousko a zlato … Švýcarsko. Je to z toho důvodu, že v grafice se
+   budou tam rozdávat ty medaile, takže chci, aby to dobře ladilo. To bude takové slavnostnější.“). V regionech
+   medaile nezazní.
 7. ~~Kdo zůstal v křesle lídra~~ Křeslo lídra patřilo k vyhlášení žlutého trikotu a ve finále první epizody
    nezazní. Konečná tabule celé ligy ano: jako konečné pořadí disciplíny (oddíl 3A).
 8. **„A hlavně proč“ z úvodu** (část 1) odpovídají kola a cíle regionů; finále ho neopakuje (Ondřej: „Asi bych tam
@@ -10818,7 +10828,10 @@ odstavce v tomto pořadí a s těmito názvy (klíč v nástroji v závorce):
    - **těsné skupinky a dvojice** (Ondřej: „abys si všímal skupinek, kde to bylo velmi těsné, nebo dvojic“): země,
      které v cíli dělí jen kousek bodů;
    - **celá první desítka jménem a nakonec první tři** (Ondřej: „Samozřejmě budu chtít vyjmenovat všechny státy
-     v top 10 a samozřejmě pak první 3“); první tři jsou vyvrcholení odpočtu, bez samostatného předávání medailí;
+     v top 10 a samozřejmě pak první 3“); první tři jsou vyvrcholení odpočtu v témže odstavci: **před nimi zazní,
+     že se předává první sada medailí** (v dalších epizodách další sada), **potom bronz, stříbro a zlato jménem**,
+     aby hlas ladil s grafikou, která medaile rozdává (oddíl 2, bod 6); **u vítěze zazní, že je kromě zlaté
+     medaile prvním držitelem žlutého trikotu** (v první epizodě ligy; v dalších, kdo trikot veze dál);
    - **jen sportovní výkon, žádný ekonomický rozbor** (Ondřej: „tam už vůbec do toho nemíchej tu ekonomickou
      analýzu, jo? Ale spíš jenom ten sportovní výkon“): žádné příčiny, eura, ceny, produktivita, daně ani výplaty
      v číslech, o tom mluvila kola a cíle regionů;
@@ -10833,11 +10846,11 @@ odstavce v tomto pořadí a s těmito názvy (klíč v nástroji v závorce):
 3. **Týmy** (`vf_tymy`): tým je region, body týmu jsou průměr bodů jeho zemí, pořadí týmů. Odstavec z prvního finále
    Ondřej přijal beze změny.
 4. **Konec a pozvánka** (`vf_konec`): konec disciplíny a pozvánka na další, jménem; jedna až dvě věty. Ondřej ho
-   přijal („Konec a pozvánka je v pořádku“); v první epizodě bez žlutého trikotu.
+   přijal („Konec a pozvánka je v pořádku“): do další disciplíny vyráží vítěz ve žlutém trikotu.
 
 **Do finále nepatří** (Ondřej 2. 12. 2026 večer): tipy z úvodu, odpověď na „proč“, kdo vyhrál jaký region,
-samostatné předávání bronzu, stříbra a zlata, v první epizodě žlutý trikot a s ním křeslo lídra, rozpětí tabule
-v eurech a cenách (je to ekonomický rozbor). Souboj přes hranice, který karta ukazatele dávala poslednímu regionu,
+předávání bronzu, stříbra a zlata v samostatných odstavcích, křeslo lídra, rozpětí tabule v eurech a cenách (je to
+ekonomický rozbor). Souboj přes hranice, který karta ukazatele dávala poslednímu regionu,
 ve finále také nezazní, protože je to rozbor; kam patří místo toho, rozhoduje Ondřej (otázka z 2. 12. 2026 večer,
 záznam v `PREKLADOVY_MUSTEK.md`).
 

@@ -80,10 +80,11 @@ cestou do hlasu. Co se tím mění:
   oddíl 3A): **Přepočet výsledku na body** (vždy první, ještě před tabulí: jen proč se přepočítává a krátce jak),
   **Konečné pořadí disciplíny** (jeden odstavec od 27. místa k vítězi, jen sportovní výkon: vždy tři nejhorší, kdo
   během kol hodně stoupal nebo se propadal, těsné skupinky a dvojice, celá první desítka a nakonec první tři; „tam už
-  vůbec do toho nemíchej tu ekonomickou analýzu“), **Týmy** a **Konec a pozvánka** (obojí přijaté). Do finále
-  nepatří tipy z úvodu, „proč“, kdo vyhrál jaký region, medaile po jedné a v první epizodě žlutý trikot (Ondřej ho
-  vysvětlí ve druhé, dostupnost bydlení; z namluveného úvodu se musí vystřihnout). Souboj přes hranice posledního
-  regionu do finále nejde, protože je to rozbor; kam patří, rozhoduje Ondřej. Složka
+  vůbec do toho nemíchej tu ekonomickou analýzu“), **Týmy** a **Konec a pozvánka** (obojí přijaté). Před první
+  trojicí se předává první sada medailí (bronz, stříbro a zlato jménem, aby hlas ladil s grafikou) a vítěz je
+  zároveň prvním držitelem žlutého trikotu (Ondřej týž večer: „To bude takové slavnostnější“). Do finále nepatří
+  tipy z úvodu, „proč“, kdo vyhrál jaký region, medaile v samostatných odstavcích a křeslo lídra. Souboj přes
+  hranice posledního regionu do finále nejde, protože je to rozbor. Složka
   `10_documents/active/2026-12-02_velke_finale/` (`velke_finale.py`, soubor ke čtení
   `VELKE_FINALE_novy_hlas_vedle_sebe.md`). Stav a otevřené otázky: `PREKLADOVY_MUSTEK.md`.
 - **Střední Evropu novým postupem Ondřej přečetl (2. 12. 2026: „je to fakt veliký pokrok. Je to mnohem
