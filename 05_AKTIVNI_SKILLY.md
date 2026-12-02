@@ -11079,9 +11079,11 @@ slovy textu; řeší ho analýza a faktická verze.
 
 **Stav:** NÁVRH; Pobaltí podle něj Ondřej přijal i s cílem (1. 12. 2026 před půlnocí: „toto je už super. Neměnil
 bych to a kdyby se takto tvořily všechny regiony, tak jsem spokojený“) a požádal, aby takhle vznikly všechny regiony.
-V noci na 2. 12. 2026 jím prošly Balkán, Střední Evropa, Jižní Evropa, Západní Evropa a cíl Skandinávie a Beneluxu;
-čekají na jeho čtení. Starší kroky (faktická verze, čtivá verze, divácký filtr) se tímto skillem nemění; pro hlas se
-obcházejí.
+V noci na 2. 12. 2026 jím prošly Balkán, Střední Evropa, Jižní Evropa, Západní Evropa a cíl Skandinávie a Beneluxu.
+Střední Evropu Ondřej 2. 12. 2026 přečetl („fakt veliký pokrok. Je to mnohem pochopitelnější, srozumitelnější“) se
+dvěma výtkami, které jsou zapracované níže: úvod kola je jedna věta bez prozrazování (oddíl 5) a představa, která
+platí napůl, se říká jedním dechem (oddíl 7). Ostatní regiony čekají na jeho čtení. Starší kroky (faktická verze,
+čtivá verze, divácký filtr) se tímto skillem nemění; pro hlas se obcházejí.
 
 **Co se proti verzi 0.2 změnilo** (po Ondřejově revizi třetího kola a po rozboru celého řetězu modelem Gemini 4
 Neon; verze 0.2 je v historii repozitáře): o čem odstavec je, se rozhoduje **před psaním** v krátkém zadání
@@ -11142,9 +11144,14 @@ závod evropských zemí o čisté výplaty.
   společné statky“), dál už ne. Ondřej po Pobaltí: „nevím, co to jsou kolchozy“.
 - **Emoce podle zadání.** Když zadání říká NADŠENÍ, dej ho najevo jednou větou, jak by to řekl sportovní
   komentátor běžným českým obratem; u ZKLAMÁNÍ lítost, u NAPĚTÍ těsný souboj. Emoce patří do věty o místě nebo do
-  uzávěru, ne do vysvětlení příčiny. Úvod kola má navnadit: řekne, o co se v kole hraje, ne jak se měří
-  („když nějaký stát předvede dobrý výkon, mohlo by tam být víc entuziastických výrazů… i úvod do toho kola by
-  mohl být více emotivní“).
+  uzávěru, ne do vysvětlení příčiny („když nějaký stát předvede dobrý výkon, mohlo by tam být víc entuziastických
+  výrazů… i úvod do toho kola by mohl být více emotivní“).
+- **Úvod kola i cíle je jedna věta.** Řekne živě a sportovně, které kolo začíná a pár slovy, o co v něm jde
+  („Šestice ze Skandinávie a Beneluxu nastupuje na start roku 1996…“). Nevysvětluje, co kolo měří ani proč na tom
+  záleží (to zaznělo v úvodu epizody a v prvním regionu), a neprozrazuje nic z toho, co kolo teprve ukáže: kdo
+  vede nebo dohání, co mají země společného, co rozhodne, jak je to těsné. Co platí pro všechny země regionu,
+  zazní u první země, které se to týká. Ondřej 2. 12. 2026 po Střední Evropě: „stačí fakt jenom jedna věta, že
+  státy vstupují do dalšího kola… dost často se tam zbytečně spoilovalo“.
 - **Raději vynech, než zhušťuj.** Když se zadání nevejde do odstavce tak, aby ho divák stihl pochopit na jeden
   poslech, vynech to nejméně důležité a napiš to do POCHYBNOSTÍ. Zadání odstavce proto nese nejvýš jednu věc navíc
   (srovnání, představu lidí, nebo detail).
@@ -11159,7 +11166,7 @@ závod evropských zemí o čisté výplaty.
   hned za první zemí odstavec `k1_lekce` (60 až 80 slov: proč se v závodě o výplaty mluví o produktivitě, na
   příkladu; Ondřej 27. 11. 2026: rodina nechápala, proč se mluví o produktivitě, když výsledkem je mzda), úvod
   druhého a třetího kola s větou, co kolo měří, a úvod cíle, který vysvětlí obě částky a proč se cíl může lišit
-  od tří kol. V dalších regionech se nic z toho neopakuje.
+  od tří kol. V dalších regionech se nic z toho neopakuje. Ani v prvním regionu úvod neprozrazuje, co kolo ukáže.
 - **Růst:** co zemi táhlo nebo brzdilo, co ztratila a čím to nahradila. Soud proti zemím s podobným startem;
   z vysoké základny se roste hůř.
 - **Daně a odvody:** nejdřív, jestli lidem zbude hodně, nebo málo. Potom kdo to platí a proč. Nakonec co za to
@@ -11214,7 +11221,10 @@ velkého finále). Říct místo v celé lize číslicí (zemi, která je v kole
 hlas říct slovy, když to zadání uvádí). Říct „střední země ligy“ (říká se „průměrná země ligy“). Slepit uzávěr ze
 dvou nesouvisejících věcí spojkou „a“. Mluvit o některé zemi jako o „nás“ („my“, „u nás“, „naše“); komentátorské
 „čeká nás další kolo“ je v pořádku. Připsat lidem představu, u které zadání říká, že je to jen odhad: smí zaznít
-nejvýš jako otázka komentátora.
+nejvýš jako otázka komentátora. Popřít představu lidí na začátku odstavce a na konci ji jinými slovy potvrdit:
+když platí napůl, řekni jedním dechem, co z ní neplatí a co ano. Ondřej 2. 12. 2026 nad Českem ve druhém kole:
+odstavec začal tím, že Česko „vyvrací představu, že platy srážejí zahraniční montovny“, a skončil tím, že české
+firmy zůstávají dodavateli na nižších patrech výroby, „což jsou, jinými slovy, montovny“.
 
 ### 8. Výstup pisatele
 
@@ -11259,6 +11269,9 @@ v souborech `…-vzor-kolo1/2/3-skandinavie-benelux.md`. Vzor ukazuje způsob, n
   hlasu koordinátor: výtkou („Řecko, které žádný rozpad nezažilo“ jako důvod slovinského odstupu; karta říká něco
   jiného) a úpravou („hlavně to rozhodlo“ o dílu, který dělá polovinu rozdílu). Nezávislá kontrola faktů proto
   běží až nad zněním po všech úpravách a každá úprava se zapisuje do `UPRAVY_KOORDINATORA.json` s důvodem.
+  Výtka říká, co je špatně a jakou logiku má odstavec mít; hotové věty nediktuje. Protimluv u Česka (oddíl 7)
+  vznikl tak, že výtka nadiktovala konec odstavce („Háček je jinde: …“) a nikdo ho potom nepřečetl celý od první
+  věty. Po každé opravě se odstavec čte znovu celý.
 - **Noční běh celého regionu** řídí `10_documents/active/2026-12-02_nocni_beh_novy_postup/beh_regionu.py`
   (podklady, zadání, tři kola, cíl, strojová kontrola); zadání pro nezávislého kontrolora faktů je tamtéž
   (`ZADANI_KONTROLY_FAKTU_HLASU_REGIONU.md`). Strojová kontrola od 2. 12. 2026 nehlásí ceny jako důvod pořadí
