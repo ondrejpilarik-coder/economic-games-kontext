@@ -11252,6 +11252,27 @@ závod evropských zemí o čisté výplaty.
 - **Žádné věty pro kontrolory** a žádné nálepky místo vysvětlení.
 - **Slovo, které divák nezná, vysvětli nebo nahraď.** Při prvním výskytu v regionu pár slovy („kolchozy, obří
   společné statky“), dál už ne. Ondřej po Pobaltí: „nevím, co to jsou kolchozy“.
+- **Krize, nový zákon nebo reforma dostanou rok** (Ondřej 2. 12. 2026 nad Balkánem: „když se přijde s novým
+  zákonem nebo přijde krize, tak je podle mě dobrý to zasadit do časového rámce“; u Slovinska: „je dobrý říct si
+  ten rok, to tam dost chybělo“): „světová krize v roce 2009 a po ní vlastní krize bank v letech 2012 a 2013“, ne
+  „světová a potom i vlastní krize“. Krok `kontrola` upozorní na krizi nebo zákon v odstavci, kde nezazní žádný rok.
+- **Co jde proti intuici, se vysvětlí v hlase.** Když ubylo pracovních míst a výkon na pracujícího přitom nespadl,
+  řekne se proč: hodnota se dělila mezi méně lidí, ne že se pracovalo lépe (Ondřej nad Slovinskem: „Je tam úplně
+  vysvětleno, proč odchod zaměstnanců… Chorvatsku pomohl, protože to je hodně protiintuiční“). Co hlas potřebuje,
+  aby dával smysl, nesmí zůstat jen v řádku DO OBRAZU.
+- **Role z úvodu epizody se v kolech říká v přítomném čase**, jako vlastnost země v závodě: „Řecko, které patří
+  spíše k outsiderům závodu“, ne „které jsme na začátku řadili na opačný konec tabulky“ (Ondřej 2. 12. 2026: „ta
+  predikce se tam řekne v současném čase a nebude se odvolávat na část videa, která vlastně ani neexistuje“).
+  Odkaz na to, co se čekalo před startem, smí jen cíl regionu (Ondřej u Chorvatska v cíli: „tady se to dá brát
+  jakože před startem, že taková byla očekávání“).
+- **Představa lidí se vyvrací odpovědí na tutéž otázku.** Když lidé říkají, že slovinský stát bere z výplaty víc
+  než rakouský, odpověď je, kolik ze sta eur si bere který stát; věta, že Rakušané berou víc, protože vytvoří
+  větší hodnotu, na tu otázku neodpovídá (Ondřej: „Tím se ale neodpovídá tolik na tu otázku. Nechápu, proč se to
+  tam říká“).
+- **Stejná představa lidí zazní v epizodě jednou**, u země, kde je nejsilnější. Ondřej u Rumunska: „vymaž tu větu
+  o tom, že se říká, že rumunské výplaty srážejí zahraniční firmy. To už se říká u příliš mnoha zemí a už to
+  zavání šablonou. Toto je také potřeba hlídat.“ Krok `kontrola` upozorní, když se stejná představa objeví ve
+  víc zemích epizody.
 - **Emoce podle zadání.** Když zadání říká NADŠENÍ, dej ho najevo jednou větou, jak by to řekl sportovní
   komentátor běžným českým obratem; u ZKLAMÁNÍ lítost, u NAPĚTÍ těsný souboj. Emoce patří do věty o místě nebo do
   uzávěru, ne do vysvětlení příčiny („když nějaký stát předvede dobrý výkon, mohlo by tam být víc entuziastických
@@ -11273,8 +11294,12 @@ závod evropských zemí o čisté výplaty.
   údaj z doby po roce 1996 ani to, jak je na tom země dnes; slavná věc z dneška smí zaznít jen tím, co platilo už
   tehdy.
 - **První region epizody** má navíc: delší úvod prvního kola (region závod otevírá a kolo měří produktivitu),
-  hned za první zemí odstavec `k1_lekce` (60 až 80 slov: proč se v závodě o výplaty mluví o produktivitě, na
-  příkladu; Ondřej 27. 11. 2026: rodina nechápala, proč se mluví o produktivitě, když výsledkem je mzda), úvod
+  za druhou zemí prvního kola odstavec `k1_lekce` (do 2. 12. 2026 za první zemí; nejvýš asi 60 slov: proč se
+  v závodě o výplaty mluví o produktivitě, **na příkladu dvou zemí regionu, které divák právě slyšel**, ne zemí
+  z jiného regionu; Ondřej 27. 11. 2026: rodina nechápala, proč se mluví o produktivitě, když výsledkem je mzda;
+  Ondřej 2. 12. 2026 nad Balkánem: „je to dobré stáhnout ke konkrétním příkladům k Balkánu. Možná to říct až
+  u Slovinska, kde se to na těchto dvou zemích podle mě dá dobře ukázat… ta stará lekce není úplně nejlepší,
+  a zároveň třeba by to šlo možná říct i kratčeji. Plýtvá se tam za mě slovy trošku“), úvod
   druhého a třetího kola s větou, co kolo měří, a úvod cíle, který vysvětlí obě částky a proč se cíl může lišit
   od tří kol. V dalších regionech se nic z toho neopakuje. Ani v prvním regionu úvod neprozrazuje, co kolo ukáže.
 - **Růst:** co zemi táhlo nebo brzdilo, co ztratila a čím to nahradila. Soud proti zemím s podobným startem;
@@ -11282,6 +11307,13 @@ závod evropských zemí o čisté výplaty.
 - **Daně a odvody:** nejdřív, jestli lidem zbude hodně, nebo málo. Potom kdo to platí a proč. Nakonec co za to
   lidé mají (důchod, lékař, školy; Ondřej po Pobaltí: „opravdu by bylo dobré zmínit, co lidé dostávají za ty
   daně“). Nízké místo tu není selhání, je to cena volby.
+  **Srovnává se se zeměmi s podobnou výplatou** (Ondřej 2. 12. 2026 nad Slovinskem: „nevyzní to, že to Slovinsko
+  si bere dost na daních a odvodech, když to porovnám s podobně bohatými zeměmi“). **Když se dvě země v tom, kolik
+  stát bere, liší málo, řekne se i rozdíl v tom, co za to lidé dostanou** (Ondřej u Rumunska a Chorvatska: „pak to
+  vyznívá trošku jako protimluv mírný. Pokud se neřekne to B“). Co lidé za daně mají, se říká s měřítkem
+  („důchod necelá polovina dřívější výplaty“, „méně než v Česku“), ne holým „důchody jsou nižší“. Když stát bere
+  hodně, dává málo a analýza neví proč, hlas ten rozpor nestaví (Ondřej: „Je ale zvláštní, že ty důchody jsou
+  nižší, i když ten stát si třeba bere víc než Česko nebo Litva“): je to úkol pro analýzu.
 - **Cíl (skutečná čistá výplata):** poprvé psaný na Pobaltí; první Ondřejovy opravy jsou zapracované níže, úplný
   vzor od něj zatím není. Země jdou od poslední k vítězi.
   - **Odstavec:** kde země dojela a jak to celé dopadlo; **dvě částky** spojené větou o cenách (kolik přijde na účet
@@ -11316,7 +11348,14 @@ závod evropských zemí o čisté výplaty.
     Medaile patří do velkého finále; tipy z úvodu se tam od 2. 12. 2026 nevyhodnocují (Ondřej: „A ty tipy
     z úvodu bych tam vůbec nedával“), takže tahle věta v cíli regionu je jejich jediné vyhodnocení.
   - **Závěr regionu:** kdo vyhrál (jednou větou, bez opakování odstavce vítěze), kam se region zařadil mezi země,
-    které už dojely (jen zajímavá místa, slovy), a předávka dalšímu regionu. **Souboj přes hranice regionu,** který určila
+    které už dojely, a předávka dalšímu regionu. **Každá země regionu se v průběžné tabuli zasadí a lehce zmíní**
+    (kde je a vedle koho, slovy, bez čísel a důvodů); země jiných regionů jen ty, o které jde (vedoucí země, kdo
+    se mezi ně vklínil). Ondřej 2. 12. 2026 nad cílem Skandinávie a Beneluxu: „věnuje strašně málo zemí z té
+    Skandinávie a Beneluxu… bych čekal, že se u všech zemí z regionu aspoň nějak zmíní, jak se umístily… je dobré,
+    aby ty státy, co dojely v regionu, se nějak zasadily do té tabulky a lehce zmínily.“ Do té doby zadání
+    závěru výslovně říkalo „země regionu nevyjmenovávej, řekni, kam se region zařadil jako celek“. Krok `kontrola`
+    hlásí jako nález závěr, ve kterém některá země regionu chybí (mimo první a poslední region epizody: první
+    nemá s kým se srovnat, poslední závěr nemá). **Souboj přes hranice regionu,** který určila
     karta ukazatele, zazní (Ondřej: „ty přeshraniční rozdíly jsou velmi zajímavé“): jednou větou, co mají země
     společného, a jednou až dvěma, v čem si jedna vedla lépe. To „v čem“ se bere z rozkladu dvojice podle
     největšího dílu dnešního rozdílu (počítá nástroj) a říká se na lidech a penězích. Nesmí si protiřečit: když
@@ -11382,7 +11421,11 @@ v souborech `…-vzor-kolo1/2/3-skandinavie-benelux.md`. Vzor ukazuje způsob, n
 - **Pochybnosti pisatele se před odesláním procházejí** (krok `kontrola` je vypíše): každou buď opravit, nebo
   vědomě odmítnout. U cíle Pobaltí pisatel sám napsal, že věta o odchodu lidí z Lotyšska „stojí trochu stranou“
   a že si v závěru odporuje „obě startovaly ze dna“ a „startovala výš“; koordinátor to pustil dál a Ondřej potom
-  vytkl přesně tyhle dvě věci.
+  vytkl přesně tyhle dvě věci. V Balkánu se to stalo znovu (2. 12. 2026): pisatel upozornil, že chorvatský růst
+  produktivity v krizi bez úbytku pracujících v hlase nedává smysl a že nikdo nevysvětluje nízké důchody
+  Slovinska a Chorvatska, a Ondřej vytkl přesně tohle. **Proto od 2. 12. 2026 krok `kontrola` region nepustí, dokud
+  koordinátor nezapíše `POCHYBNOSTI_VYRIZENI.md`** (u každé pochybnosti: opraveno jak, nebo odmítnuto proč), a to
+  po posledním psaní nebo opravě.
 - **Úprava koordinátora je nový text a jde přes kontrolu faktů.** Výtka nesmí pisateli napovídat fakt nebo
   příčinu, které v zadání nejsou, a vlastní úprava nesmí zesilovat. V noci na 2. 12. 2026 vnesl dvě nepravdy do
   hlasu koordinátor: výtkou („Řecko, které žádný rozpad nezažilo“ jako důvod slovinského odstupu; karta říká něco

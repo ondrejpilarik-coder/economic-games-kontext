@@ -87,6 +87,19 @@ cestou do hlasu. Co se tím mění:
   hranice posledního regionu do finále nejde, protože je to rozbor. Složka
   `10_documents/active/2026-12-02_velke_finale/` (`velke_finale.py`, soubor ke čtení
   `VELKE_FINALE_novy_hlas_vedle_sebe.md`). Stav a otevřené otázky: `PREKLADOVY_MUSTEK.md`.
+- **Balkán Ondřej přečetl (v noci na 3. 12. 2026: „už je to takové, že řešíme jenom takové drobnější věci, a fakt
+  dost zabral včerejší nový skill. Je to obrovský rozdíl“) a chce z každé výtky opravu skillu, „aby se to příště
+  nestávalo“; mezitím se už mohou vydávat videa.** Nová pravidla jsou ve skillu hlasu 0.3 a v `novy_postup.py`:
+  - role z úvodu se v kolech říká v přítomném čase („Řecko, které patří spíše k outsiderům závodu“) a odkaz na to, co se čekalo, smí jen cíl;
+  - krize a zákon dostanou rok;
+  - co jde proti intuici, se vysvětlí v hlase;
+  - představa lidí se vyvrací odpovědí na tutéž otázku a stejná představa zazní v epizodě jednou;
+  - daně se srovnávají se zeměmi s podobnou výplatou a při malém rozdílu se řekne i to, co za ně lidé dostanou;
+  - lekce o produktivitě stojí za druhou zemí prvního regionu a bere příklad z jeho zemí;
+  - **závěr regionu zasadí do průběžné tabule každou zemi regionu** (Ondřej nad Skandinávií a Beneluxem);
+  - nevyřízená pochybnost pisatele zastaví krok `kontrola`.
+
+  Pobaltí, Západní Evropa, velké finále a Skandinávie a Benelux (kola z Ondřejova ručního přepisu, nový závěr) jsou schválené. Spolu s opraveným Balkánem šly do nočního střihu. Na Ondřejovo čtení čeká Jižní Evropa. Stav: `PREKLADOVY_MUSTEK.md`.
 - **Střední Evropu novým postupem Ondřej přečetl (2. 12. 2026: „je to fakt veliký pokrok. Je to mnohem
   pochopitelnější, srozumitelnější“), se dvěma výtkami; obě jsou zapracované ve skillu hlasu 0.3, v nástroji
   a v textech všech regionů kromě přijatého Pobaltí.** (1) **Úvod kola i cíle je mimo první region epizody jedna
