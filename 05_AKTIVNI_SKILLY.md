@@ -11077,8 +11077,11 @@ slovy textu; řeší ho analýza a faktická verze.
 
 ## Hlas regionu: psaní odstavce ze zadání (závěrečný krok), verze 0.3
 
-**Stav:** NÁVRH, ZKOUŠÍ SE na Pobaltí (Ondřej 1. 12. 2026 v noci: „Potřeboval bych to ale vidět na nějakém jiném
-regionu“). Starší kroky (faktická verze, čtivá verze, divácký filtr) se tímto skillem nemění; pro hlas se obcházejí.
+**Stav:** NÁVRH; Pobaltí podle něj Ondřej přijal i s cílem (1. 12. 2026 před půlnocí: „toto je už super. Neměnil
+bych to a kdyby se takto tvořily všechny regiony, tak jsem spokojený“) a požádal, aby takhle vznikly všechny regiony.
+V noci na 2. 12. 2026 jím prošly Balkán, Střední Evropa, Jižní Evropa, Západní Evropa a cíl Skandinávie a Beneluxu;
+čekají na jeho čtení. Starší kroky (faktická verze, čtivá verze, divácký filtr) se tímto skillem nemění; pro hlas se
+obcházejí.
 
 **Co se proti verzi 0.2 změnilo** (po Ondřejově revizi třetího kola a po rozboru celého řetězu modelem Gemini 4
 Neon; verze 0.2 je v historii repozitáře): o čem odstavec je, se rozhoduje **před psaním** v krátkém zadání
@@ -11178,6 +11181,15 @@ závod evropských zemí o čisté výplaty.
     Ceny tedy zakázaný důvod nejsou, ale u každé země se neopakuje, kolik dělá cenová hladina: kde pořadí
     nemění, stačí věta o penězích (Ondřej: „rozhodně jsem nechtěl, aby se to zakázalo, protože jsou prostě
     případy, kde to hraje zásadní roli, jako to Estonsko“).
+  - **Dva pohledy na výsledek se v jedné větě nemíchají.** Podklad cíle dává dva pohledy: peněženku (eura, ceny,
+    co si lidé koupí) a závod (tři kola a to, co v cíli proti nim přibylo nebo ubylo). Věta, která začíná „v eurech
+    by…“, pokračuje jen cenami; důvody ze závodu (daně, díl pro zaměstnance, kdo se v cíli počítá) patří do vlastní
+    věty. První znění cíle Balkánu řeklo, že Bulharsko před Řecko vyneslo „levné bydlení, energie a služby i to, že
+    cíl bere jen zaměstnance“; při daných eurech ho před Řecko dostaly jen ceny. U Irska stálo vedle cen „vyšší daň
+    z příjmu než soupeř nad ním“, jenže po kole daní bylo Irsko pořád druhé a v cíli o místo rozhodly ceny.
+    Když pořadí dvojice dělají dvě podobně velké věci, řeknou se obě jako podobně velké (Slovinsko před
+    Chorvatskem: daně schované v cenách a díl pro zaměstnance), žádná se nevydává za hlavní.
+  - **První a poslední místo se říká „v celé lize“, ne „v Evropě“:** liga má 27 zemí a chybí v ní třeba Lucembursko.
   - **Fakt ze života země jen s tím, co znamená** (Ondřej: „chybí kontext, proč Lotyšsku pomohlo nebo uškodilo to,
     že lidé odcházeli… jestli to je vlastně dobře, že odešli, anebo špatně“). Když analýza neví, jestli věc zemi
     pomohla, nebo uškodila, do hlasu nepatří a je to úkol pro analýzu.
@@ -11242,6 +11254,15 @@ v souborech `…-vzor-kolo1/2/3-skandinavie-benelux.md`. Vzor ukazuje způsob, n
   vědomě odmítnout. U cíle Pobaltí pisatel sám napsal, že věta o odchodu lidí z Lotyšska „stojí trochu stranou“
   a že si v závěru odporuje „obě startovaly ze dna“ a „startovala výš“; koordinátor to pustil dál a Ondřej potom
   vytkl přesně tyhle dvě věci.
+- **Úprava koordinátora je nový text a jde přes kontrolu faktů.** Výtka nesmí pisateli napovídat fakt nebo
+  příčinu, které v zadání nejsou, a vlastní úprava nesmí zesilovat. V noci na 2. 12. 2026 vnesl dvě nepravdy do
+  hlasu koordinátor: výtkou („Řecko, které žádný rozpad nezažilo“ jako důvod slovinského odstupu; karta říká něco
+  jiného) a úpravou („hlavně to rozhodlo“ o dílu, který dělá polovinu rozdílu). Nezávislá kontrola faktů proto
+  běží až nad zněním po všech úpravách a každá úprava se zapisuje do `UPRAVY_KOORDINATORA.json` s důvodem.
+- **Noční běh celého regionu** řídí `10_documents/active/2026-12-02_nocni_beh_novy_postup/beh_regionu.py`
+  (podklady, zadání, tři kola, cíl, strojová kontrola); zadání pro nezávislého kontrolora faktů je tamtéž
+  (`ZADANI_KONTROLY_FAKTU_HLASU_REGIONU.md`). Strojová kontrola od 2. 12. 2026 nehlásí ceny jako důvod pořadí
+  jako nález; jen upozorní, když zazní u víc než poloviny zemí regionu.
 
 
 # Skill: voiceover-cestina-SKILL-v1.0.md
