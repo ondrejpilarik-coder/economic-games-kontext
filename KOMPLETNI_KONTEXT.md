@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 02. 12. 2026 00:15 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `29e1f435`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 02. 12. 2026 01:04 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `fc0d8bce`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -10856,8 +10856,11 @@ výhradou nebo přiznáním nevědění v hlase.
 
 ### 6. Kontroly ve skriptu
 
-- `scripts/kontrola_scenare_v2.py`: v odstavcích cíle hledá kruh a převod jako důvod pořadí (ukázky typu: „drží ho
-  vyšší výplata“, „jenže v … je levněji“ u slova o pořadí, „náskok spolknou ceny“). *Změněno 27. 11. 2026 (Ondřej):*
+- `scripts/kontrola_scenare_v2.py`: v odstavcích cíle hledá kruh jako důvod pořadí (ukázka typu: „drží ho vyšší
+  výplata“). *Změněno 2. 12. 2026 podle rozhodnutí Ondřeje z 1. 12. 2026 (zkouška A):* ceny jako důvod pořadí
+  („jenže v … je levněji“ u slova o pořadí, „náskok spolknou ceny“) už nálezem nejsou; skript jen upozorní, když
+  zazní u víc než poloviny zemí regionu (říkají se tam, kde rozhodují, ne u každé země). Věta, která vedle eur
+  říká i ceny („bere víc eur, jenže má dráž“), není ani kruh: je to pohled peněženky. *Změněno 27. 11. 2026 (Ondřej):*
   dopad v hlase už skript nežádá. Jen upozorní, když má cíl regionu víc než dva přepočty „Kdyby…, měl by… o … eur
   víc“ nebo když odstavec země v cíli říká víc než jednu částku v eurech. Rozdíl proti sousedovi se dál vykládá
   u každé dvojice, i těsné (Ondřej 26. 11. 2026); díly a dopad k tomu nese rozklad dvojic a karta
@@ -11481,7 +11484,9 @@ doplněno „než v roce 1996“ a „než na poli“):
    v hlase kola pustí slovní zvýraznění u země, která je v tom kole první nebo poslední ze všech zemí ligy);
    medaile, zelený trikot, „střední země ligy“; zakázané obraty („ani chyba, ani zásluha“, „sedí napůl“, „nikdo
    nespočítal“, „doložit nejde“, „kola podcenila“, „statistika připisuje“, „jen na papíře“); kotvu tahu do hlasu;
-   v cíli kruh a ceny jako důvod; v kolech větu o naplněném očekávání („lépe, než se čekalo“). Jen upozorní na délku,
+   v cíli kruh (výplata vysvětlená výplatou); v kolech větu o naplněném očekávání („lépe, než se čekalo“). Ceny jako
+   důvod pořadí v cíli od 2. 12. 2026 nálezem nejsou (oddíl 4.3; skript jen upozorní, když zazní u víc než poloviny
+   zemí regionu). Jen upozorní na délku,
    opakovanou kostru, „dnes“, dlouhý úvod cíle, na souseda, kterého odstavec nejmenuje, na srovnání, které neříká,
    s kým nebo od kdy, na víc než dva přepočty „kdyby…“ v cíli regionu, na víc než dvě částky v eurech v odstavci cíle
    mimo přepočet a na průběžné místo v odstavci země 2. a 3. kola. `--pevny-hlas` vypíše čistý hlas ke čtení; `--nerikej --balik
