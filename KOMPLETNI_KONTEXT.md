@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 02. 12. 2026 14:54 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `0da2bf1c`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 02. 12. 2026 15:26 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `0da2bf1c`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -10679,7 +10679,9 @@ Do digestu jde **každá karta**, která spustí libovolnou pojistku: stupeň `o
 
 *Stav: **rozpracováno** (Ondřej 21. 11. 2026). Zatím zapisuje dvě věci, které se nesmějí ztratit: jak vysvětlit body
 šampionátu a co všechno musí ve velkém finále zaznít, protože to úvod a regiony slíbily. Stavba, délka a vzory
-velkého finále se doplní, až se bude psát. Platí pro všechny epizody a ligy.*
+velkého finále se doplní, až se bude psát. Platí pro všechny epizody a ligy. **2. 12. 2026** přibylo, že finále
+navazuje přímo na vítěze posledního regionu (poslední region nemá závěr) a že se píše novým postupem hlasu
+(oddíl 3).*
 
 Ondřej 21. 11. 2026: „My tam vůbec nemluvíme o přepočtu toho hlavního indikátoru na náš indexový koeficient, což
 vlastně je dost zásadní pro tu dlouhodobou soutěž… Možná až ve finále, myslím ve velkém finále.“ Po Claudově návrhu:
@@ -10761,6 +10763,26 @@ Seznam se doplňuje při psaní každého regionu: co hlas slíbí na později, 
 
 ### 3. Co se doplní, až se bude velké finále psát
 Stavba a délka, pořadí vyhlašování (medaile, trikoty, týmy), práce s tabulí, vzory a kontroly.
+
+**Rozhodnuto a zkoušeno 2. 12. 2026 (Ondřej po čtení Západní Evropy novým postupem hlasu):**
+- **Velké finále navazuje přímo na vítěze posledního regionu.** Poslední region epizody nemá závěr regionu
+  („U posledního regionu bych závěr už nedával, protože se tam dost prozradí, jak to nakonec dopadlo. Pak se řekne,
+  že teď jdeme na velké finále. Po tom, co doběhne poslední země… tak se rovnou jde na velké finále.“): po jeho
+  vítězi zazní jen věta, že čeká velké finále. Konečnou tabuli celé ligy proto poprvé ukazuje finále a souboj přes
+  hranice, který karta ukazatele dávala poslednímu regionu, se přesouvá sem (smí zaznít u medaile země, které se
+  týká). Zapsáno i ve skillu hlasu 0.3 (modul cíle) a v nástroji `novy_postup.py`.
+- **Finále se píše novým postupem hlasu** (Ondřej: „chci, abys tam zapojil i ten nový skill závěrečný, který by to
+  mohl poupravit a udělat třeba lépe“): podklady spočítané z dat ligy, zadání odstavců (dramaturg), psaní od nuly
+  podle skillu hlasu 0.3 a vzoru, čtení koordinátorem, nezávislá kontrola faktů a strojová kontrola. Nástroj
+  `10_documents/active/2026-12-02_velke_finale/velke_finale.py` (kroky `podklady`, `brief`, `pis`, `kontrola`,
+  `vedle`). Odstavce: `vf_uvod`, `vf_bronz`, `vf_stribro`, `vf_zlato`, `vf_body`, `vf_zluty`, `vf_tymy`, `vf_tipy`,
+  `vf_proc`, `vf_konec`; v hlase nejvýš asi osm čísel, zbytek ukáže tabule.
+- **Co je v prvním náčrtu z 22. 11. 2026 zastaralé** (data kol se 27. 11. 2026 převedla na plný úvazek): věta
+  „Švýcarsko vedlo podle tří hlavních faktorů i v cíli“ (po třech kolech vedlo celou ligu Norsko; celoligová místa
+  po kolech se ale do hlasu neříkají vůbec) a váhy kol (nově skoro polovina, necelá třetina, pár procent a zbytek:
+  49, 31, 7 a 13 %). Konečná tabule, body, týmy, tipy a křeslo lídra vycházejí stejně.
+- Slib z Balkánu o Řecku a posledním místě ligy nový hlas Balkánu už nedává; Řecko se ve finále vyhodnotí jen jako
+  tip z úvodu.
 
 **První náčrt (Claude, noc na 22. 11. 2026, na Ondřejovo zadání; zatím NEPLATÍ jako vzor):**
 `05_epizode_packs/ep_001_prumerna_mzda_pps_v18/output/analyza_v2/scenare/VELKE_FINALE/NACRT.md`, asi 520 slov.
@@ -12307,6 +12329,12 @@ závod evropských zemí o čisté výplaty.
     napsal „obě startovaly ze dna“ a hned potom „Litva startovala výš“ (Ondřej: „Jen si to protiřečilo“); z dat
     přitom vychází, že Rumunsko rostlo rychleji a Litvu skoro dohnalo, a rozdíl dnes dělá hlavně to, že
     litevské firmy dávají zaměstnancům 58 a rumunské 48 eur ze sta, která vytvoří.
+  - **Poslední region epizody závěr nemá** (Ondřej 2. 12. 2026 nad Západní Evropou: „U posledního regionu bych
+    závěr už nedával, protože se tam dost prozradí, jak to nakonec dopadlo. Pak se řekne, že teď jdeme na velké
+    finále.“). Po odstavci vítěze regionu zazní jen jedna krátká věta, že poslední země ligy projela cílem
+    a přichází velké finále. Cílová tabule celé ligy a souboj přes hranice, který karta ukazatele dává poslednímu
+    regionu, se přesouvají do velkého finále. Ani odstavce zemí posledního regionu neříkají, kde země skončila
+    v celé lize.
 
 ### 7. Co nesmíš
 
