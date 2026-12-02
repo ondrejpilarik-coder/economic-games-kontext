@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 02. 12. 2026 13:46 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `6207be73`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 02. 12. 2026 14:08 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `0c990592`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -12139,8 +12139,8 @@ slovy textu; řeší ho analýza a faktická verze.
 bych to a kdyby se takto tvořily všechny regiony, tak jsem spokojený“) a požádal, aby takhle vznikly všechny regiony.
 V noci na 2. 12. 2026 jím prošly Balkán, Střední Evropa, Jižní Evropa, Západní Evropa a cíl Skandinávie a Beneluxu.
 Střední Evropu Ondřej 2. 12. 2026 přečetl („fakt veliký pokrok. Je to mnohem pochopitelnější, srozumitelnější“) se
-dvěma výtkami, které jsou zapracované níže: úvod kola je jedna věta bez prozrazování (oddíl 5) a představa, která
-platí napůl, se říká jedním dechem (oddíl 7). Ostatní regiony čekají na jeho čtení. Starší kroky (faktická verze,
+dvěma výtkami, které jsou zapracované níže: úvod kola je jedna věta bez prozrazování (oddíl 5) a představa, ze
+které část platí a část ne, se říká celá a rovnou (oddíl 7). Ostatní regiony čekají na jeho čtení. Starší kroky (faktická verze,
 čtivá verze, divácký filtr) se tímto skillem nemění; pro hlas se obcházejí.
 
 **Co se proti verzi 0.2 změnilo** (po Ondřejově revizi třetího kola a po rozboru celého řetězu modelem Gemini 4
@@ -12197,6 +12197,8 @@ závod evropských zemí o čisté výplaty.
 - **Jen obraty, které Čech opravdu říká** („ztrácí dech“, ne „ztrácí tah“). Žádný obrat ze vzoru neopisuj doslova
   a žádný neopakuj v regionu dvakrát.
 - **Velikost slovem** („hlavním tahounem“, „dramaticky více“), ne zlomkem. Číslo jen to, které zadání povoluje.
+  Každé srovnání řekne, s kým nebo od kdy („víc než v roce 1996“, „víc než v Německu“); holé „o čtvrtinu víc“
+  divák nepochopí.
 - **Žádné věty pro kontrolory** a žádné nálepky místo vysvětlení.
 - **Slovo, které divák nezná, vysvětli nebo nahraď.** Při prvním výskytu v regionu pár slovy („kolchozy, obří
   společné statky“), dál už ne. Ondřej po Pobaltí: „nevím, co to jsou kolchozy“.
@@ -12280,7 +12282,8 @@ hlas říct slovy, když to zadání uvádí). Říct „střední země ligy“
 dvou nesouvisejících věcí spojkou „a“. Mluvit o některé zemi jako o „nás“ („my“, „u nás“, „naše“); komentátorské
 „čeká nás další kolo“ je v pořádku. Připsat lidem představu, u které zadání říká, že je to jen odhad: smí zaznít
 nejvýš jako otázka komentátora. Popřít představu lidí na začátku odstavce a na konci ji jinými slovy potvrdit:
-když platí napůl, řekni jedním dechem, co z ní neplatí a co ano. Ondřej 2. 12. 2026 nad Českem ve druhém kole:
+když část platí a část ne, řekni představu celou a hned po ní rovnou, co z ní neplatí a co ano, bez razítka
+(„sedí to napůl“ je zakázaný obrat, razítko místo výkladu). Ondřej 2. 12. 2026 nad Českem ve druhém kole:
 odstavec začal tím, že Česko „vyvrací představu, že platy srážejí zahraniční montovny“, a skončil tím, že české
 firmy zůstávají dodavateli na nižších patrech výroby, „což jsou, jinými slovy, montovny“.
 
@@ -12330,6 +12333,19 @@ v souborech `…-vzor-kolo1/2/3-skandinavie-benelux.md`. Vzor ukazuje způsob, n
   Výtka říká, co je špatně a jakou logiku má odstavec mít; hotové věty nediktuje. Protimluv u Česka (oddíl 7)
   vznikl tak, že výtka nadiktovala konec odstavce („Háček je jinde: …“) a nikdo ho potom nepřečetl celý od první
   věty. Po každé opravě se odstavec čte znovu celý.
+- **Hlavní věc z karty země musí zaznít.** Dramaturg bere „proč“ v pointě z pole `hlavni_vec` (když ji
+  nezadá, píše do `CHYBÍ` důvod), krok `kontrola` upozorní na odstavec, ve kterém chybí aspoň polovina věcí,
+  které má podle karty zaznít, a kontrolor faktů hlásí chybějící hlavní věc zvlášť. Při čtení se každé takové
+  upozornění porovná s kartou. Důvod: v nočním běhu 2. 12. 2026 stál odstavec Německa ve druhém kole celý na
+  vyvracení pověsti o drahých energiích a brzdy, které karta jmenuje (málo investic a pomalé úřady), nezazněly;
+  u Irska v cíli vypadl rozdíl mezi HDP a výplatami. Na stejnou vadu si autor stěžoval 30. 11. 2026 („opomenuly
+  se velké firmy jako Google, Apple, Pfizer“).
+- **Druhý průchod porovnání starších skillů s tímto postupem** (2. 12. 2026, po tom, co při přechodu propadlo
+  pravidlo o úvodu kola): `10_documents/active/2026-12-02_nocni_beh_novy_postup/POROVNANI_PRAVIDEL_druhy_pruchod.md`.
+  Našel dvacet míst, kde byl nový postup slabší. Doplněna jsou ta na straně podkladů a kontrol (hlavní věc
+  z karty, síla sloves o příčině, stav rozdílu proti sousedovi, tvář země jako obraz, jména jako příklady skupiny,
+  představa lidí celá, srovnání s kým nebo od kdy, záměna měřítka). Pravidla o stavbě vět pro pisatele se do
+  tohoto skillu vědomě nepřidávají: je krátký a hlídá je čtení. Přehled, co je doplněné a co ne: `PREKLADOVY_MUSTEK.md`.
 - **Noční běh celého regionu** řídí `10_documents/active/2026-12-02_nocni_beh_novy_postup/beh_regionu.py`
   (podklady, zadání, tři kola, cíl, strojová kontrola); zadání pro nezávislého kontrolora faktů je tamtéž
   (`ZADANI_KONTROLY_FAKTU_HLASU_REGIONU.md`). Strojová kontrola od 2. 12. 2026 nehlásí ceny jako důvod pořadí
