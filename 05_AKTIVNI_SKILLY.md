@@ -11190,7 +11190,9 @@ bych to a kdyby se takto tvořily všechny regiony, tak jsem spokojený“) a po
 V noci na 2. 12. 2026 jím prošly Balkán, Střední Evropa, Jižní Evropa, Západní Evropa a cíl Skandinávie a Beneluxu.
 Střední Evropu Ondřej 2. 12. 2026 přečetl („fakt veliký pokrok. Je to mnohem pochopitelnější, srozumitelnější“) se
 dvěma výtkami, které jsou zapracované níže: úvod kola je jedna věta bez prozrazování (oddíl 5) a představa, ze
-které část platí a část ne, se říká celá a rovnou (oddíl 7). Ostatní regiony čekají na jeho čtení. Starší kroky (faktická verze,
+které část platí a část ne, se říká celá a rovnou (oddíl 7). Balkán, Pobaltí, Západní Evropu a Skandinávii
+s Beneluxem přijal; Jižní Evropu přečetl 3. 12. 2026 se třemi výtkami k větám, kterým chyběla část nebo měly
+špatnou spojku (oddíly 4, 5 a 10). Starší kroky (faktická verze,
 čtivá verze, divácký filtr) se tímto skillem nemění; pro hlas se obcházejí.
 
 **Co se proti verzi 0.2 změnilo** (po Ondřejově revizi třetího kola a po rozboru celého řetězu modelem Gemini 4
@@ -11228,8 +11230,12 @@ závod evropských zemí o čisté výplaty.
 
 ### 4. Tři pravidla výkladu
 
-- **Řekni, co převážilo.** Když stojí dvě síly proti sobě, divák nesmí počítat sám: „Tahle úspora vysokou daň
-  přebije.“
+- **Řekni, co převážilo nad čím.** Když stojí dvě síly proti sobě, divák nesmí počítat sám, a obě strany i výsledek
+  zazní v jedné větě: „Tahle úspora vysokou daň přebije.“ Holé „převážila brzda“ je štítek ze zadání, ne věta:
+  divák neslyší, co brzda brzdila. Výsledek se řekne tak, jak dopadl: když produktivita přesto rostla, brzda ji
+  nezastavila, jen nedovolila dohánět. Ondřej 3. 12. 2026 nad Portugalskem („…zbývající továrny vyrábějí víc
+  s méně lidmi, jenže převážila brzda“): „Má to znít, že továrny vyrábějí sice více s méně lidmi, jenomže tento
+  růst produktivity převážila brzda… tohle lidi neříkají… Chybí tam část věty, zkrátka.“
 - **Dvě kapsy do jedné věty.** Když mluvíš o dvou různých měřítkách (daň z výplaty a všechny daně; co odejde
   z výplaty a co dostane stát), postav je proti sobě v jedné větě: „Co si stát nevezme z práce, to dožene daněmi
   z nákupů.“
@@ -11243,7 +11249,12 @@ závod evropských zemí o čisté výplaty.
 - **Jméno s rolí:** „elektronický gigant Nokia“, „firma Maersk, zaměřující se na lodní dopravu“.
 - **Plná mluvená věta.** Ani telegram („Z druhého místa dojíždí čtvrtá Belgie“), ani vata: každá věta posune příběh
   o krok a nic se neříká dvakrát. **Žádné pomlčky ani středníky:** ve dvaceti odstavcích, které autor přepsal, není
-  ani jedna; věty se spojují spojkami („a tak“, „jenže“, „což“).
+  ani jedna; věty se spojují spojkami („a tak“, „jenže“, „což“). **Spojka musí sedět na to, jak spolu věty
+  souvisí,** jinak obrátí smysl: polehčující okolnost se uvádí „ale“, ne „přitom“, které zní jako překvapení.
+  Ondřej 3. 12. 2026 nad Itálií („…zatímco italská klesla. Z vysoké základny se přitom roste hůř a Itálie zůstává
+  nad průměrnou evropskou zemí“): „tohleto absolutně nedává smysl a je to protimluv… stačí jenom změnit slovíčko
+  ‚přitom‘ za ‚ale‘.“ **Slova z polí zadání nejsou věty pro hlas** („převážila brzda“, „dvě síly“, „kapsy“,
+  „hodnota práce“): pisatel řekne celou myšlenku vlastní větou, aby ji pochopil i ten, kdo zadání nevidí.
 - **Jen obraty, které Čech opravdu říká** („ztrácí dech“, ne „ztrácí tah“). Žádný obrat ze vzoru neopisuj doslova
   a žádný neopakuj v regionu dvakrát.
 - **Velikost slovem** („hlavním tahounem“, „dramaticky více“), ne zlomkem. Číslo jen to, které zadání povoluje.
@@ -11258,8 +11269,13 @@ závod evropských zemí o čisté výplaty.
   „světová a potom i vlastní krize“. Krok `kontrola` upozorní na krizi nebo zákon v odstavci, kde nezazní žádný rok.
 - **Co jde proti intuici, se vysvětlí v hlase.** Když ubylo pracovních míst a výkon na pracujícího přitom nespadl,
   řekne se proč: hodnota se dělila mezi méně lidí, ne že se pracovalo lépe (Ondřej nad Slovinskem: „Je tam úplně
-  vysvětleno, proč odchod zaměstnanců… Chorvatsku pomohl, protože to je hodně protiintuiční“). Co hlas potřebuje,
-  aby dával smysl, nesmí zůstat jen v řádku DO OBRAZU.
+  vysvětleno, proč odchod zaměstnanců… Chorvatsku pomohl, protože to je hodně protiintuiční“). Totéž obráceně:
+  když míst přibylo a produktivita na pracujícího nerostla, řekne se, že nová místa vznikla hlavně v práci, kde
+  jeden člověk vytvoří málo, a hodnota se dělila mezi víc lidí, takže na jednoho nepřibylo nic, a právě z toho, co
+  vytvoří jeden člověk, se platí výplata. Ondřej 3. 12. 2026 nad Španělskem („lidé… přicházeli rychleji, než
+  rostla hodnota práce, takže výplaty neměly z čeho růst“) vyčetl, že mzdy rostly rychleji než produktivita, a ptal
+  se, proč je to problém: „není podle mě dobře vysvětlená ta pointa… aby to pochopil každý“. Abstraktní pojem místo
+  děje si posluchač vyloží po svém. Co hlas potřebuje, aby dával smysl, nesmí zůstat jen v řádku DO OBRAZU.
 - **Role z úvodu epizody se v kolech říká v přítomném čase**, jako vlastnost země v závodě: „Řecko, které patří
   spíše k outsiderům závodu“, ne „které jsme na začátku řadili na opačný konec tabulky“ (Ondřej 2. 12. 2026: „ta
   predikce se tam řekne v současném čase a nebude se odvolávat na část videa, která vlastně ani neexistuje“).
@@ -11284,8 +11300,10 @@ závod evropských zemí o čisté výplaty.
   zazní u první země, které se to týká. Ondřej 2. 12. 2026 po Střední Evropě: „stačí fakt jenom jedna věta, že
   státy vstupují do dalšího kola… dost často se tam zbytečně spoilovalo“.
 - **Raději vynech, než zhušťuj.** Když se zadání nevejde do odstavce tak, aby ho divák stihl pochopit na jeden
-  poslech, vynech to nejméně důležité a napiš to do POCHYBNOSTÍ. Zadání odstavce proto nese nejvýš jednu věc navíc
-  (srovnání, představu lidí, nebo detail).
+  poslech, vynech to nejméně důležité a napiš to do POCHYBNOSTÍ. Vynechává se **celá věc, ne kus věty:** každé
+  sloveso si nechá, co potřebuje (co nad čím převážilo, komu se přidává, s kým se srovnává); „nemají z čeho
+  přidávat“ bez toho, co a komu, je horší než o pět slov delší odstavec. Zadání odstavce proto nese nejvýš jednu
+  věc navíc (srovnání, představu lidí, nebo detail).
 
 ### 6. Podle druhu kola
 
@@ -11447,6 +11465,15 @@ v souborech `…-vzor-kolo1/2/3-skandinavie-benelux.md`. Vzor ukazuje způsob, n
   z karty, síla sloves o příčině, stav rozdílu proti sousedovi, tvář země jako obraz, jména jako příklady skupiny,
   představa lidí celá, srovnání s kým nebo od kdy, záměna měřítka). Pravidla o stavbě vět pro pisatele se do
   tohoto skillu vědomě nepřidávají: je krátký a hlídá je čtení. Přehled, co je doplněné a co ne: `PREKLADOVY_MUSTEK.md`.
+- **Useknuté věty a štítky ze zadání** (Ondřej 3. 12. 2026 nad Jižní Evropou: „Občas se to opakuje, že ty věty
+  jsou vysloveny tak, že to vyzní jinak, než bychom chtěli. Chybí tam část věty, zkrátka.“). Příčiny v řetězu:
+  pole `LOGIKA` v zadání odstavce nabízelo hotový štítek („dvě síly proti sobě, převážila …“) a pisatel ho opsal
+  do hlasu („jenže převážila brzda“); strop délky sváděl ke krácení vět místo vynechání celé věci; a čtení
+  koordinátora, které podle předchozí odrážky stavbu vět hlídá, se ptalo na obsah, ne na to, jestli věta řekne
+  celou myšlenku. Od 3. 12. 2026 pole `LOGIKA` říká, co táhlo, co brzdilo a co z toho vyšlo (bez slova
+  „převážila“), zadání pisatele říká, že slova z polí zadání nejsou věty pro hlas, krok `kontrola` upozorní na
+  štítky ze zadání v hlase a **čtení se u každé věty ptá: pochopí ji divák, který slyší jen ji, tak, jak má?
+  Chybí jí část (co nad čím, komu, s kým), nebo spojka obrací smysl?**
 - **Noční běh celého regionu** řídí `10_documents/active/2026-12-02_nocni_beh_novy_postup/beh_regionu.py`
   (podklady, zadání, tři kola, cíl, strojová kontrola); zadání pro nezávislého kontrolora faktů je tamtéž
   (`ZADANI_KONTROLY_FAKTU_HLASU_REGIONU.md`). Strojová kontrola od 2. 12. 2026 nehlásí ceny jako důvod pořadí
