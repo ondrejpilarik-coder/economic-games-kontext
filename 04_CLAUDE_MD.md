@@ -99,7 +99,7 @@ cestou do hlasu. Co se tím mění:
   - **závěr regionu zasadí do průběžné tabule každou zemi regionu** (Ondřej nad Skandinávií a Beneluxem);
   - nevyřízená pochybnost pisatele zastaví krok `kontrola`.
 
-  Pobaltí, Západní Evropa, velké finále a Skandinávie a Benelux (kola z Ondřejova ručního přepisu, nový závěr) jsou schválené. Spolu s opraveným Balkánem šly do nočního střihu. Na Ondřejovo čtení čeká Jižní Evropa. Stav: `PREKLADOVY_MUSTEK.md`.
+  Pobaltí, Západní Evropa, velké finále a Skandinávie a Benelux (kola z Ondřejova ručního přepisu, nový závěr) jsou schválené. Spolu s opraveným Balkánem šly do nočního střihu. **Jižní Evropu Ondřej přečetl 3. 12. 2026 večer** („jinak to je asi dobré“) se třemi výtkami k větám, které vyzní jinak, než mají („Chybí tam část věty, zkrátka“): Portugalsko „jenže převážila brzda“, Španělsko „rychleji, než rostla hodnota práce“ (vyčetl z toho, že mzdy rostly rychleji než produktivita), Itálie „přitom“ místo „ale“. Opraveno; příčiny jsou zapsané ve skillu hlasu 0.3 (oddíly 4, 5 a 10) a v `novy_postup.py` (pole `LOGIKA` bez hotového štítku „převážila“, spojka musí sedět na vztah vět, vynechává se celá věc, ne kus věty, čtení se ptá, jestli věta řekne celou myšlenku). Čisté texty všech regionů a finále k editu a současný úvod: `10_documents/active/2026-12-03_texty_k_editu/`. Stav: `PREKLADOVY_MUSTEK.md`.
 - **Střední Evropu novým postupem Ondřej přečetl (2. 12. 2026: „je to fakt veliký pokrok. Je to mnohem
   pochopitelnější, srozumitelnější“), se dvěma výtkami; obě jsou zapracované ve skillu hlasu 0.3, v nástroji
   a v textech všech regionů kromě přijatého Pobaltí.** (1) **Úvod kola i cíle je mimo první region epizody jedna
