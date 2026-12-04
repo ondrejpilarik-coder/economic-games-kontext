@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 04. 12. 2026 13:26 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `e1ac3356`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 04. 12. 2026 14:23 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `24727318`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -415,6 +415,18 @@ Poslední scénář (soubor 01) je faktická verze. Jediným zdrojem čísel, d�
 # CLAUDE.md – pravidla projektu
 
 # Ekonomické hry antigravity
+
+## LOGA SÉRIE: AKTUÁLNÍ LOGA JSOU V `loga/aktualni/` — Ondřej 4. 12. 2026
+
+Když Ondřej chce „aktuální loga“ (náhled, střih, kanál), ber je jen odtud. Které logo kam a jak ho použít:
+`loga/README.md`; rozměry a barvy: `loga/aktualni/loga.json`; v Remotionu modul
+`ekonomicke-hry-remotion/src/loga/aktualniLoga.ts` (načte PNG přímo z `loga/aktualni/`, nic se nekopíruje do `public/`).
+- `the_economic_games_logo.png` celá série (tři medaile a nápis), `the_economic_games_znacka.png` jen tři medaile,
+  `european_…`, `american_…` a `global_economic_games_logo.png` loga lig. PNG s průhledným pozadím a tmavým nápisem
+  (patří na světlou plochu; verze pro tmavé pozadí zatím není).
+- Starší loga (žluté hvězdy se šipkou z 5. 11. 2026 i jejich kopie v nástroji náhledů `vzory/`, podklady ze 4. 11.,
+  `public/brand/eeg_logo_hq.png`) jsou nahrazená a pro novou práci se nepoužívají. Nová verze loga: dosavadní jdou
+  do `loga/archiv/<datum>/`, postup v `loga/README.md`.
 
 ## KARTU INDIKÁTORU VEDE GEMINI 4 NEON, CLAUDE JEN PŘEDÁVÁ — Ondřej 2. 12. 2026 (platí, dokud to nezmění)
 

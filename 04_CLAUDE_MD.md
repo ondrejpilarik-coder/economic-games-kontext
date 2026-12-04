@@ -2,6 +2,18 @@
 
 # Ekonomické hry antigravity
 
+## LOGA SÉRIE: AKTUÁLNÍ LOGA JSOU V `loga/aktualni/` — Ondřej 4. 12. 2026
+
+Když Ondřej chce „aktuální loga“ (náhled, střih, kanál), ber je jen odtud. Které logo kam a jak ho použít:
+`loga/README.md`; rozměry a barvy: `loga/aktualni/loga.json`; v Remotionu modul
+`ekonomicke-hry-remotion/src/loga/aktualniLoga.ts` (načte PNG přímo z `loga/aktualni/`, nic se nekopíruje do `public/`).
+- `the_economic_games_logo.png` celá série (tři medaile a nápis), `the_economic_games_znacka.png` jen tři medaile,
+  `european_…`, `american_…` a `global_economic_games_logo.png` loga lig. PNG s průhledným pozadím a tmavým nápisem
+  (patří na světlou plochu; verze pro tmavé pozadí zatím není).
+- Starší loga (žluté hvězdy se šipkou z 5. 11. 2026 i jejich kopie v nástroji náhledů `vzory/`, podklady ze 4. 11.,
+  `public/brand/eeg_logo_hq.png`) jsou nahrazená a pro novou práci se nepoužívají. Nová verze loga: dosavadní jdou
+  do `loga/archiv/<datum>/`, postup v `loga/README.md`.
+
 ## KARTU INDIKÁTORU VEDE GEMINI 4 NEON, CLAUDE JEN PŘEDÁVÁ — Ondřej 2. 12. 2026 (platí, dokud to nezmění)
 
 Ondřej: „jakmile se spustí skill pro tvorbu karty indikátorů, tak to bude dělat Gemini 4 Neon a rychle… Nebude se tam
