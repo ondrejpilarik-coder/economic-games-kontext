@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 04. 12. 2026 18:40 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `c607ab13`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 04. 12. 2026 19:06 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `c607ab13`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -427,6 +427,21 @@ Když Ondřej chce „aktuální loga“ (náhled, střih, kanál), ber je jen o
 - Starší loga (žluté hvězdy se šipkou z 5. 11. 2026 i jejich kopie v nástroji náhledů `vzory/`, podklady ze 4. 11.,
   `public/brand/eeg_logo_hq.png`) jsou nahrazená a pro novou práci se nepoužívají. Nová verze loga: dosavadní jdou
   do `loga/archiv/<datum>/`, postup v `loga/README.md`.
+
+## DABING EPIZODY DO DALŠÍHO JAZYKA: SKILL `dabing` A NÁSTROJ `scripts/dabing.py` — Ondřej 4. 12. 2026
+
+Ondřej: „abych já napsal, že teď chci udělat dabing pro Rumunsko, a udělá se. Hned modely budou vědět, co dělat.“
+Na takovou větu (i jen se zemí) se řídí skill `.claude/skills/dabing/SKILL.md`; lidský návod `dabing/README.md`.
+- Vzniká zvuková stopa celé epizody pro YouTube. Obraz se nemění. Klon hlasu mluví větu po větě v časech
+  anglického hlasu, pod ním je stejná hudba a efekty a stopa je přesně stejně dlouhá jako video.
+- Dva příkazy: `py -X utf8 scripts/dabing.py zacni --jazyk ro`, mezi nimi nezávislá kontrola překladu subagenty
+  Claude Opus, pak `… dokonci --jazyk ro`.
+  - `zacni`: překlad Gemini 4 Neon a strojová kontrola.
+  - `dokonci`: hlas, posazení vět, zkrácení vět, které se nevejdou, stopa a ukázka do telefonu.
+- Stopa se renderuje v režimu jen zvuk (`REMOTION_JEN_ZVUK=1`, `REMOTION_HLAS=<jazyk>` v částech střihu). Celá
+  epizoda za asi 40 minut místo 7½ hodiny a zvuk bit po bitu stejný jako z plného renderu.
+- Stopa a nahrané anglické video musí být ze stejné verze střihu. Stopa se nepouští při běžícím renderu.
+- Popis epizody `dabing/epizody/<epizoda>.json`, jazyky `dabing/jazyky.json`, slovníčky `dabing/glosare/`.
 
 ## KARTU INDIKÁTORU VEDE GEMINI 4 NEON, CLAUDE JEN PŘEDÁVÁ — Ondřej 2. 12. 2026 (platí, dokud to nezmění)
 
