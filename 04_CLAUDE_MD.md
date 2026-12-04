@@ -26,7 +26,9 @@ Na takovou větu (i jen se zemí) se řídí skill `.claude/skills/dabing/SKILL.
   - `dokonci`: hlas, posazení vět, zkrácení vět, které se nevejdou, stopa a ukázka do telefonu.
 - Stopa se renderuje v režimu jen zvuk (`REMOTION_JEN_ZVUK=1`, `REMOTION_HLAS=<jazyk>` v částech střihu). Celá
   epizoda za asi 40 minut místo 7½ hodiny a zvuk bit po bitu stejný jako z plného renderu.
-- Stopa a nahrané anglické video musí být ze stejné verze střihu. Stopa se nepouští při běžícím renderu.
+- Stopa a nahrané anglické video musí být ze stejné verze střihu. Stopa přebírá časovou osu videa (mezery na
+  spojích dílů, v 1. epizodě 25 spojů, 1,41 s) a nepouští se při běžícím renderu.
+- Česká stopa celé první epizody hotová 4. 12. 2026 (`D:/EkonomickeHry/epizoda_1_mzdy/dabing/cs/`).
 - Popis epizody `dabing/epizody/<epizoda>.json`, jazyky `dabing/jazyky.json`, slovníčky `dabing/glosare/`.
 
 ## KARTU INDIKÁTORU VEDE GEMINI 4 NEON, CLAUDE JEN PŘEDÁVÁ — Ondřej 2. 12. 2026 (platí, dokud to nezmění)
