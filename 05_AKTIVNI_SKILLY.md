@@ -9970,7 +9970,7 @@ s úpravou sladěné.*
 `10_documents/active/2026-11-30_brana_podstatnosti/`). Ondřej: faktická verze „zapomíná tam dávat dost podstatné
 věci… ty nejdůležitější příčiny tam občas chybí a jsou tam nepodstatné věci“. Odstavec proto nejdřív říká, čím země
 v daném kroku žila (hlavní věc, kterou určila karta), a rozdíl proti zemi před sebou dostává váhu podle karty: naplno,
-půlvětou, nebo jen místo. Skutečná příčina má přednost před představou lidí. Známé firmy zaznívají jako příklady
+nebo půlvětou (stupeň „jen místo“ Ondřej 5. 12. 2026 zrušil: rozdíl zazní u každé země). Skutečná příčina má přednost před představou lidí. Známé firmy zaznívají jako příklady
 skupiny. Hlavní věc se neopravuje škrtem. Faktickou verzi, čtivou verzi i divácký filtr dělá Gemini 4 Carbon přes
 Antigravity; karty zemí píše Claude Opus 5.5 a kontrolu podstatnosti dělá Claude Fable 5.2 (Ondřej 30. 11. 2026).*
 
@@ -10033,7 +10033,7 @@ Soudcem srozumitelnosti je Ondřej nad krátkou ukázkou. Model ji nepotvrdí, p
      která zazní jako příklady (`names`, `names_role`), a jeden údaj o velikosti (`scale_fact`); k tomu skutečnou
      příčinu z karty (`floor_3_driver`: kdo co udělal a kdy) se slovesy, která karta dovoluje (`allowed_verbs`);
    - rozdíl proti zemi před sebou (`rounds[].neighbor`): v čem je, jestli je doložený, nebo otevřený, jestli je odstup
-     těsný, co by divák čekal naopak, a jakou váhu má v hlase dostat (`voice_weight`: naplno, půlvětou, jen místo);
+     těsný, co by divák čekal naopak, a jakou váhu má v hlase dostat (`voice_weight`: naplno, půlvětou; jen místo od 5. 12. 2026 neplatí);
    - tah do hlasu, představu lidí pro toto kolo a tvář země, pokud je karta má;
    - pro cíl dvě částky do hlasu (kolik přijde na účet a co si za to země koupí), hlavní díl rozkladu proti sousedovi
      a jeho dopad slovem (`finale.verdict_basis`, `finale.neighbor`), to, co z rozdílu proti třem faktorům smí do
@@ -10754,9 +10754,14 @@ nástroj pozná, že věc v hlase zazněla), představy lidí do `public_beliefs
 
 **Rozdíl proti zemi před sebou** zazní vždy, kontrola ale určí, kolik místa dostane (`neighbor.voice_weight`):
 naplno, když je odstup jasný a příčina doložená a věcná, když by divák čekal pořadí naopak, nebo když jde o předjetí;
-půlvětou, když je odstup těsný nebo je příčina doložená jen zčásti; jen místo, když je jediný známý rozdíl
-v přepočtu. Odstavec tak nejdřív řekne, čím země žila, a dílčí důvod, proč je o místo za sousedem, ho nevytlačí
-(Ondřej 30. 11. 2026: rozdíl má zůstat, „vysvětlit to půl větou by asi stačilo“).
+půlvětou, když je odstup těsný nebo je příčina doložená jen zčásti či otevřená. Odstavec tak nejdřív řekne, čím
+země žila, a dílčí důvod, proč je o místo za sousedem, ho nevytlačí (Ondřej 30. 11. 2026: rozdíl má zůstat,
+„vysvětlit to půl větou by asi stačilo“). **Stupeň „jen místo“** (když je jediný známý rozdíl v přepočtu, řeklo se
+jen místo) přidal 30. 11. Claude nad rámec Ondřejových slov a 5. 12. 2026 se zrušil: Finsko za Dánskem podle něj
+v kratším hlase dostalo „vůbec nezdůvodňovat“ a Ondřej: „u toho Finska je poslední, ale já jsem z toho nepochopil,
+proč je poslední… Ve sportu tam to vždycky je jasný důvod“. Věta karty do hlasu (`neighbor.line_for_voice`) proto
+vždy říká, čím se země od souseda liší, i u otevřené příčiny (doložený rozdíl bez slova „protože“) a i u odstupu
+o fous; holé místo („skoro nastejno, jen těsně za ním“) kontrola karty hlásí jako nález.
 
 Další pravidla:
 
@@ -10831,7 +10836,7 @@ description: Prepisuje faktickou verzi scenare regionu i uvod epizody pro serii 
 ---
 ## SKILL: Ekonomické hry – Čtivá verze pro voiceover (v3.12)
 
-> **Změna proti 3.11 (30. 11. 2026, zapsal Claude Code podle Ondřejových rozhodnutí z 30. 11. a podle zadání od Gemini 4 Carbon; stejné změny má skill faktické verze):** (1) skill běží i přes Antigravity bez řádků `[VIZUÁL]`: vstupem jsou odstavce hlasu s klíči a poznámkami a výstup má tytéž klíče (oddíl 0A); (2) hlavní věc odstavce, její jména a údaj o velikosti z poznámky `podklad` se nesmějí ztratit ani zmenšit (oddíly 0 a 7); (3) rozdíl proti zemi před sebou má váhu z poznámky `podklad`: naplno, půlvětou, nebo jen místo (oddíl 5 bod 3); (4) žádné mechanické zlomky u malých oborů (oddíl 3); (5) co zaznělo v kolech, se v cíli nevypráví znovu (oddíl 6 bod 3); (6) úvod každého kola je v regionech 2–6 jedna krátká nástupní věta a připomínající věta o výkonu v nich už není (oddíl 5 bod 1); (7) od noci 30. 11. 2026 čtivá verze krátí faktickou verzi na cílovou délku ze zadání podle pevného pořadí škrtů a vypisuje, co odešlo (oddíl 7; Ondřej: faktická verze smí být plná, „zkracování by mohlo přijít až ve čtivé verzi“; region s pěti zeměmi má vyjít asi na 12 minut); (8) 1. 12. 2026: první krátká verze byla podle Ondřeje chladná a bez soudu, limit se proto povolil asi na 15 až 16 minut pro pět zemí a přibyl oddíl 2C: odstavec jako malý příběh, barva před výčtem, emoce slovesem a soud o hře z pole `soud` v poznámce `podklad`. Jinak je text stejný jako 3.11.
+> **Změna proti 3.11 (30. 11. 2026, zapsal Claude Code podle Ondřejových rozhodnutí z 30. 11. a podle zadání od Gemini 4 Carbon; stejné změny má skill faktické verze):** (1) skill běží i přes Antigravity bez řádků `[VIZUÁL]`: vstupem jsou odstavce hlasu s klíči a poznámkami a výstup má tytéž klíče (oddíl 0A); (2) hlavní věc odstavce, její jména a údaj o velikosti z poznámky `podklad` se nesmějí ztratit ani zmenšit (oddíly 0 a 7); (3) rozdíl proti zemi před sebou má váhu z poznámky `podklad`: naplno, nebo půlvětou (jen místo od 5. 12. 2026 neplatí; oddíl 5 bod 3); (4) žádné mechanické zlomky u malých oborů (oddíl 3); (5) co zaznělo v kolech, se v cíli nevypráví znovu (oddíl 6 bod 3); (6) úvod každého kola je v regionech 2–6 jedna krátká nástupní věta a připomínající věta o výkonu v nich už není (oddíl 5 bod 1); (7) od noci 30. 11. 2026 čtivá verze krátí faktickou verzi na cílovou délku ze zadání podle pevného pořadí škrtů a vypisuje, co odešlo (oddíl 7; Ondřej: faktická verze smí být plná, „zkracování by mohlo přijít až ve čtivé verzi“; region s pěti zeměmi má vyjít asi na 12 minut); (8) 1. 12. 2026: první krátká verze byla podle Ondřeje chladná a bez soudu, limit se proto povolil asi na 15 až 16 minut pro pět zemí a přibyl oddíl 2C: odstavec jako malý příběh, barva před výčtem, emoce slovesem a soud o hře z pole `soud` v poznámce `podklad`. Jinak je text stejný jako 3.11.
 >
 > **Změna proti 3.10 (27. 11. 2026 večer, zapsal Claude Code podle Ondřejových rozhodnutí z 27. 11. odpoledne a kontroly Gemini 4 Carbon; stejné změny má skill faktické verze):** (1) v cíli zazní u země zase dvě částky: kolik přijde na účet a co si za to člověk koupí (oddíl 3, oddíl 6 bod 3, vlajka 9, kontrolní seznam bod 9); (2) kdo se posunul v průběžném pořadí, říká jen shrnutí na konci kola, a to to říct musí (oddíl 5 body 2 a 4); (3) závěr regionu popisuje cílovou tabuli sportovně a bez důvodů; souboj přes hranice regionů s vysvětlením je jen ten, který má faktická verze (oddíl 6 bod 4); (4) poznámky pod odstavci faktické verze: pole `dráha` je opora pro závodní oblouk, pole `liga` říká, kdo je v kole první nebo poslední z celé ligy (oddíly 2A, 2B, 3 a 6); (5) kontrast s rolí z úvodu epizody nejvýš jednou za region (oddíl 2A); (6) měřítko se do odstavců zemí nevrací (oddíl 3); (7) příklady závodních oblouků odpovídají datům z 27. 11. 2026, oblouk se opírá o faktickou verzi a kvůli počtu se nevymýšlí; sportovní emoce nad tratí je výslovně dovolená (oddíl 2); (8) drahota života proti tomu, co země vyrábí, smí být důvodem pořadí, když ji tak má faktická verze (oddíl 3); (9) skener má dvanáct vlajek i v počtech a zkrácené úvazky už nejsou příklad ve vlajce 1. Jinak je text stejný jako 3.10.
 >
@@ -11004,7 +11009,7 @@ Ondřej nad první krátkou verzí Západní Evropy: *„je to strašně chladn�
 3. **Rozdíly mezi sousedy (u každé země; váha podle poznámky `podklad`, změněno 30. 11. 2026):** U každé země, která není v kole první, zazní, čím se liší od země před sebou; **nevynechávej to.** Srovnání stojí u nižší země, která jede až po vyšší, takže pořadí neprozradí. Kolik místa rozdíl dostane, říká pole `soused` v poznámce `podklad`:
    * **naplno:** jedna až dvě věty, čím se země liší a co za tím stálo; nezkracuj;
    * **půlvětou:** jedna věc, ve které se ty dvě země liší, vpletená do příběhu země (*„s Francií skoro nastejno, jen Francouz pracoval kratší týden“*). Nerozšiřuj ji na samostatný výklad a nepřidávej zlomky;
-   * **jen místo:** řekni jen, kde země stojí (*„těsně za Francií“*); důvod nehledej a nepiš `STOP`.
+   * **jen místo** (do 5. 12. 2026: řeklo se jen, kde země stojí): **neplatí**; kde ji poznámka ještě má, ber ji jako půlvětou s tím, čím se země liší. Ondřej 5. 12. 2026: *„Ve sportu tam to vždycky je jasný důvod… Vždyť jsme tu říkali, že to je extrémně důležité.“*
    Půlvěty nestav u tří zemí po sobě stejně: jednou vedlejší věta, jednou protiklad, jednou navázání na zemi, která právě dojela. Když faktická verze u dvojice s váhou naplno důvod nemá, nedoplňuj ho a napiš `STOP – VRÁTIT CLAUDOVI`.
 4. **Konec kol (shrnutí kola):** Shrnutí na konci kola říká průběžné pořadí regionu a od 2. kola i to, co se proti minulému kolu změnilo: kdo koho předjel, kdo se propadl, kdo se na koho dotáhl (*„Polsko přeskočilo Slovensko i Maďarsko na třetí místo, … Maďarsko padá na páté“*). **Posuny neškrtej a nezplošťuj na holý výčet míst**; je to nejsportovnější místo kola. Ber je jen z faktické verze (hlas shrnutí a jeho `[VIZUÁL]`), žádný posun nedomýšlej. Když se pořadí nezměnilo, řekni to a zmiň tu změnu odstupu, kterou faktická verze uvádí. **Průběžné místo a posuny patří jen sem,** ne do odstavců zemí. Pointu vzorce zachovej jen tehdy, když ji faktická verze má. Na konci **3. kola** vždy vyjmenuj kompletní průběžné pořadí regionu po třech hlavních faktorech.
 
@@ -11106,7 +11111,7 @@ description: Treti krok scenare regionu serie Ekonomicke hry po fakticke a ctive
   `<!-- k2_ie -->`, `<!-- cil_zaver -->`). Pod odstavcem země jsou dvě poznámky, které jsou jen pro tebe a do
   odpovědi je neopisuješ:
   * `<!-- otázka: … | odpověď: … | proti komu: … -->`: na co odstavec odpovídá;
-  * `<!-- podklad: hlavní věc: … | druhá věc: … | jména: … | velikost: … | soused: naplno / půlvětou / jen místo | představa lidí: … -->`:
+  * `<!-- podklad: hlavní věc: … | druhá věc: … | jména: … | velikost: … | soused: naplno / půlvětou (jen místo od 5. 12. 2026 neplatí) | představa lidí: … -->`:
     co si má divák z odstavce odnést a kolik místa má dostat rozdíl proti zemi před ní.
   Na konci je oddíl `## NEŘÍKEJ`. Řádky pro obraz ve vstupu nejsou a nepíšeš je.
 * **Výstup, přesně v tomto pořadí:**
@@ -11192,7 +11197,9 @@ Střední Evropu Ondřej 2. 12. 2026 přečetl („fakt veliký pokrok. Je to mn
 dvěma výtkami, které jsou zapracované níže: úvod kola je jedna věta bez prozrazování (oddíl 5) a představa, ze
 které část platí a část ne, se říká celá a rovnou (oddíl 7). Balkán, Pobaltí, Západní Evropu a Skandinávii
 s Beneluxem přijal; Jižní Evropu přečetl 3. 12. 2026 se třemi výtkami k větám, kterým chyběla část nebo měly
-špatnou spojku (oddíly 4, 5 a 10). Starší kroky (faktická verze,
+špatnou spojku (oddíly 4, 5 a 10). 5. 12. 2026 nad kratším hlasem Skandinávie a Beneluxu Ondřej rozhodl, že
+rozdíl proti zemi před sebou zazní u každé země a nevynechává se („Ve sportu tam to vždycky je jasný důvod…
+Vždyť jsme tu říkali, že to je extrémně důležité“); oddíly 3, 5 a 10. Starší kroky (faktická verze,
 čtivá verze, divácký filtr) se tímto skillem nemění; pro hlas se obcházejí.
 
 **Co se proti verzi 0.2 změnilo** (po Ondřejově revizi třetího kola a po rozboru celého řetězu modelem Gemini 4
@@ -11225,7 +11232,11 @@ závod evropských zemí o čisté výplaty.
 2. **Pointa.** Hned potom věta, která říká, jak to dopadlo a proč. U paradoxu rovnou paradox („Pověst země, kde
    daně spolknou skoro celou výplatu, klame“; „Z výplaty tu lidem odejde víc, samotný stát si ale bere méně“).
 3. **Mechanismus.** Nejvýš dvě věty, na lidech a penězích, příčina a následek spojené („a tak“, „proto“, „což“).
-4. **Srovnání.** Jen to, které zadání přiděluje. Zemi, která v kole teprve přijde, nejmenuj.
+4. **Proti zemi před ní.** Vždy: proč je země v kole za tou, která je těsně před ní, čím se od ní liší (řádek
+   zadání `PROTI ZEMI PŘED NÍ`); u první země v kole čím vede a jak těsně. I při malém odstupu: „o fous“ a ta
+   jedna věc. Divák z toho má poznat, jestli země zajela dobře, nebo špatně; výčet oborů, které má každá země,
+   ani to, proč je země nad průměrnou evropskou zemí, mu to neřekne. Jiné srovnání jen to, které zadání přiděluje.
+   Zemi, která v kole teprve přijde, nejmenuj.
 5. **Uzávěr.** Soud ze zadání a co za to lidé mají, lehce a sportovně.
 
 ### 4. Tři pravidla výkladu
@@ -11303,7 +11314,8 @@ závod evropských zemí o čisté výplaty.
   poslech, vynech to nejméně důležité a napiš to do POCHYBNOSTÍ. Vynechává se **celá věc, ne kus věty:** každé
   sloveso si nechá, co potřebuje (co nad čím převážilo, komu se přidává, s kým se srovnává); „nemají z čeho
   přidávat“ bez toho, co a komu, je horší než o pět slov delší odstavec. Zadání odstavce proto nese nejvýš jednu
-  věc navíc (srovnání, představu lidí, nebo detail).
+  věc navíc (jiné srovnání, představu lidí, nebo detail). Rozdíl proti zemi před ní věcí navíc není a nevynechává
+  se; slova na něj dává to, že odstavec neopakuje, co platí pro celý region.
 
 ### 6. Podle druhu kola
 
@@ -11429,10 +11441,17 @@ v souborech `…-vzor-kolo1/2/3-skandinavie-benelux.md`. Vzor ukazuje způsob, n
 - **Opakování napříč koly:** tři kola píše pisatel souběžně a jedno kolo nevidí ostatní. Krok `kontrola` proto
   vypisuje obraty, které se v regionu opakují (stejných pět slov po sobě ve dvou odstavcích); při čtení se
   opakovaný obrat vrací pisateli s výtkou.
-- **Rozdíl proti zemi před ní** se neříká u každé země povinně (jako v Ondřejových vlastních přepisech): je to
-  jedna z věcí navíc. Dramaturg dostává z karty jeho váhu (`naplno`, `pulvetou`, `jen_misto`) a u váhy `naplno`
-  mu má dát přednost. Ondřej 26. a 30. 11. 2026 rozhodl, že se rozdíl říká u každé země; jestli platí nové, nebo
-  staré, je otázka pro něj.
+- **Rozdíl proti zemi před ní zazní u každé země v každém kole** (Ondřej 26. a 30. 11. 2026 a znovu 5. 12. 2026
+  nad kratším hlasem Skandinávie a Beneluxu: „vždycky se tam vyjmenujou ty sektory hospodářství… ale neřekne se,
+  proč vyrábějí méně produktivity než ten stát, který je před ním… u toho Finska je poslední, ale já jsem z toho
+  nepochopil, proč je poslední… Ve sportu tam to vždycky je jasný důvod“). Do 5. 12. tu stálo, že se neříká
+  povinně a je jednou z věcí navíc, a otázka, co platí, se Ondřejovi nepoložila. Dramaturg má na rozdíl vlastní
+  řádek zadání `PROTI ZEMI PŘED NÍ`; váha z karty (`naplno`, `pulvetou`) určuje jen, jestli celou větou, nebo
+  půlvětou. Váha `jen_misto` (rozdíl se nezmiňuje) neplatí. **Otevřená příčina neznamená mlčení:** zazní doložený
+  rozdíl, bez slova „protože“; pravidlo „kde je příčina otevřená, zadej jen to, co se stalo“ z 1. 12. 2026 z něj
+  udělalo „vůbec nezdůvodňovat“. Krok `kontrola` hlásí jako nález odstavec, ve kterém země před ní vůbec nezazní;
+  jestli divák pochopí proč, posuzuje čtení koordinátora (u každé země hledá větu, ze které je vidět, proč je za
+  zemí před sebou).
 - **Co nový postup nedělá:** řádky pro obraz, poznámky pod odstavci a slova, na která čeká obraz ve střihu. Do
   rozhodnutí je nese dosavadní znění regionu (krok `kontrola` je k novému hlasu jen přikládá) a nemusí na nový
   text sedět. Před střihem je potřeba je vyrobit znovu z řádků `DO OBRAZU` v zadání odstavců a z dat.
