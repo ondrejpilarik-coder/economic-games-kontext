@@ -2,7 +2,7 @@
 
 # Ekonomické hry – kontext pro Gemini
 
-Aktualizováno 06. 12. 2026 00:33 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `5729357a`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
+Aktualizováno 06. 12. 2026 01:36 automaticky ze soukromého repozitáře projektu (skilly a pravidla v nejnovější verzi z mainu a pracovních kopií, main `1b6fe84c`). Soubory se přepisují po každé změně skillů, pravidel, kuchařky nebo po novém scénáři; vždy platí nejnovější verze.
 
 | Soubor | Co obsahuje |
 |---|---|
@@ -11927,6 +11927,34 @@ v kratším hlase dostalo „vůbec nezdůvodňovat“ a Ondřej: „u toho Fins
 proč je poslední… Ve sportu tam to vždycky je jasný důvod“. Věta karty do hlasu (`neighbor.line_for_voice`) proto
 vždy říká, čím se země od souseda liší, i u otevřené příčiny (doložený rozdíl bez slova „protože“) a i u odstupu
 o fous; holé místo („skoro nastejno, jen těsně za ním“) kontrola karty hlásí jako nález.
+
+**Otevřený rozdíl proti sousedovi: rychlá rešerše jedné otázky** (Ondřej 5. 12. 2026: „já ani nejsem proti, aby se
+tam dávaly důvody, které analýza nezná, ale přinesly ji třeba ekonomové v researchi. Občas možná bude potřeba najít
+novou příčinu, protože analýza není nastavena na nový kratší režim. Musí to být ale ověřeno… aby to netrvalo
+extrémně dlouho“). Vyzkoušeno 5.–6. 12. 2026 na Dánsku za Švédskem a Finsku za Dánskem v 1. kole: dvě rešerše
+souběžně asi 11 minut, ověření asi 12 minut, tedy asi půl hodiny na várku otázek, ať je jich kolik chce.
+
+- **Kdy:** dvojice se stavem `otevreno`, u které karta neřekne, proč je země za tou před sebou (typicky „vyráběly
+  víc, proč, karta nedokládá“). Ne tam, kde o příčině rozhoduje Ondřej (kritérium měření, třeba dánské penze ze
+  smluv odborů).
+- **Rešerše:** jedna přesná otázka na dvojici (země, rok, co karta už ví v číslech, co nevysvětluje). Pomocník
+  hledá jen u ekonomů (OECD, centrální banky, statistické úřady, komise pro produktivitu, odborné studie), nejvýš
+  asi dvanáct vyhledávání, a vrátí nejvýš tři vysvětlení: věta česky, krátká doslovná citace, URL, autor a rok,
+  období, síla tvrzení (hlavní příčina, přispívá, jen souvisí) a co nenašel. Jméno autora pořadu ani pořad do
+  vyhledávání nejdou.
+- **Ověření:** jiný pomocník nic nového nehledá, jen otevře zdroje a ke každé navržené větě do hlasu řekne
+  „obstojí“, „obstojí po úpravě“ (nejmenší úprava), nebo „neobstojí“. Hlídá, že citace ve zdroji je, týká se
+  stejných zemí a doby, věta netvrdí víc než zdroj (pořadí jako „nejvyšší ze všech“, příčina tam, kde zdroj popisuje
+  jen souvislost) a že věta položená vedle údaje o výsledku nezní jako příčina, kterou zdroj netvrdí.
+- **Do karty:** pole `neighbor.economists_view` (otázka, tvrzení, síla, věta do hlasu `for_voice`, jak ji použít
+  `how_to_use`, zdroje, co se nenašlo, datum rešerše) a záznam ve `fact_check_log`. Když věta obstojí jako
+  vysvětlení, přidá se do `line_for_voice` s tím, kdo to říká („podle ekonomů“). Co se nabízí jako příčina, ale
+  zdroje to netvrdí, jde do `forbidden_claims`. Dramaturg dostává pole jako `co_rikaji_ekonomove`.
+- **Z první zkoušky:** u Finska ekonomové příčinu mají (Pohjolův „neefektivní kapitál“: desítky let levných úvěrů
+  a daňových úlev hnaly investice mezi nejvyšší ve vyspělém světě); u Dánska za Švédskem přímé vysvětlení nemá
+  nikdo a doložený je jen popis zemí (velké švédské firmy s výzkumem, malé a střední dánské podniky), který příčinou
+  být nesmí. Ověřovatel zmírnil „nejvýš ze všech“ na „mezi nejvyšší“ a upozornil na měřítko: za hodinu a s cenami
+  po odvětvích byl průmysl obou zemí v roce 1995 skoro stejně výkonný, což má prověřit analýza.
 
 Další pravidla:
 
