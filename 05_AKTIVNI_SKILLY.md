@@ -1,6 +1,6 @@
 # Aktivní skilly Ekonomických her
 
-Obsah (41 skillů):
+Obsah (43 skillů):
 
 - pipeline-orchestration-SKILL-v3.md
 - data-collection-SKILL-v1.0.md
@@ -43,8 +43,10 @@ Obsah (41 skillů):
 - references/voiceover-komentar-zlaty-vzor-2026-09-24.md
 - causal-claim-repair-ADDENDUM-v1.0.md
 - ekonomicke-hry-ctiva-verze-SKILL-v3.11.md
+- retez-souvislosti-SKILL-v0.6.md (NÁVRH K PILOTU, zatím neplatí)
+- references/retez-souvislosti-zadani-v0.6.md (NÁVRH K PILOTU, zatím neplatí)
 
-Návrhy k pilotu (7) jsou označené v obsahu i v nadpisu. Neplatí, dokud pilot neprojde a Ondřej nerozhodne o přepnutí; do té doby platí dosavadní postupy.
+Návrhy k pilotu (9) jsou označené v obsahu i v nadpisu. Neplatí, dokud pilot neprojde a Ondřej nerozhodne o přepnutí; do té doby platí dosavadní postupy.
 
 # Skill: pipeline-orchestration-SKILL-v3.md
 
@@ -19659,3 +19661,146 @@ Pod hotovou čtivou verzí regionu vždy vypiš přesně těchto **7 položek**:
 - **`[3]` ~~Zelený trikot~~ (DOČASNĚ ZRUŠENO):** Vynechává se.
 - **`[4]` Týmová soutěž a cílová tabule:** 6 regionálních týmů od východu na západ + průběžná cílová tabule po každém regionu.
 - **`[5]` Zdroje a start:** Eurostat a OECD, vlastní analýza příčin, postup v popisu, pravidla na trati a povel ke startu.
+
+# Skill (NÁVRH K PILOTU, zatím neplatí): retez-souvislosti-SKILL-v0.6.md
+
+## Proč země skončila právě tady a jak jí pomohl stát
+
+**Skript země 0.6 · zkouška od 23. prosince 2026**
+Pro nový formát se známkami. Schválený rozbor dál řídí [verze 23](european-economy-analysis-v23-zlaty-standard.md) a [její kontrakt](analysis-review/FORMAT_A_REPRODUKCE.md). Pracuj s [novými zadáními podle role](references/retez-souvislosti-zadani-v0.6.md). [Starší návrh](retez-souvislosti-SKILL-v0.5.md) uchovává historii a ukázky. Nepřibírej z něj opačné pokyny.
+
+**Výsledek zkoušky má poznat posluchač.** Když se ptá „Jak můžou být devátí, když jim dáváš D?“, musí už mít v hlavě důvod vysoké výplaty, slabinu rozhodnutí a představu, co by šlo udělat lépe. Přesná písmena si pamatovat nemusí.
+
+### 1. Neztrať, co autor chtěl říct
+
+- Vezmi poslední platnou formulaci. Do odděleného soupisu zapiš **doslovný úryvek**, zemi či skupinu a účel. Otevřenou otázku, příklad čísla, domněnku, názor, schválenou větu a pravidlo pro celý pořad drž od sebe. „Třeba tři procenta“ je námět na ověření. „Tady to je podle mě chyba“ může být měřítko. Ani jedno není statistika.
+- U každého bodu rozhodni, co potvrdily podklady, co věc vyvrací, co zůstává otevřené a co z toho mění hlas. Při opačném výsledku ukaž autorovi rozdíl i odkaz. Při krácení chraň význam a směr soudu. Schválená formulace zůstává doslova. Změnu kvůli faktu vyznač v pracovní kopii vedle originálu. Do první osoby nevkládej autorovi nový názor jako už schválený.
+- Nejdřív dej analytikovi neutrální otázky a údaje bez starého písmene, doporučeného řešení a už napsaného komentáře. Teprve proti jeho odpovědi postav autorovy hypotézy i vlastní starý návrh. Pokud zdroj prozrazuje písmeno, vyřízni z něj věcnou část, nebo přiznej, že rozbor nebyl slepý.
+
+**Když autor opravuje jednu větu.** Zeptej se nejdřív sám sebe, zda se změnil fakt, jeho význam, názor, nebo jen čeština. Zkontroluj, co na větě závisí. Srovnej předchozí a navrženou verzi včetně opačného argumentu. Pokud se mění jen formulace, ponech ostatní věty doslova. U změny známky prověř hlavně umístění v pořadu, obě shrnutí a pozdější odkazy. Do rozhodnutí autora nech pracovní a doporučenou variantu označené zvlášť. K další zemi přenes jen obecné pravidlo, které skutečně vyslovil.
+
+### 2. Výsledek vyšetři v celé lize
+
+**Před četbou příběhů uzamkni** předmět, populaci, jednotku, rok, srovnání, začátek hodnocení, pravomoci a podle čeho autor pozná dobré rozhodnutí. U evropských mezd se v cíli roku 2024 porovnává kupní síla průměrné čisté měsíční mzdy na plný úvazek pro jednotlivce bez dětí, 27 zemí včetně Británie, Norska a Švýcarska. Soud o politice běží od roku 1996 do cíle. Novější zpráva patří do odděleného dovětku. O změně pravidel následující rok rozhodni podle data, kdy byla volba skutečně učiněna.
+
+**Začni celým polem.** Z čeho se hodnota skládá? Kde se úspěšným daří podobně? Koho by dané vysvětlení poslalo na opačnou stranu tabulky? Prověř takovou zemi dřív, než z pravidla uděláš závěr. Vedle celého pole hledej skupinu, která měla podobnou příležitost. Pro společný otřes porovnej i stejně vystavené země, pro konkrétní reformu skupiny, které zasáhla různě. Nevybírej soupeře podle toho, jak vyjde příběh.
+
+**Veď tři samostatné otázky.**
+
+1. Co určuje **dnešní úroveň**? Porovnej vzdálenost v jednotkách výsledku a teprve potom příčky. Ukaž i výchozí podmínky, přírodu, složení ekonomiky, firmy a pravidla zděděná před startem. Dnešní náskok není sám důkaz jejich pokračující síly.
+2. Co vysvětluje **změnu**? Srovnej delší dráhu a poslední společné období. Hledej zlom, dočasný šok a případ, kde rychlý růst stále znamená nízkou úroveň. Prověř změny metodiky, cen, kurzu, hodin a složení pracovníků. U krize vysvětli, co ohrožovalo všechny, v čem byla země zranitelnější už před ní, co krizi spustilo, kudy dopadla na člověka a co se od té doby spravilo.
+3. Jak velkou část **mohl ovlivnit stát**? Kdo rozhodoval, jaký měl v té době důvod, co mohl udělat jinak, kdo získal, kdo platil a co se za ty peníze dostalo zpět? Ověř i nečinnost, zásah vyšší vlády, změnu počtu lidí a reakci firem. Vyhledej nejsilnější důvod, proč se první závěr může mýlit.
+
+#### U mezd projdi alespoň tyto cesty, další přidej podle země
+
+- Hodnota za hodinu a na pracujícího. Skladba odvětví, výkon uvnitř oboru, kapitál, energie, doprava, financování, dovednosti, výzkum a zavedení ve firmách, investice domácí i zahraniční, konkurence, obchod, velikost firem. Když výsledek táhne metropole, podniky z ciziny nebo účtované zisky, zjisti rozsah a zbytek země zvlášť. Slavná značka potřebuje vysvětlit, co mění pro lidi mimo ni.
+- Co se z výkonu promění v odměnu. Podíl náhrad, úvazky a podnikatelé, vyjednávání, minimální mzda, šance odejít za lepším, nezaměstnanost, neaktivita, migrace, veřejný sektor. Zjisti, jestli průměr táhnou příjmy jedné skupiny. Rozliš lidi bez práce, kteří ji hledají, a podíl lidí v práci. Převod jednoho na druhé mění otázku.
+- Cesta na účet. Celý náklad, hrubá mzda, srážky u stejného člověka, povinné a volitelné platby mimo výpočet. Při výměně plátce drž stejný náklad i nárok. Pokles odvodu firmy automaticky nepřičítej zaměstnanci. U výdajů odliš pojistnou větev od celého rozpočtu. U daní zvaž, co domácnost získá, jak se změna zaplatí a koho zvýhodní.
+- Ceny doma. Celý koš proti tomu, za co lidé opravdu utrácejí. U růstu odliš ceny produkce a domácí spotřeby. Jedna levná položka nerozhodne koš. Spotřební daň započtenou v cenách neodečítej podruhé.
+- Průřezově zkontroluj stabilitu, investiční riziko, hospodářský cyklus a proveditelnost nápravy. Rozliš vládní rozhodnutí, vlastní volbu podniků, opatření obcí a dohodu zaměstnavatelů s odbory.
+
+Vynechanou důležitou cestu označ důvodem. Vlastní časový limit hlasu do rešerše nikdy nepřenášej. Skonči, když další věrohodné vysvětlení nemění podstatné pořadí příčin, nebo když jsi popsal rozhodující mezeru a ověřil dostupné alternativy. Výpis vyhledávače na nosnou větu nestačí.
+
+### 3. Urči velikost a přednost
+
+**Pro rozdíl ve výsledku počítej.** Využij-li přesnou rovnici, sjednoť ceny, měnu, populaci, rok a časovou jednotku. Zbytek výslovně uveď. Kladné členy součinu lze rozdělit pomocí logaritmického průměru. Příspěvek členu je logaritmus jeho poměru vůči základu krát logaritmický průměr obou výsledků. Záporný příspěvek může vyrovnat kladný. Není to záporná důležitost. U nul a rozdílných znamének vyber jiný rozklad a ověř součet. Nemáš-li rovnici, použij věrohodné srovnání či meze a přiznej zbytek.
+
+Rozklad zopakuj proti jinému základu a při věrohodné změně definice. Vyměň plátce či účetní kolonku při nezměněném výsledku. Žádné takové přejmenování nesmí samo dostat zásluhu, vinu ani minutu času. U mezd ukaž i původní pořadí před cenami. Pokud výsledek závisí na měření, napiš přesně, co ještě drží. [Výpočet pro evropské mzdy](../../10_documents/active/2026-12-23_evropa_souvislosti/rozklad.py) je příklad pro tento indikátor.
+
+**Pro rozhodnutí zvažuj důkazy.** U každého vážného kandidáta uveď příjemce a podíl zasažených, změnu na osobu či obhajitelnou mez, dobu působení, kompetenci, nezamýšlený dopad a nejsilnější jiné vysvětlení. Násobit dosah změnou na osobu smíš při stejném ukazateli, období, příjemcích a správných vahách. Už celostátní odhad dalším podílem nenásob. Rozpočtová cena, počet novel, pořadí výdajů ani korelace nejsou účinek na výplatu. Nesčítej zásah a jeho důsledek dvakrát.
+
+| Co nese výklad | Jak rozhodnout |
+|---|---|
+| Hlavní důvod | Změní odpověď na otázku země, dosah a přenos jsou doložitelné, obstojí proti největšímu soupeři. U sporné velikosti vysvětli oba důvody a meze. |
+| Důležitá výjimka | Změní výklad, komu se daří, co je zásluha vlády nebo jestli má soud opačnou stranu. |
+| Ilustrace | Pomůže pochopit hlavní důvod, po vymazání nesmí změnit soud. Bez souvislosti ji vyřaď. |
+| Nevyřešeno | Rozsah, převod nebo pravomoc chybí. Zapiš, co by rozhodlo. Žádný vymyšlený nulový či přesný podíl. |
+
+Vrať i dvě dříve užitečné otázky. [Kontrola váhy důvodů](kontrola-vahy-duvodu-SKILL-v1.0.md) odlišuje postavení v celé lize od výsledku proti sousedovi. Při přesném účetním rozkladu pro stejnou otázku označ v podkladu i jiný příspěvek alespoň z poloviny tak velký jako největší. Uveď, kde se vysvětlí, co ho zpochybňuje nebo proč nepatří do hlasu. Ani veliká účetní položka neurčuje sama účinek reformy. Podle [návrhu kontroly podstatnosti](kontrola-podstatnosti-SKILL-v0.1.md) hledej dřív než při krácení také vysvětlení, které by ekonom nebo místní divák postrádal, i kdyby všechny napsané věty byly pravdivé. Ověř je proti datům. Počtem splněných podmínek se důležitost nedokazuje.
+
+Ukaž, co se stane s verdiktem po odebrání nejbarvitější zajímavosti. Pokud se zhroutí, dolož její váhu, nebo změň verdikt. Při shodě významu upřednostni to, co divák použije i u jiné země.
+
+### 4. Teprve teď soud a písmeno
+
+Napiš hodnotící větu za vlastní rozhodnutí státu v celém období. Připoj nejlepší obhajobu sousední známky a co převážilo. Zvlášť zapiš, co se vědělo tehdy, dostupnou bezpečnější cestu, možnost škodu napravit a nejistotu dnešního závěru. U budoucí škody pojmenuj riziko. Nepopisuj ji jako nastalou. Dvě obdobná rozhodnutí posuď stejně i pod odlišnými jmény vlád.
+
+**Pracovní hranice pro tuto zkoušku.** S vyžaduje mimořádný přínos, který lze přenést, včetně řešení hlavní nevýhody. A je velká dobře zvládnutá volba s podstatnou zbývající výhradou. B znamená zřetelnou převahu přínosu. C je vyrovnaná bilance. D znamená, že převažuje závažná odstranitelná chyba. Pro F dolož mimořádnou závažnost, předvídatelnost, dostupnou alternativu a proč zanedbaná obrana či pokračování v chybě převažují i nad největším přínosem. Nečekej automaticky na kolaps. Zděděné bohatství nepolepší známku, chudoba ji nezhorší.
+
+Jde o návrh autorova soudu. Jistotu uveď vedle. Při chybějícím podkladu pro samotné rozhodnutí ponech soud otevřený. Pokud se liší stará a navržená známka, ukaž obě a dopad na větu či uspořádání. Žádnou změnu neoznač za schválenou bez autorova rozhodnutí. Vynucený počet zemí na stupeň, průměr písmen ani násobení vah výsledku známkou nejsou přípustné.
+
+### 5. Co nesmí vypadnout při zkracování
+
+Předej pisateli přirozeně napsanou odpověď pro autora s odkazy, vedle ní původní citace, rozhodující námitku a hranice tvrzení. Nemusí číst celý výpočet. Musí mít možnost dohledat podklad ke každé větě. Ulož, proč větší soupeř či výslovná připomínka ve vyprávění nezazní.
+
+- Hlas sjednoť podle přijatých příkladů Francie a Dánska. Začni konkrétní situací. Udržuj přirozenou komentátorskou češtinu a názor v první osobě. Žádné „Představ si“, hrané scénky, povinné metafory, zbytečné přepočty, odrážky odříkané nahlas ani závěrečné hříčky. Nový termín pojmenuj, až když posluchač ví, co se lidem děje.
+- Zachovej příčinu stavu, cestu až k člověku, důvod soudu i vysvětlení překvapivé příčky. Kde to potřebuje tři věty, dej tomu tři a zkrať odbočku. Větu o rozhodnutí s opačným účinkem chraň, jestli vysvětluje hranici známky. Při opakování příčiny změň úhel nebo ukaž rozdíl. Nenahrazuj ji zajímavější drobností.
+- Skupinu skládej najednou od F k S. Výsledek země odhal v závěru jejího vstupu. Další země a jejich umístění předem neprozrazuj ani obrazem. V úvodu jen anonymní postřehy s odpovědí v díle. Shrnutí po každé obsazené známce vyvodí společný mechanismus z předchozích příběhů. Vysvětli rozdíl či výjimku. Pokud vzorec platí jen pro několik zemí, jmenuj je. U jediné země ukaž, co si lze vzít jinam. Bez nové povinné otázky a dalšího medailonku.
+- Podle složitosti vysvětlení a užitku pro diváka počítej zhruba se 45 až 60 sekundami na zemi. Počet slov určuj až podle skutečného tempa v cílovém jazyce. Ve dvou starších českých kapitolách se po střihu vešlo do minuty přibližně 149 vyslovených slov, před úpravou tempa 137. Stará kontrola připustí i 190 psaných slov, to ale už při prvním tempu trvá přibližně 77 sekund. Tohle rozpětí ber jen jako upozornění. Naměř čas ze skutečného hlasu pilotu, když je k dispozici. Jinak rozepiš čísla, spočítej odhad po odmlkách i v pomalejší variantě a uveď nejdelší země. [Příklad měření](../../10_documents/active/2026-12-23_evropa_souvislosti/cas_komentare.py). Přednost mají zřetelné důvody. Pro celý díl mířit na 25–30 minut včetně shrnutí, nejvýš 35.
+
+### 6. Kontrola až nad dodaným zněním
+
+Vrať se k odpovědi pro autora, když se ztratil důvod. Vrať se k důkazu, když není jistý fakt. Před odevzdáním proveď čtyři různé kontroly podle [zadání E až H](references/retez-souvislosti-zadani-v0.6.md). Ověř i věty změněné po poslední kontrole. Uveď rozsah a konkrétní nezkontrolované věty či omezení. Stroj sám nepozná ekonomickou příčinu, úsudek ani srozumitelnost. Nepředstírej divácký test, když četly jen modely.
+
+
+# Skill (NÁVRH K PILOTU, zatím neplatí): references/retez-souvislosti-zadani-v0.6.md
+
+## Jak zadat práci a kde ji vrátit
+
+**Zkušební postup 0.6** · [Pravidla](../retez-souvislosti-SKILL-v0.6.md). Dosazuj jen nutné podklady. Do webových dotazů nedávej neveřejné citace, jména lidí z projektu ani cesty v počítači. O tom, co poslat do další fáze, rozhoduje výsledek předchozí fáze. Postup funguje i v jednom vlákně, chybějící nezávislost přiznej.
+
+### A. Příprava
+
+> Zapiš indikátor, jeho jmenovatel, soutěžící, ročník, začátek hodnocení, kompetence a měřítko dobrého rozhodnutí. K posledním připomínkám ulož krátké doslovné úryvky. Odděl otázku, hypotézu, názor, schválenou formulaci a pravidlo. Čemu musí divák rozumět i po zkrácení? Napiš to předem jako otázky, na které se dá odpovědět bez hádání autorova postoje. Písmenu ani navržené odpovědi nedávej roli vstupního faktu.
+
+### B. Rozbor pro autora bez staré známky
+
+> Pro {indikátor a zemi} vysvětli, proč lidé vidí právě tento výsledek. Použij kartu indikátoru, celou ligu, podklad země bez verdiktu a vlastní ověření primárních zdrojů. Co bys řekl člověku, který se ptá na tuto ekonomiku a nemá žádný scénář? Na délce odpovědi pro autora teď nezáleží. Nejdřív stručně odpověz, pak ukaž, jak jsi to zjistil.
+>
+> Odděl dnešní výši, vývoj, start, změny hry, cizí rozhodnutí a vliv státu. Projdi rozklad a možné protichůdné vlivy podle oddílů 2 a 3. Zkontroluj, zda se stejný vzorec vrací jinde, i případ, kde selže. Který konkurující důvod může změnit závěr? Co by při stejném účetním výsledku mohlo být jen přejmenování? Kde chybějí data, řekni pro kterou část a co přesto víš. U velkých rozdílů hledej řád velikosti. U malých ukaž, zda na nich pro člověka záleží. Vždy popiš rok, skupinu, jednotku, zdroj, sílu a omezení důkazu.
+>
+> Ke každé významné volbě vysvětli, komu pomáhá, jak se projeví v ukazateli, čeho se stát vzdal, kdo by mohl jednat jinak a jaký přínos bys přitom chránil. Vyhodnoť riziko z informací dostupných při rozhodování. Novější krok ověř zvlášť. Rozliš slib, předložený návrh, přijatý předpis, jeho účinnost a pozorovaný dopad. Závěr porovnej s původní hypotézou až po samostatném posouzení. Nevymýšlej další námět jen pro pestrost.
+
+### C. Oponent a autorský soud
+
+> Zkus zvrátit hlavní příčinu i hodnocení. Vezmi největší opomenutou veličinu, podobně vystavené země, odlišnou definici či rok a opačný přenos. Co by závěr změnilo? Když škrtneš nejzajímavější detail, co zůstává? Vyber silnější důkazy. Rozliš spor o fakt, dopad a hodnotovou volbu autora.
+>
+> Napiš rozhodující větu bez písmene. Zkus nejpřesvědčivější obhajobu sousedního stupně. Pak navrhni známku podle pravidel a úroveň jistoty. Vrať se k původní známce a připomínkám. Uveď rozdíl ve dvou větách a označ, zda jde o autorův soud nebo tvůj návrh. U každé doslovné připomínky napiš odpověď, podklad a kde zůstane. Zvlášť označ nejistý fakt, jehož vynecháním by se změnila známka.
+
+### D. Psát pro posluchače
+
+> Dostáváš rozřešení pro autora, námitky s původním zněním a podklady. Přijatou [Francii a Dánsko](../../../10_documents/active/2026-12-23_evropa_souvislosti/zkouska/hlas.md) čti pro hlas. Pověz komentář vlastními slovy do minuty. Co člověk dostane? Proč právě tady? Jak se na tom podepsala vláda? Co chválím, co vytýkám a co bych změnil? Pokud vychází místo proti známce, dej posluchači příčinu tohoto rozporu ještě před koncem země. Zakonči místem. Nemusíš pokládat otázky nahlas ani je říkat v tomto pořadí.
+>
+> Když se nevejdeš, vynechej nejdřív příklad, seznam, slabý údaj nebo dovětek k současnosti. Pak porovnej verzi s původními slovy autora a s rozhodující námitkou. Vrať ztracené vysvětlení i za cenu jiné stavby. Vysvětli termín na skutečném pravidle. Nezjednodušuj tím, že změníš jmenovatel.
+>
+> Po každé skupině zkus říct jednu souvislost, kterou divák uvidí až při porovnání. Vyjmenuj si v podkladu země, které ji opravdu dokládají, uveď výjimku a porovnej s jinou skupinou. Když sedí jen na část, zúž hlas. U jedináčka popiš podmínku přenosu. Bez průběžného prozrazení další země. Úvod piš až po těle.
+
+**Když opravuješ hotový vstup, ukaž autorovi jen změnu.** Krátce ocituj jeho připomínku. Řekni, jak jsi jí porozuměl, co jsi ověřil a které větě to mění význam. Uveď navržené znění a původní verzi ulož vedle. Když věcný spor trvá, napiš dvě obhajitelná znění a svoje doporučení s důvodem. Vypiš všechny další pasáže, které se tím opravdu změní. Ostatní text porovnej se starší verzí. Nepřepisuj ho pro sladění stylu.
+
+### E. Slepě přečíst jednotlivé vstupy
+
+> Dostaneš v promíchaném pořadí pouze hlas bez písmen a názvů skupin. Čti bez vnějších znalostí. Napiš, co rozhodlo o výši, proč právě zde a který krok vlády bych měl hodnotit. Co v řečeném spojuje krok s člověkem? Jak může být výsledek takový i při výhradách či pochvale? Ke každé odpovědi ocituj krátký důkaz. Označ, co si musíš sám doplnit. Na čem ses ztratil a co škrtneš místo chybějící věty? Písmeno smíš tipnout až nakonec.
+
+**Návrat** při chybějícím významu, zaměněném plátci či nevysvětleném rozporu i tehdy, když čtenář uhodl písmeno. Koordinátor ověří, zda citace opravdu obsahuje odpověď. Když model doplnil údaj ze znalostí, v textu pořád chybí.
+
+### F. Slyšet celek
+
+> Dostaneš skupiny v pořadí, se skrytými jmény zemí. Přepiš jednou větou, co je v každé spojuje. Ukaž, kde shrnutí přehání nebo říká stejnou věc podruhé. Všimni si stejných začátků, pořadí argumentů, tónu, špatného přechodu a odboček. Zachovej společnou příčinu tam, kde opravdu spojuje více zemí. Ukaž změnu, po které se věcný obsah nezmění.
+
+### G. Zkontrolovat význam i fakta
+
+> Ověř výroky proti původnímu zdroji pro správnou populaci, jednotku, datum a pravomoc. Prověř zejména spojky „proto“, „jenže“, „kvůli“ a „i když“. U modelového výpočtu zopakuj postup a nech podmínku v hlase. U důležité věty bez opory vrať užší větu, zdroj a dopad na rozhodnutí. Zachyť verzi, kterou jsi skutečně četl.
+
+Nezávislé čtení a kontrolu faktů odděl od pisatele, podle možností jiným modelem. Po opravě zopakuj kontrolu změněných vět i navazujícího souhrnu. Neuvolňuj výstup na základě výsledku staršího znění.
+
+### H. Kontrola převodu a času
+
+Pro český pilot spusť z kořene projektu tyto příkazy. Druhá kontrola je psaná pro konkrétní znění a podklady tohoto pilotu. U nového tématu přizpůsob data i zkoušky chyb. Ty mění pouze kopie v paměti.
+
+```powershell
+$pilot = '10_documents/active/2026-12-23_evropa_souvislosti'
+py -B -X utf8 scripts/kontrola_skriptu_zeme.py --scenar "$pilot/EVROPA.md"
+py -B -X utf8 scripts/kontrola_souvislosti.py "$pilot"
+py -B -X utf8 scripts/kontrola_souvislosti.py "$pilot" --zkouska
+```
+
+[Popis vstupů a mezí](../../../10_documents/active/2026-12-23_evropa_souvislosti/README.md). Stroj porovnává přesný text, podklady, návaznost, pořadí a vybrané prozrazující výrazy. Ověř ručně také obraz, přezdívky, skloňování a pasáže, které smysl mění jinými slovy. Nový otisk ulož až po věcné kontrole změny. Výsledek časové zkoušky a co ještě čeká na skutečného diváka napiš autorovi.
